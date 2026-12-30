@@ -1,0 +1,66 @@
+{
+  "id": "r164",
+  "name": "酒酿小圆子",
+  "art": 164,
+  "kind": "甜品饮品",
+  "minutes": 15,
+  "timeLabel": null,
+  "level": 1,
+  "levelReason": "先下圆子再下酒酿，两段都能计时",
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清甜",
+  "intro": "白糯米圆子配酒酿，最后放糖，能尝到淡淡米香。",
+  "portion": "1～2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "醪糟小汤圆",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E9%86%AA%E7%B3%9F%E5%B0%8F%E6%B1%A4%E5%9C%86.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "1ad0403f9abf4ab83cb6b87be04545bdd9abe82d",
+    "path": "dishes/staple/醪糟小汤圆.md",
+    "note": "选用小颗糯米圆子，保留可选的枸杞。醪糟是发酵米制品，避酒时请跳过这道甜品。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "小汤圆",
+      "quantity": "250克"
+    },
+    {
+      "name": "醪糟",
+      "quantity": "50克"
+    },
+    {
+      "name": "枸杞",
+      "quantity": "5颗"
+    },
+    {
+      "name": "白糖",
+      "quantity": "按口味"
+    }
+  ],
+  "steps": [
+    {
+      "title": "煮小圆子",
+      "text": "锅里加300毫升水烧开，下小汤圆，煮约8分钟，按包装说明确认熟度。",
+      "uses": [
+        "小汤圆"
+      ],
+      "seconds": 480
+    },
+    {
+      "title": "加酒酿",
+      "text": "把醪糟和洗净的枸杞加进去，再煮2分钟。圆子中心熟透后装碗，按口味加糖拌匀。",
+      "uses": [
+        "小汤圆",
+        "醪糟",
+        "枸杞",
+        "白糖"
+      ],
+      "seconds": 120
+    }
+  ]
+}

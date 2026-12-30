@@ -1,0 +1,58 @@
+{
+  "id": "r159",
+  "name": "香蕉奶昔",
+  "art": 159,
+  "kind": "甜品饮品",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "levelReason": "称好料放进搅拌杯，开机一次就好",
+  "tools": [
+    "料理机"
+  ],
+  "taste": "清甜",
+  "intro": "香蕉和牛奶一起打，果肉自然带出稠度。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "香蕉奶昔",
+    "author": "乔见i",
+    "url": "https://home.meishichina.com/recipe-321673.html",
+    "note": "原作者使用十挡，另说明甜度和转速可调整。清单保留原用量。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "香蕉",
+      "quantity": "200克（约2根）"
+    },
+    {
+      "name": "牛奶",
+      "quantity": "500毫升"
+    },
+    {
+      "name": "白糖",
+      "quantity": "10克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备料",
+      "text": "香蕉去皮取约200克，量好牛奶和白糖，放进搅拌杯。",
+      "uses": [
+        "香蕉",
+        "牛奶",
+        "白糖"
+      ]
+    },
+    {
+      "title": "搅打",
+      "text": "盖紧杯盖，搅打约30秒至细滑，倒入杯中。机型不同按说明选择适合奶昔的速度。",
+      "uses": [
+        "香蕉",
+        "牛奶"
+      ],
+      "seconds": 30
+    }
+  ]
+}

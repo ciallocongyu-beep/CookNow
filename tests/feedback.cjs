@@ -38,7 +38,12 @@ fs.mkdirSync(shots, { recursive: true });
       if (!localStorage.getItem(key))
         localStorage.setItem(
           key,
-          JSON.stringify({ dark: true, selected: ['豆腐', '番茄'], favorites: ['r02'] }),
+          JSON.stringify({
+            dark: true,
+            selected: ['豆腐', '番茄'],
+            must: ['番茄'],
+            favorites: ['r02'],
+          }),
         );
       window.trace = [];
       window.level = 0;
@@ -89,7 +94,7 @@ fs.mkdirSync(shots, { recursive: true });
       }
       return loaded;
     });
-    assert.equal(textures.length, 13);
+    assert.equal(textures.length, 17);
     assert(textures.every(([, width, inline]) => width > 1000 && inline));
     // Use a real screenshot, including the composition of translucent masks,
     // not a DOM count or the existence of corresponding files in the zip.
@@ -218,7 +223,7 @@ fs.mkdirSync(shots, { recursive: true });
     assert.deepEqual(errors, []);
     assert.deepEqual(network, []);
     console.log(
-      'OK: 13 inline textures, no image requests, sound / motion / timer preferences, reduced motion',
+      'OK: 17 inline textures, no image requests, sound / motion / timer preferences, reduced motion',
     );
   } finally {
     await browser.close();

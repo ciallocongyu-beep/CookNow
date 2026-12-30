@@ -1,0 +1,62 @@
+{
+  "id": "r171",
+  "name": "龟苓膏",
+  "art": 171,
+  "kind": "甜品饮品",
+  "minutes": null,
+  "timeLabel": "另计放凉凝固",
+  "level": 1,
+  "levelReason": "只要把粉搅匀，小火加热到冒泡即可",
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清甜",
+  "intro": "用粉调成一锅甜凉粉，放凉后切块，口感滑润。",
+  "portion": "3～4小碗",
+  "source": {
+    "site": "HowToCook",
+    "title": "龟苓膏",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/dessert/%E9%BE%9F%E8%8B%93%E8%86%8F/%E9%BE%9F%E8%8B%93%E8%86%8F.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "84796622216fee32caac48ec4d0bfbf5a7fc8ff3",
+    "path": "dishes/dessert/龟苓膏/龟苓膏.md",
+    "note": "不同品牌的预拌粉甜度和加水量可能不同，使用前请对照产品说明。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "龟苓膏粉",
+      "quantity": "25克"
+    },
+    {
+      "name": "白糖",
+      "quantity": "100克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "化开粉和糖",
+      "text": "锅里用120毫升冷水将龟苓膏粉搅到没有颗粒。另取耐热容器，把糖放进500毫升沸水里溶开。",
+      "uses": [
+        "龟苓膏粉",
+        "白糖"
+      ]
+    },
+    {
+      "title": "加热搅匀",
+      "text": "糖水慢慢倒进粉浆，边倒边搅。中小火加热，持续搅动锅底，变稠、开始冒小泡就关火。",
+      "uses": [
+        "龟苓膏粉",
+        "白糖"
+      ]
+    },
+    {
+      "title": "倒模",
+      "text": "趁热分到耐热小碗里，放凉凝固。原文建议冷藏1～2小时后食用。",
+      "uses": [
+        "龟苓膏粉"
+      ]
+    }
+  ]
+}

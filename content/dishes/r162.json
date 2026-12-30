@@ -1,0 +1,79 @@
+{
+  "id": "r162",
+  "name": "蒜炒小青菜",
+  "art": 162,
+  "kind": "蛋蔬",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "levelReason": "手掰青菜，一口锅里先炒后焖",
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "清淡",
+  "intro": "先炒软青菜，再加蒜末和一点水焖熟，菜梗也容易入味。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "炒青菜",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E7%82%92%E9%9D%92%E8%8F%9C.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "3b0afc2ffcf75a9bd544f7cffdce05683f1022b4",
+    "path": "dishes/vegetable_dish/炒青菜.md",
+    "note": "原文泛称青菜，本版选上海青，按一份列量。糖和水在计算与操作中均有说明。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "上海青",
+      "quantity": "100克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "2瓣"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10～15毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "2克"
+    },
+    {
+      "name": "白糖",
+      "quantity": "5克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "拆菜切蒜",
+      "text": "上海青逐片掰开洗净沥水，蒜瓣剁碎。",
+      "uses": [
+        "上海青",
+        "蒜"
+      ]
+    },
+    {
+      "title": "炒软",
+      "text": "中大火热锅加油，放菜翻炒约1分钟，叶片变软后下蒜末。",
+      "uses": [
+        "上海青",
+        "食用油",
+        "蒜"
+      ],
+      "seconds": 60
+    },
+    {
+      "title": "加水焖",
+      "text": "添70毫升水，撒盐，继续翻炒约1分钟。加入白糖，加盖转小火焖2分钟，检查菜梗熟软。",
+      "uses": [
+        "上海青",
+        "盐",
+        "白糖"
+      ],
+      "seconds": 120
+    }
+  ]
+}

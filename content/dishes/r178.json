@@ -1,0 +1,76 @@
+{
+  "id": "r178",
+  "name": "烤箱烤鸡翅",
+  "art": 178,
+  "kind": "荤菜",
+  "minutes": 80,
+  "timeLabel": "60～80分钟",
+  "level": 2,
+  "levelReason": "要预留腌制时间，中途翻面并检查靠骨处",
+  "tools": [
+    "烤箱"
+  ],
+  "taste": "咸香",
+  "intro": "黑胡椒和酱油腌出底味，烤到鸡翅两面都上色。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "烤鸡翅",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E7%83%A4%E9%B8%A1%E7%BF%85.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "54c23da5aa319fc340e46efd6f7273d945225985",
+    "path": "dishes/meat_dish/烤鸡翅.md",
+    "note": "时间按腌制30～40分钟、两面各烤15～20分钟合计，未另加预热时间。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "鸡翅",
+      "quantity": "3～4个"
+    },
+    {
+      "name": "盐",
+      "quantity": "2克"
+    },
+    {
+      "name": "黑胡椒",
+      "quantity": "1克（粉）"
+    },
+    {
+      "name": "酱油",
+      "quantity": "3毫升"
+    },
+    {
+      "name": "料酒",
+      "quantity": "3毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "腌味",
+      "text": "鸡翅放入碗中，用盐、黑胡椒粉、酱油和料酒拌匀，盖好冷藏腌30～40分钟。",
+      "uses": [
+        "鸡翅",
+        "盐",
+        "黑胡椒",
+        "酱油",
+        "料酒"
+      ]
+    },
+    {
+      "title": "先烤一面",
+      "text": "预热烤箱至200℃。鸡翅在烤盘上均匀排开，送入中层烤15～20分钟。",
+      "uses": [
+        "鸡翅"
+      ]
+    },
+    {
+      "title": "翻面烤熟",
+      "text": "用夹子翻面，再烤15～20分钟。检查最厚处肉的中心温度，未熟继续烤。",
+      "uses": [
+        "鸡翅"
+      ]
+    }
+  ]
+}

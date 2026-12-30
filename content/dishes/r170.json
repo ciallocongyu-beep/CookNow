@@ -1,0 +1,51 @@
+{
+  "id": "r170",
+  "name": "空气炸锅薯条",
+  "art": 170,
+  "kind": "主食",
+  "minutes": 25,
+  "timeLabel": null,
+  "level": 1,
+  "levelReason": "设好温度和时间，中间晃动一次",
+  "tools": [
+    "空气炸锅"
+  ],
+  "taste": "咸香",
+  "intro": "冷冻薯条直接进预热好的炸篮，不需要另外切土豆。",
+  "portion": "1份小食",
+  "source": {
+    "site": "HowToCook",
+    "title": "炸薯条",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/semi-finished/%E7%82%B8%E8%96%AF%E6%9D%A1/%E7%82%B8%E8%96%AF%E6%9D%A1.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "011f4544179c1aa755c8a9fb474912f2cf49b18c",
+    "path": "dishes/semi-finished/炸薯条/炸薯条.md",
+    "note": "原文小食用量取400克的四分之一，另给出上下50克的调整范围。选用已含油的半成品薯条。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "速冻薯条",
+      "quantity": "约100克（小食）"
+    }
+  ],
+  "steps": [
+    {
+      "title": "先预热",
+      "text": "空气炸锅设200℃，预热5分钟。预热结束再从冷冻室拿出薯条，不用提前解冻。",
+      "uses": [
+        "速冻薯条"
+      ],
+      "seconds": 300
+    },
+    {
+      "title": "烤薯条",
+      "text": "薯条放入炸篮，200℃烤约20分钟。中途在第5～10分钟取出晃匀再放回，按包装提示和上色情况调整。",
+      "uses": [
+        "速冻薯条"
+      ],
+      "seconds": 1200
+    }
+  ]
+}

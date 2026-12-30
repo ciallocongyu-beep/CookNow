@@ -1,0 +1,52 @@
+{
+  "id": "r158",
+  "name": "清蒸山药",
+  "art": 158,
+  "kind": "早餐",
+  "minutes": null,
+  "timeLabel": "蒸15分钟另计切配",
+  "level": 1,
+  "levelReason": "切段蒸熟即可，不用调汁",
+  "tools": [
+    "蒸锅"
+  ],
+  "taste": "清甜",
+  "intro": "山药蒸软，最后撒上一点糖，入口是粉糯的。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "清蒸麻山药",
+    "author": "阳台上的草莓",
+    "url": "https://home.meishichina.com/recipe-602763.html",
+    "note": "来源页的耗时栏标10分钟，实际蒸制一步就写了15分钟。取操作段的时间，未给总耗时。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "山药",
+      "quantity": "适量（麻山药）"
+    },
+    {
+      "name": "白糖",
+      "quantity": "2勺"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切段",
+      "text": "麻山药洗净去皮，切成大小接近的段，平铺在蒸屉上。",
+      "uses": [
+        "山药"
+      ]
+    },
+    {
+      "title": "蒸软装盘",
+      "text": "大火蒸15分钟。检查中间已经熟软，夹入盘中，撒上白糖。",
+      "uses": [
+        "山药",
+        "白糖"
+      ],
+      "seconds": 900
+    }
+  ]
+}

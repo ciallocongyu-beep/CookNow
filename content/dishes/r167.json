@@ -1,0 +1,70 @@
+{
+  "id": "r167",
+  "name": "猪油拌饭",
+  "art": 167,
+  "kind": "主食",
+  "minutes": null,
+  "timeLabel": "拌匀即可，另计煮饭",
+  "level": 1,
+  "levelReason": "用现成热饭，按顺序拌在一个碗里",
+  "tools": [
+    "免开火"
+  ],
+  "taste": "咸香",
+  "intro": "用热米饭融开猪油，深浅两种酱油拌出鲜香。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "猪油拌饭",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E7%8C%AA%E6%B2%B9%E6%8B%8C%E9%A5%AD.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "bf6552e0b85983719914c766ac6895a244814ed4",
+    "path": "dishes/staple/猪油拌饭.md",
+    "note": "取不加蚝油和油渣的版本，葱花取原文建议的5克。免开火的前提是已有热饭和炼好的猪油。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "米饭",
+      "quantity": "200克（热）"
+    },
+    {
+      "name": "猪油",
+      "quantity": "15克"
+    },
+    {
+      "name": "生抽",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "老抽",
+      "quantity": "2毫升"
+    },
+    {
+      "name": "葱",
+      "quantity": "5克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "铺底",
+      "text": "把熟猪油放在碗底，再盛入刚煮好的热米饭。",
+      "uses": [
+        "米饭",
+        "猪油"
+      ]
+    },
+    {
+      "title": "拌饭",
+      "text": "淋生抽和老抽，撒葱花，趁热翻拌到饭粒上色均匀。",
+      "uses": [
+        "米饭",
+        "猪油",
+        "生抽",
+        "老抽",
+        "葱"
+      ]
+    }
+  ]
+}

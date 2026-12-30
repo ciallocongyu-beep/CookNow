@@ -1,0 +1,78 @@
+{
+  "id": "r166",
+  "name": "蛋煎糍粑",
+  "art": 166,
+  "kind": "早餐",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "levelReason": "用现成糍粑，两面蘸蛋液后小火煎",
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "清甜",
+  "intro": "糍粑外面裹一层蛋，煎到里面发软、外面金黄。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "蛋煎糍粑",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/breakfast/%E8%9B%8B%E7%85%8E%E7%B3%8D%E7%B2%91.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "a233da8af1a81de3be18aa931a945c4baea8a2d9",
+    "path": "dishes/breakfast/蛋煎糍粑.md",
+    "note": "原文备料写油10～15毫升，下锅写10毫升。红糖在用量与附加说明中列出，未指定加入时机。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "糍粑",
+      "quantity": "2块"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "1个"
+    },
+    {
+      "name": "盐",
+      "quantity": "2克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10～15毫升"
+    },
+    {
+      "name": "红糖",
+      "quantity": "10克（按口味）"
+    }
+  ],
+  "steps": [
+    {
+      "title": "裹蛋液",
+      "text": "糍粑切成长方小块。鸡蛋加盐打散，让糍粑两面都蘸上蛋液。",
+      "uses": [
+        "糍粑",
+        "鸡蛋",
+        "盐"
+      ]
+    },
+    {
+      "title": "小火煎软",
+      "text": "锅里先加10毫升油，糍粑留出空隙排好。小火慢煎，变软后把剩余蛋液淋在表面。",
+      "uses": [
+        "食用油",
+        "糍粑",
+        "鸡蛋"
+      ]
+    },
+    {
+      "title": "翻面",
+      "text": "翻动糍粑，煎到两面金黄、鸡蛋完全凝固。原文另列按口味搭配的红糖。",
+      "uses": [
+        "糍粑",
+        "鸡蛋",
+        "红糖"
+      ]
+    }
+  ]
+}

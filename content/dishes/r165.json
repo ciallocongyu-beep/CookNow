@@ -1,0 +1,83 @@
+{
+  "id": "r165",
+  "name": "银耳莲子羹",
+  "art": 165,
+  "kind": "甜品饮品",
+  "minutes": null,
+  "timeLabel": "泡2小时再熬约1个半小时",
+  "level": 1,
+  "levelReason": "主要是泡发和等待，按顺序加料就好",
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清甜",
+  "intro": "银耳和莲子一起熬到汤稠，冰糖分两次放。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "银耳莲子粥",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/soup/%E9%93%B6%E8%80%B3%E8%8E%B2%E5%AD%90%E7%B2%A5/%E9%93%B6%E8%80%B3%E8%8E%B2%E5%AD%90%E7%B2%A5.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "f2a17610c8fb76c74dd9f2625c08e6e04c97b3be",
+    "path": "dishes/soup/银耳莲子粥/银耳莲子粥.md",
+    "note": "原名银耳莲子粥，配方里没有大米。原文未说明银耳重量的干湿状态，按原数注明，原文约3.5小时另有末段搅拌时间。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "银耳",
+      "quantity": "60克"
+    },
+    {
+      "name": "莲子",
+      "quantity": "20克（去心）"
+    },
+    {
+      "name": "红枣",
+      "quantity": "6克"
+    },
+    {
+      "name": "枸杞",
+      "quantity": "5～6克"
+    },
+    {
+      "name": "冰糖",
+      "quantity": "10～20克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "泡发",
+      "text": "银耳、去心莲子洗净，加清水放冰箱冷藏浸泡2小时。红枣单独泡10～20分钟，枸杞洗好。",
+      "uses": [
+        "银耳",
+        "莲子",
+        "红枣",
+        "枸杞"
+      ],
+      "seconds": 7200
+    },
+    {
+      "title": "熬汤",
+      "text": "锅内烧开600毫升水，依次放入银耳、莲子和红枣，再沸后加盖转中火，熬约1小时，留意水量。",
+      "uses": [
+        "银耳",
+        "莲子",
+        "红枣"
+      ],
+      "seconds": 3600
+    },
+    {
+      "title": "两次加糖",
+      "text": "下5～10克冰糖和枸杞，转小火再熬30分钟。汤汁发稠时放余下冰糖，搅5～10分钟至融化。",
+      "uses": [
+        "冰糖",
+        "枸杞",
+        "银耳"
+      ],
+      "seconds": 1800
+    }
+  ],
+  "alsoNeeds": "冰箱"
+}

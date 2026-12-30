@@ -1,0 +1,46 @@
+{
+  "id": "r157",
+  "name": "蒸红薯",
+  "art": 157,
+  "kind": "早餐",
+  "minutes": 45,
+  "timeLabel": null,
+  "level": 1,
+  "levelReason": "不用削皮切块，能轻松扎穿就是蒸软了",
+  "tools": [
+    "蒸锅"
+  ],
+  "taste": "清甜",
+  "intro": "红薯连皮蒸，掰开就能吃到软甜的薯肉。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "蒸红薯",
+    "author": "花式炒咸菜",
+    "url": "https://home.meishichina.com/recipe-489880.html",
+    "note": "原文总耗时标为三刻钟。作者示例里的小红薯用了32分钟，大小不同，未设统一倒计时。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "红薯",
+      "quantity": "适量（烟薯）"
+    }
+  ],
+  "steps": [
+    {
+      "title": "上锅",
+      "text": "把烟薯表面的泥洗净，蒸锅添足水，薯放在蒸屉上。",
+      "uses": [
+        "红薯"
+      ]
+    },
+    {
+      "title": "蒸至绵软",
+      "text": "大火把水烧开，再转中火。用筷子试最厚的位置，能轻松穿透就可以取出。",
+      "uses": [
+        "红薯"
+      ]
+    }
+  ]
+}

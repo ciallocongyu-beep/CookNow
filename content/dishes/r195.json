@@ -1,0 +1,95 @@
+{
+  "id": "r195",
+  "name": "肉末炸酱面",
+  "art": 195,
+  "kind": "主食",
+  "minutes": 30,
+  "timeLabel": null,
+  "level": 3,
+  "levelReason": "要切细菜码、炒肉收酱，另锅煮面并迅速过水沥干",
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "肉末、豆瓣酱和甜面酱炒到浓稠，再和面条、黄瓜丝拌匀。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "炸酱面",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E7%82%B8%E9%85%B1%E9%9D%A2.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "67d383075c6dd1629ea36b21d74b54156a0a452d",
+    "path": "dishes/staple/炸酱面.md",
+    "note": "取原文挂面分支，肉末选猪肉，菜码选黄瓜。原文必备清单写蒜，计算和操作实际用葱，按操作列料。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "猪肉末",
+      "quantity": "150克"
+    },
+    {
+      "name": "面条",
+      "quantity": "150克（挂面）"
+    },
+    {
+      "name": "葱",
+      "quantity": "15克"
+    },
+    {
+      "name": "黄瓜",
+      "quantity": "35克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10克"
+    },
+    {
+      "name": "豆瓣酱",
+      "quantity": "20克"
+    },
+    {
+      "name": "甜面酱",
+      "quantity": "20克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备菜码",
+      "text": "黄瓜洗净切丝，葱切碎，分开放置。",
+      "uses": [
+        "黄瓜",
+        "葱"
+      ]
+    },
+    {
+      "title": "炸酱",
+      "text": "炒锅烧热放油，葱和肉末一起下锅，炒散至熟透。加入豆瓣酱、甜面酱，继续炒到略稠，盛出。",
+      "uses": [
+        "食用油",
+        "葱",
+        "猪肉末",
+        "豆瓣酱",
+        "甜面酱"
+      ]
+    },
+    {
+      "title": "煮面",
+      "text": "准备一碗凉开水。另用汤锅煮挂面，到中心没有白芯，捞出过一下凉开水，立刻沥水。",
+      "uses": [
+        "面条"
+      ]
+    },
+    {
+      "title": "拌匀",
+      "text": "面条先与肉酱拌开，再加入黄瓜丝，翻匀后食用。",
+      "uses": [
+        "面条",
+        "猪肉末",
+        "黄瓜"
+      ]
+    }
+  ],
+  "alsoNeeds": "汤锅"
+}

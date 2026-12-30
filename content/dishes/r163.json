@@ -1,0 +1,59 @@
+{
+  "id": "r163",
+  "name": "话梅毛豆",
+  "art": 163,
+  "kind": "蛋蔬",
+  "minutes": 45,
+  "timeLabel": "35～45分钟",
+  "level": 1,
+  "levelReason": "盐水泡过豆荚后，和话梅同锅煮熟",
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "酸甜",
+  "intro": "煮毛豆时放几颗话梅，豆仁里也带上一点咸酸。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "话梅煮毛豆",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E8%AF%9D%E6%A2%85%E7%85%AE%E6%AF%9B%E8%B1%86/%E8%AF%9D%E6%A2%85%E7%85%AE%E6%AF%9B%E8%B1%86.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "d5af011210667cac3ed2107c5e6e5432ce3b901c",
+    "path": "dishes/vegetable_dish/话梅煮毛豆/话梅煮毛豆.md"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "毛豆",
+      "quantity": "300克（带荚）"
+    },
+    {
+      "name": "话梅",
+      "quantity": "6颗"
+    },
+    {
+      "name": "盐",
+      "quantity": "2克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "泡豆荚",
+      "text": "毛豆洗净，清水中加盐，将毛豆浸泡15分钟。",
+      "uses": [
+        "毛豆",
+        "盐"
+      ],
+      "seconds": 900
+    },
+    {
+      "title": "加话梅煮",
+      "text": "锅里备好开水，放入毛豆和话梅，煮20～30分钟。确认豆仁完全熟透，捞出剥荚食用。",
+      "uses": [
+        "毛豆",
+        "话梅"
+      ]
+    }
+  ]
+}

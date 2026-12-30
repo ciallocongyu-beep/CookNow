@@ -1,0 +1,123 @@
+{
+  "id": "r179",
+  "name": "皮蛋瘦肉粥",
+  "art": 179,
+  "kind": "早餐",
+  "minutes": 90,
+  "timeLabel": null,
+  "level": 2,
+  "levelReason": "主料、青菜和调味汁要分开准备，出锅前再合起来",
+  "tools": [
+    "电饭煲"
+  ],
+  "taste": "咸香",
+  "intro": "皮蛋蛋黄揉碎进粥，蛋白留成小块，起锅时拌入生菜和葱花。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "皮蛋瘦肉粥",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/soup/%E7%9A%AE%E8%9B%8B%E7%98%A6%E8%82%89%E7%B2%A5.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "b5a763e6a6555d44a83ee1f401fd452b0b726fae",
+    "path": "dishes/soup/皮蛋瘦肉粥.md",
+    "note": "大米依原文用量杯按体积计，瘦肉选用猪肉。煮粥程序时长随设备变化。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "大米",
+      "quantity": "150毫升"
+    },
+    {
+      "name": "皮蛋",
+      "quantity": "2个"
+    },
+    {
+      "name": "猪肉",
+      "quantity": "100克（瘦肉）"
+    },
+    {
+      "name": "葱",
+      "quantity": "1棵"
+    },
+    {
+      "name": "香菜",
+      "quantity": "1棵"
+    },
+    {
+      "name": "生菜",
+      "quantity": "4片"
+    },
+    {
+      "name": "姜",
+      "quantity": "拇指大1块"
+    },
+    {
+      "name": "酱油",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "蚝油",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "2克"
+    },
+    {
+      "name": "胡椒粉",
+      "quantity": "1克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "准备米和肉",
+      "text": "淘好米放入内胆，加1升饮用水。瘦肉沥水，用食用油揉匀后放入内胆。",
+      "uses": [
+        "大米",
+        "猪肉",
+        "食用油"
+      ]
+    },
+    {
+      "title": "加入皮蛋",
+      "text": "皮蛋去壳对切，蛋白切小块，蛋黄揉碎。和去皮切丝的姜一起入锅，启动煮粥程序。",
+      "uses": [
+        "皮蛋",
+        "姜",
+        "大米"
+      ]
+    },
+    {
+      "title": "分开备料",
+      "text": "将洗净的葱、香菜和生菜分别切碎。另用碗调匀酱油、蚝油、盐和胡椒粉。",
+      "uses": [
+        "葱",
+        "香菜",
+        "生菜",
+        "酱油",
+        "蚝油",
+        "盐",
+        "胡椒粉"
+      ]
+    },
+    {
+      "title": "拌入配菜",
+      "text": "确认瘦肉和米都煮熟。生菜单独用热水烫过，与葱、香菜和料汁拌入热粥。",
+      "uses": [
+        "猪肉",
+        "大米",
+        "生菜",
+        "葱",
+        "香菜",
+        "酱油"
+      ]
+    }
+  ],
+  "alsoNeeds": "热水"
+}

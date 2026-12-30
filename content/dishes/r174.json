@@ -1,0 +1,80 @@
+{
+  "id": "r174",
+  "name": "冬瓜虾皮汤",
+  "art": 174,
+  "kind": "汤羹",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 1,
+  "levelReason": "切块后用同一个锅炒香、加水煮",
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清淡",
+  "intro": "姜末先炒出虾皮的香味，再把冬瓜煮到软透。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "冬瓜虾皮汤",
+    "author": "米拉Miira",
+    "url": "https://home.meishichina.com/recipe-405641.html",
+    "note": "原配方各项均为适量，未列肉末，按原文食材表整理这碗清汤。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "冬瓜",
+      "quantity": "适量"
+    },
+    {
+      "name": "虾皮",
+      "quantity": "适量"
+    },
+    {
+      "name": "葱",
+      "quantity": "适量"
+    },
+    {
+      "name": "姜",
+      "quantity": "适量（嫩姜）"
+    },
+    {
+      "name": "食用油",
+      "quantity": "适量"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备料",
+      "text": "冬瓜切成小块，虾皮用清水洗几遍，沥去水。嫩姜切碎，葱切丝。",
+      "uses": [
+        "冬瓜",
+        "虾皮",
+        "姜",
+        "葱"
+      ]
+    },
+    {
+      "title": "煮汤",
+      "text": "锅里放油，嫩姜和虾皮炒香，加入冬瓜和水，大火烧开再小火炖到冬瓜熟软。",
+      "uses": [
+        "食用油",
+        "姜",
+        "虾皮",
+        "冬瓜"
+      ]
+    },
+    {
+      "title": "调味",
+      "text": "关火后用盐调味，盛入碗里，撒葱丝。",
+      "uses": [
+        "盐",
+        "葱"
+      ]
+    }
+  ]
+}

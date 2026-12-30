@@ -1,0 +1,84 @@
+{
+  "id": "r161",
+  "name": "麻酱油麦菜",
+  "art": 161,
+  "kind": "蛋蔬",
+  "minutes": null,
+  "timeLabel": "十几分钟",
+  "level": 1,
+  "levelReason": "只需切段、调汁、拌菜，不用炒锅",
+  "tools": [
+    "免开火"
+  ],
+  "taste": "酸香",
+  "intro": "油麦菜切成短段，裹上芝麻酱和蒜调成的酸香汁。",
+  "portion": "1～2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "凉拌油麦菜",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E6%B2%B9%E9%BA%A6%E8%8F%9C.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "0bc4b13c341a9eb6b8ddaa21528ea868401041b0",
+    "path": "dishes/vegetable_dish/凉拌油麦菜.md",
+    "note": "来源的蒜量写作两头，用量较大，保留原单位供核对。原文只写十几分钟，未折成确定时长。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "油麦菜",
+      "quantity": "1棵（约200克）"
+    },
+    {
+      "name": "醋",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "酱油",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "芝麻酱",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "香油",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "白糖",
+      "quantity": "5克"
+    },
+    {
+      "name": "蚝油",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "蒜",
+      "quantity": "原文2头"
+    }
+  ],
+  "steps": [
+    {
+      "title": "调麻酱汁",
+      "text": "蒜拍碎切末。把芝麻酱、醋、酱油、香油、糖和蚝油搅匀，拌入蒜末。",
+      "uses": [
+        "蒜",
+        "芝麻酱",
+        "醋",
+        "酱油",
+        "香油",
+        "白糖",
+        "蚝油"
+      ]
+    },
+    {
+      "title": "拌油麦菜",
+      "text": "选可生食的鲜嫩油麦菜，洗净沥水，切成不超过4厘米的段。放入大碗，倒汁拌匀。",
+      "uses": [
+        "油麦菜",
+        "芝麻酱"
+      ]
+    }
+  ]
+}

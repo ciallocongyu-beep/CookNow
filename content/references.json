@@ -2812,5 +2812,888 @@
       "蒜": "按口味",
       "食用油": "炸茄300毫升，另备15～30毫升炒酱"
     }
+  },
+  "r155": {
+    "name": "白水煮蛋",
+    "url": "https://home.meishichina.com/recipe-528387.html",
+    "author": "纪念旅行",
+    "timers": [
+      480,
+      300
+    ],
+    "title": "水煮蛋碎",
+    "portion": "1个",
+    "quantities": {
+      "鸡蛋": "1个"
+    }
+  },
+  "r156": {
+    "name": "香煎荷包蛋",
+    "url": "https://home.meishichina.com/recipe-393260.html",
+    "author": "四月豆",
+    "timers": [],
+    "title": "荷包蛋",
+    "portion": "2个",
+    "quantities": {
+      "鸡蛋": "2个",
+      "食用油": "少许",
+      "酱油": "适量"
+    }
+  },
+  "r157": {
+    "name": "蒸红薯",
+    "url": "https://home.meishichina.com/recipe-489880.html",
+    "author": "花式炒咸菜",
+    "timers": [],
+    "title": "蒸红薯",
+    "portion": "原配方",
+    "quantities": {
+      "红薯": "适量（烟薯）"
+    }
+  },
+  "r158": {
+    "name": "清蒸山药",
+    "url": "https://home.meishichina.com/recipe-602763.html",
+    "author": "阳台上的草莓",
+    "timers": [
+      900
+    ],
+    "title": "清蒸麻山药",
+    "portion": "原配方",
+    "quantities": {
+      "山药": "适量（麻山药）",
+      "白糖": "2勺"
+    }
+  },
+  "r159": {
+    "name": "香蕉奶昔",
+    "url": "https://home.meishichina.com/recipe-321673.html",
+    "author": "乔见i",
+    "timers": [
+      30
+    ],
+    "title": "香蕉奶昔",
+    "portion": "原配方",
+    "quantities": {
+      "香蕉": "200克（约2根）",
+      "牛奶": "500毫升",
+      "白糖": "10克"
+    }
+  },
+  "r160": {
+    "name": "酸奶水果沙拉",
+    "url": "https://home.meishichina.com/recipe-371845.html",
+    "author": "青香",
+    "timers": [],
+    "title": "酸奶水果沙拉",
+    "portion": "原配方",
+    "quantities": {
+      "香蕉": "1根",
+      "沙糖桔": "4个",
+      "苹果": "1个",
+      "酸奶": "200克",
+      "蜂蜜": "30克",
+      "炼乳": "20克"
+    }
+  },
+  "r161": {
+    "name": "麻酱油麦菜",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E6%B2%B9%E9%BA%A6%E8%8F%9C.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [],
+    "title": "凉拌油麦菜",
+    "portion": "1～2人份",
+    "quantities": {
+      "油麦菜": "1棵（约200克）",
+      "醋": "15毫升",
+      "酱油": "5毫升",
+      "芝麻酱": "10毫升",
+      "香油": "5毫升",
+      "白糖": "5克",
+      "蚝油": "10毫升",
+      "蒜": "原文2头"
+    }
+  },
+  "r162": {
+    "name": "蒜炒小青菜",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E7%82%92%E9%9D%92%E8%8F%9C.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      60,
+      120
+    ],
+    "title": "炒青菜",
+    "portion": "1人份",
+    "quantities": {
+      "上海青": "100克",
+      "蒜": "2瓣",
+      "食用油": "10～15毫升",
+      "盐": "2克",
+      "白糖": "5克"
+    }
+  },
+  "r163": {
+    "name": "话梅毛豆",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E8%AF%9D%E6%A2%85%E7%85%AE%E6%AF%9B%E8%B1%86/%E8%AF%9D%E6%A2%85%E7%85%AE%E6%AF%9B%E8%B1%86.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      900
+    ],
+    "title": "话梅煮毛豆",
+    "portion": "原配方",
+    "quantities": {
+      "毛豆": "300克（带荚）",
+      "话梅": "6颗",
+      "盐": "2克"
+    }
+  },
+  "r164": {
+    "name": "酒酿小圆子",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E9%86%AA%E7%B3%9F%E5%B0%8F%E6%B1%A4%E5%9C%86.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      480,
+      120
+    ],
+    "title": "醪糟小汤圆",
+    "portion": "1～2人份",
+    "quantities": {
+      "小汤圆": "250克",
+      "醪糟": "50克",
+      "枸杞": "5颗",
+      "白糖": "按口味"
+    }
+  },
+  "r165": {
+    "name": "银耳莲子羹",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/soup/%E9%93%B6%E8%80%B3%E8%8E%B2%E5%AD%90%E7%B2%A5/%E9%93%B6%E8%80%B3%E8%8E%B2%E5%AD%90%E7%B2%A5.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      7200,
+      3600,
+      1800
+    ],
+    "title": "银耳莲子粥",
+    "portion": "1人份",
+    "quantities": {
+      "银耳": "60克",
+      "莲子": "20克（去心）",
+      "红枣": "6克",
+      "枸杞": "5～6克",
+      "冰糖": "10～20克"
+    }
+  },
+  "r166": {
+    "name": "蛋煎糍粑",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/breakfast/%E8%9B%8B%E7%85%8E%E7%B3%8D%E7%B2%91.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [],
+    "title": "蛋煎糍粑",
+    "portion": "原配方",
+    "quantities": {
+      "糍粑": "2块",
+      "鸡蛋": "1个",
+      "盐": "2克",
+      "食用油": "10～15毫升",
+      "红糖": "10克（按口味）"
+    }
+  },
+  "r167": {
+    "name": "猪油拌饭",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E7%8C%AA%E6%B2%B9%E6%8B%8C%E9%A5%AD.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [],
+    "title": "猪油拌饭",
+    "portion": "1人份",
+    "quantities": {
+      "米饭": "200克（热）",
+      "猪油": "15克",
+      "生抽": "5毫升",
+      "老抽": "2毫升",
+      "葱": "5克"
+    }
+  },
+  "r168": {
+    "name": "酱拌荞麦面",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E9%85%B1%E6%8B%8C%E8%8D%9E%E9%BA%A6%E9%9D%A2/%E9%85%B1%E6%8B%8C%E8%8D%9E%E9%BA%A6%E9%9D%A2.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [],
+    "title": "酱拌荞麦面",
+    "portion": "1人份",
+    "quantities": {
+      "荞麦面": "100克",
+      "黄瓜": "半根",
+      "胡萝卜": "半根",
+      "老干妈": "20毫升"
+    }
+  },
+  "r169": {
+    "name": "三文鱼炊饭",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E7%94%B5%E9%A5%AD%E7%85%B2%E4%B8%89%E6%96%87%E9%B1%BC%E7%82%8A%E9%A5%AD/%E7%94%B5%E9%A5%AD%E7%85%B2%E4%B8%89%E6%96%87%E9%B1%BC%E7%82%8A%E9%A5%AD.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [],
+    "title": "电饭煲三文鱼炊饭",
+    "portion": "1人份",
+    "quantities": {
+      "大米": "50克",
+      "三文鱼": "300克（去骨）",
+      "黄油": "1汤匙（有盐）"
+    }
+  },
+  "r170": {
+    "name": "空气炸锅薯条",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/semi-finished/%E7%82%B8%E8%96%AF%E6%9D%A1/%E7%82%B8%E8%96%AF%E6%9D%A1.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      300,
+      1200
+    ],
+    "title": "炸薯条",
+    "portion": "1份小食",
+    "quantities": {
+      "速冻薯条": "约100克（小食）"
+    }
+  },
+  "r171": {
+    "name": "龟苓膏",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/dessert/%E9%BE%9F%E8%8B%93%E8%86%8F/%E9%BE%9F%E8%8B%93%E8%86%8F.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [],
+    "title": "龟苓膏",
+    "portion": "3～4小碗",
+    "quantities": {
+      "龟苓膏粉": "25克",
+      "白糖": "100克"
+    }
+  },
+  "r172": {
+    "name": "袋装螺蛳粉",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E8%9E%BA%E8%9B%B3%E7%B2%89.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [],
+    "title": "螺蛳粉",
+    "portion": "1人份",
+    "quantities": {
+      "袋装螺蛳粉": "1包（水煮型）"
+    }
+  },
+  "r173": {
+    "name": "牛奶炖蛋",
+    "url": "https://home.meishichina.com/recipe-402084.html",
+    "author": "陶桃あ",
+    "timers": [],
+    "title": "牛奶炖蛋",
+    "portion": "原配方",
+    "quantities": {
+      "鸡蛋": "2个",
+      "牛奶": "1袋（原文未注明容量）",
+      "白糖": "15克"
+    }
+  },
+  "r174": {
+    "name": "冬瓜虾皮汤",
+    "url": "https://home.meishichina.com/recipe-405641.html",
+    "author": "米拉Miira",
+    "timers": [],
+    "title": "冬瓜虾皮汤",
+    "portion": "原配方",
+    "quantities": {
+      "冬瓜": "适量",
+      "虾皮": "适量",
+      "葱": "适量",
+      "姜": "适量（嫩姜）",
+      "食用油": "适量",
+      "盐": "适量"
+    }
+  },
+  "r175": {
+    "name": "凉拌木耳",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E6%9C%A8%E8%80%B3/%E5%87%89%E6%8B%8C%E6%9C%A8%E8%80%B3.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      2700
+    ],
+    "title": "凉拌木耳",
+    "portion": "1人份",
+    "quantities": {
+      "干木耳": "20克",
+      "蒜": "2～3瓣",
+      "辣椒": "2个（小米辣）",
+      "盐": "2克",
+      "白糖": "5～10克",
+      "生抽": "15毫升",
+      "醋": "15毫升",
+      "香油": "5毫升"
+    }
+  },
+  "r176": {
+    "name": "黄瓜火腿炒蛋",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E9%B8%A1%E8%9B%8B%E7%81%AB%E8%85%BF%E7%82%92%E9%BB%84%E7%93%9C.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      60
+    ],
+    "title": "鸡蛋火腿炒黄瓜",
+    "portion": "1人份",
+    "quantities": {
+      "黄瓜": "1根（约200克）",
+      "鸡蛋": "2个",
+      "火腿肠": "1根（约40克）",
+      "食用油": "10毫升",
+      "生抽": "3毫升",
+      "盐": "2克"
+    }
+  },
+  "r177": {
+    "name": "豆豉鲮鱼油麦菜",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E8%B1%86%E8%B1%89%E9%B2%AE%E9%B1%BC%E6%B2%B9%E9%BA%A6%E8%8F%9C/%E8%B1%86%E8%B1%89%E9%B2%AE%E9%B1%BC%E6%B2%B9%E9%BA%A6%E8%8F%9C.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [],
+    "title": "豆豉鲮鱼油麦菜",
+    "portion": "约2人份",
+    "quantities": {
+      "油麦菜": "500克",
+      "豆豉鲮鱼罐头": "1罐（约250克）",
+      "蒜": "4瓣",
+      "生抽": "20克",
+      "白糖": "3克",
+      "食用油": "15毫升"
+    }
+  },
+  "r178": {
+    "name": "烤箱烤鸡翅",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E7%83%A4%E9%B8%A1%E7%BF%85.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [],
+    "title": "烤鸡翅",
+    "portion": "1人份",
+    "quantities": {
+      "鸡翅": "3～4个",
+      "盐": "2克",
+      "黑胡椒": "1克（粉）",
+      "酱油": "3毫升",
+      "料酒": "3毫升"
+    }
+  },
+  "r179": {
+    "name": "皮蛋瘦肉粥",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/soup/%E7%9A%AE%E8%9B%8B%E7%98%A6%E8%82%89%E7%B2%A5.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [],
+    "title": "皮蛋瘦肉粥",
+    "portion": "原配方",
+    "quantities": {
+      "大米": "150毫升",
+      "皮蛋": "2个",
+      "猪肉": "100克（瘦肉）",
+      "葱": "1棵",
+      "香菜": "1棵",
+      "生菜": "4片",
+      "姜": "拇指大1块",
+      "酱油": "5毫升",
+      "蚝油": "5毫升",
+      "盐": "2克",
+      "胡椒粉": "1克",
+      "食用油": "10毫升"
+    }
+  },
+  "r180": {
+    "name": "土豆粉蒸肉",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E7%B2%89%E8%92%B8%E8%82%89.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      1800,
+      3600
+    ],
+    "title": "粉蒸肉",
+    "portion": "原操作用量",
+    "quantities": {
+      "五花肉": "500克",
+      "蒸肉米粉": "100克",
+      "生抽": "15毫升",
+      "老抽": "10毫升",
+      "料酒": "15毫升",
+      "豆瓣酱": "10克（郫县）",
+      "姜": "10克",
+      "蒜": "10克",
+      "白糖": "5克",
+      "土豆": "300克"
+    }
+  },
+  "r181": {
+    "name": "水煮牛肉",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E6%B0%B4%E7%85%AE%E7%89%9B%E8%82%89/%E6%B0%B4%E7%85%AE%E7%89%9B%E8%82%89.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      900
+    ],
+    "title": "水煮牛肉",
+    "portion": "2人份",
+    "quantities": {
+      "牛肉": "300克",
+      "豆芽": "100克",
+      "鸡蛋": "1个",
+      "香菜": "5根",
+      "豆瓣酱": "10克",
+      "料酒": "10毫升",
+      "淀粉": "15克",
+      "辣椒粉": "5克",
+      "姜": "20克",
+      "蒜": "3瓣",
+      "红椒": "1根（辣）",
+      "蚝油": "8克",
+      "食用油": "炒底料和淋油，量未注明"
+    }
+  },
+  "r182": {
+    "name": "老式锅包肉",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E8%80%81%E5%BC%8F%E9%94%85%E5%8C%85%E8%82%89/%E8%80%81%E5%BC%8F%E9%94%85%E5%8C%85%E8%82%89.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      3600,
+      900,
+      30
+    ],
+    "title": "老式锅包肉",
+    "portion": "约2人份",
+    "quantities": {
+      "猪里脊": "300克",
+      "料酒": "5毫升",
+      "葱": "50克（大葱）",
+      "姜": "30克",
+      "蒜": "3～4瓣",
+      "胡萝卜": "10克",
+      "香菜": "10克",
+      "盐": "5克",
+      "生抽": "4克",
+      "白醋": "55克",
+      "白糖": "65克",
+      "土豆淀粉": "170克",
+      "食用油": "炸制约1升，挂浆另用3毫升"
+    }
+  },
+  "r183": {
+    "name": "菠萝咕噜肉",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E5%92%95%E5%99%9C%E8%82%89.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      1200,
+      180,
+      120
+    ],
+    "title": "咕噜肉",
+    "portion": "原配方",
+    "quantities": {
+      "猪肉": "100克（梅头肉）",
+      "青椒": "25克",
+      "菠萝罐头": "75克（果肉）",
+      "盐": "3/4茶匙",
+      "番茄酱": "4汤匙",
+      "白醋": "2茶匙",
+      "蒜": "1汤匙（蒜蓉）",
+      "生抽": "半茶匙",
+      "淀粉": "6汤匙另加2.5茶匙",
+      "白糖": "2汤匙",
+      "食用油": "炸制500毫升，炒酱1茶匙"
+    }
+  },
+  "r184": {
+    "name": "红烧猪蹄",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E7%BA%A2%E7%83%A7%E7%8C%AA%E8%B9%84/%E7%BA%A2%E7%83%A7%E7%8C%AA%E8%B9%84.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      900,
+      60,
+      30
+    ],
+    "title": "红烧猪蹄",
+    "portion": "3～4人份",
+    "quantities": {
+      "猪蹄": "2～3根",
+      "食用油": "30毫升",
+      "香叶": "2片",
+      "姜": "5片",
+      "葱": "半根",
+      "桂皮": "1块",
+      "冰糖": "7～8粒",
+      "料酒": "30毫升",
+      "生抽": "20毫升",
+      "老抽": "20毫升",
+      "盐": "8克",
+      "八角": "4个"
+    }
+  },
+  "r185": {
+    "name": "口水鸡",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E5%8F%A3%E6%B0%B4%E9%B8%A1/%E5%8F%A3%E6%B0%B4%E9%B8%A1.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      1200
+    ],
+    "title": "口水鸡",
+    "portion": "原配方",
+    "quantities": {
+      "整鸡": "取半只（约500克）",
+      "食用油": "20毫升",
+      "辣椒粉": "20克",
+      "花椒": "30颗，另取花椒粉5克",
+      "生花生": "10颗（原文另标30克）",
+      "葱": "2棵（约50克）",
+      "姜": "约20克",
+      "蒜": "10克",
+      "白糖": "5克",
+      "生抽": "5毫升",
+      "醋": "5毫升",
+      "味精": "5克",
+      "香菜": "5克",
+      "盐": "未注明",
+      "香油": "未注明",
+      "冰块": "制冰水用，量未注明"
+    }
+  },
+  "r186": {
+    "name": "梅菜扣肉",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E6%A2%85%E8%8F%9C%E6%89%A3%E8%82%89/%E6%A2%85%E8%8F%9C%E6%89%A3%E8%82%89.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      3600,
+      1200,
+      2700
+    ],
+    "title": "梅菜扣肉",
+    "portion": "原配方",
+    "quantities": {
+      "五花肉": "200克",
+      "梅干菜": "30克",
+      "五香粉": "2克",
+      "食用油": "300毫升",
+      "白糖": "5克",
+      "老抽": "30毫升",
+      "辣椒": "1个（小米椒）",
+      "蒜": "10克",
+      "盐": "2克",
+      "鸡精": "2克"
+    }
+  },
+  "r187": {
+    "name": "啤酒鸭",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E5%95%A4%E9%85%92%E9%B8%AD/%E5%95%A4%E9%85%92%E9%B8%AD.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      1800
+    ],
+    "title": "啤酒鸭",
+    "portion": "半只鸭",
+    "quantities": {
+      "鸭肉": "半只（约1千克）",
+      "啤酒": "800毫升",
+      "生抽": "10～15毫升",
+      "老抽": "5～10毫升",
+      "姜": "5片",
+      "蒜": "12瓣",
+      "冰糖": "10克",
+      "干辣椒": "5个",
+      "料酒": "30毫升",
+      "盐": "8克",
+      "鸡精": "5克",
+      "丁香": "4颗",
+      "八角": "3个",
+      "香叶": "3片",
+      "豆瓣酱": "20克",
+      "食用油": "约100毫升"
+    }
+  },
+  "r188": {
+    "name": "新疆大盘鸡",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E6%96%B0%E7%96%86%E5%A4%A7%E7%9B%98%E9%B8%A1/%E6%96%B0%E7%96%86%E5%A4%A7%E7%9B%98%E9%B8%A1.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      300
+    ],
+    "title": "新疆大盘鸡",
+    "portion": "2人份",
+    "quantities": {
+      "鸡腿": "2只大鸡腿（约1千克）",
+      "土豆": "约750克",
+      "葱": "100克（大葱）",
+      "青椒": "50克",
+      "红椒": "50克",
+      "白糖": "20克",
+      "干辣椒": "5个（干线椒）",
+      "蒜": "4瓣",
+      "食用油": "50克",
+      "花椒": "未注明",
+      "香叶": "未注明",
+      "香果": "未注明",
+      "盐": "5克，浸泡另用少许",
+      "生抽": "7毫升",
+      "蚝油": "10克",
+      "料酒": "100克"
+    }
+  },
+  "r189": {
+    "name": "小酥肉",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E5%B0%8F%E9%85%A5%E8%82%89.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      300,
+      1800,
+      900
+    ],
+    "title": "小酥肉",
+    "portion": "原配方",
+    "quantities": {
+      "猪肉": "500克（去皮）",
+      "鸡蛋": "2个（取蛋清）",
+      "面粉": "30克",
+      "红薯淀粉": "120克",
+      "姜": "20克",
+      "葱": "15克",
+      "料酒": "15克",
+      "盐": "4克",
+      "十三香": "2克",
+      "胡椒粉": "3克",
+      "味精": "5克",
+      "鸡精": "5克",
+      "花椒": "6克（碎粒各半）",
+      "生抽": "8克",
+      "食用油": "按锅具调整（炸制用）"
+    }
+  },
+  "r190": {
+    "name": "阳朔啤酒鱼",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/aquatic/%E9%98%B3%E6%9C%94%E5%95%A4%E9%85%92%E9%B1%BC/%E9%98%B3%E6%9C%94%E5%95%A4%E9%85%92%E9%B1%BC.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      900
+    ],
+    "title": "阳朔啤酒鱼",
+    "portion": "1条鱼",
+    "quantities": {
+      "鲤鱼": "1条（约750克）",
+      "料酒": "15毫升",
+      "啤酒": "330毫升",
+      "番茄": "2个（约300克）",
+      "青椒": "2个（约150克）",
+      "红椒": "1个（约80克）",
+      "蒜": "6瓣",
+      "姜": "约20克",
+      "葱": "2根",
+      "桂林辣椒酱": "15克",
+      "生抽": "15毫升",
+      "老抽": "5毫升",
+      "白糖": "5克",
+      "盐": "8克",
+      "食用油": "30毫升"
+    }
+  },
+  "r191": {
+    "name": "糖醋鲤鱼",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/aquatic/%E7%B3%96%E9%86%8B%E9%B2%A4%E9%B1%BC/%E7%B3%96%E9%86%8B%E9%B2%A4%E9%B1%BC.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      1800,
+      1800,
+      20
+    ],
+    "title": "糖醋鲤鱼",
+    "portion": "3人以上",
+    "quantities": {
+      "鲤鱼": "1条（约1.5千克）",
+      "番茄酱": "40克",
+      "白糖": "20克",
+      "白醋": "10克",
+      "淀粉": "210克",
+      "盐": "25克",
+      "葱": "30克",
+      "姜": "30克",
+      "料酒": "25克",
+      "面粉": "100克",
+      "鸡蛋": "1个",
+      "食用油": "约1升（炸制用）"
+    }
+  },
+  "r192": {
+    "name": "水煮鱼片",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/aquatic/%E6%B0%B4%E7%85%AE%E9%B1%BC.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      1800
+    ],
+    "title": "水煮鱼",
+    "portion": "3～5人份",
+    "quantities": {
+      "巴沙鱼": "500克",
+      "花菜": "300克",
+      "生菜": "200克",
+      "豆瓣酱": "40克（红油）",
+      "藤椒油": "10毫升",
+      "菜籽油": "25毫升",
+      "白胡椒": "3克（粉）",
+      "蒜": "2瓣",
+      "盐": "5克",
+      "白糖": "2克"
+    }
+  },
+  "r193": {
+    "name": "扬州炒饭",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E6%89%AC%E5%B7%9E%E7%82%92%E9%A5%AD/%E6%89%AC%E5%B7%9E%E7%82%92%E9%A5%AD.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      60
+    ],
+    "title": "扬州炒饭",
+    "portion": "1～2人份",
+    "quantities": {
+      "米饭": "500克（熟饭）",
+      "鸡蛋": "2～3个",
+      "虾仁": "10～15只",
+      "午餐肉": "150克",
+      "青豆": "30克",
+      "胡萝卜": "30克",
+      "玉米": "30克（粒）",
+      "葱": "1根",
+      "食用油": "30～40毫升",
+      "盐": "原文12～15克，酌减"
+    }
+  },
+  "r194": {
+    "name": "豆角焖面",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E8%B1%86%E8%A7%92%E7%84%96%E9%9D%A2/%E8%B1%86%E8%A7%92%E7%84%96%E9%9D%A2.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      120,
+      300,
+      180
+    ],
+    "title": "豆角焖面",
+    "portion": "1人份",
+    "quantities": {
+      "鲜面条": "300克",
+      "五花肉": "100克",
+      "豆角": "150克",
+      "盐": "2克",
+      "食用油": "10～18毫升",
+      "鸡精": "2克",
+      "生抽": "10毫升",
+      "蚝油": "5克",
+      "十三香": "1克",
+      "老抽": "5毫升",
+      "味精": "1克",
+      "葱": "10克",
+      "姜": "5克",
+      "蒜": "10克"
+    }
+  },
+  "r195": {
+    "name": "肉末炸酱面",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E7%82%B8%E9%85%B1%E9%9D%A2.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [],
+    "title": "炸酱面",
+    "portion": "1人份",
+    "quantities": {
+      "猪肉末": "150克",
+      "面条": "150克（挂面）",
+      "葱": "15克",
+      "黄瓜": "35克",
+      "食用油": "10克",
+      "豆瓣酱": "20克",
+      "甜面酱": "20克"
+    }
+  },
+  "r196": {
+    "name": "红烧茄子",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E7%BA%A2%E7%83%A7%E8%8C%84%E5%AD%90.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [],
+    "title": "红烧茄子",
+    "portion": "2人份",
+    "quantities": {
+      "茄子": "约0.7个（青茄子）",
+      "青椒": "半个",
+      "番茄": "1个",
+      "葱": "半根（大葱）",
+      "蒜": "3瓣",
+      "鸡蛋": "1个",
+      "面粉": "105克",
+      "淀粉": "26.25克",
+      "盐": "8.25克",
+      "酱油": "5克",
+      "食用油": "炸制500毫升，炒制另用5克"
+    }
+  },
+  "r197": {
+    "name": "反沙芋头",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/dessert/%E5%8F%8D%E6%B2%99%E8%8A%8B%E5%A4%B4/%E5%8F%8D%E6%B2%99%E8%8A%8B%E5%A4%B4.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [],
+    "title": "反沙芋头",
+    "portion": "原配方",
+    "quantities": {
+      "芋头": "200克（荔浦芋头）",
+      "白糖": "30克",
+      "葱": "葱花，量未注明",
+      "食用油": "以能没过芋条为准"
+    }
+  },
+  "r198": {
+    "name": "戚风蛋糕",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/dessert/%E6%88%9A%E9%A3%8E%E8%9B%8B%E7%B3%95/%E6%88%9A%E9%A3%8E%E8%9B%8B%E7%B3%95.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      600
+    ],
+    "title": "戚风蛋糕",
+    "portion": "6寸1个",
+    "quantities": {
+      "鸡蛋": "3个",
+      "白糖": "备50克，打发用37.5克",
+      "食用油": "25克",
+      "牛奶": "30克",
+      "低筋面粉": "50克"
+    }
+  },
+  "r199": {
+    "name": "蜂蜜小面包",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/dessert/%E6%97%A0%E5%8E%A8%E5%B8%88%E6%9C%BA%E8%9C%82%E8%9C%9C%E9%9D%A2%E5%8C%85/%E6%97%A0%E5%8E%A8%E5%B8%88%E6%9C%BA%E8%9C%82%E8%9C%9C%E9%9D%A2%E5%8C%85.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [],
+    "title": "无厨师机蜂蜜面包",
+    "portion": "原配方",
+    "quantities": {
+      "高筋面粉": "400克，另备少量蘸底",
+      "牛奶": "200克",
+      "酵母": "4克",
+      "鸡蛋": "1个，另备刷面蛋液",
+      "白糖": "70克",
+      "盐": "2克",
+      "黄油": "30克",
+      "蜂蜜": "20克",
+      "花生油": "烤盘用，量未注明"
+    }
+  },
+  "r200": {
+    "name": "猪肉水饺",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E6%89%8B%E5%B7%A5%E6%B0%B4%E9%A5%BA.md",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "timers": [
+      2700,
+      1800,
+      60
+    ],
+    "title": "手工水饺",
+    "portion": "约20只",
+    "quantities": {
+      "面粉": "200克，防粘另备少许",
+      "香油": "和面2～3毫升，拌馅2毫升",
+      "猪肉末": "250克（瘦）",
+      "姜": "3克",
+      "葱": "15克",
+      "韭菜": "未注明",
+      "蚝油": "2毫升",
+      "生抽": "2毫升",
+      "鸡蛋": "1个（取蛋清）"
+    }
   }
 }

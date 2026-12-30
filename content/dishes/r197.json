@@ -1,0 +1,79 @@
+{
+  "id": "r197",
+  "name": "反沙芋头",
+  "art": 197,
+  "kind": "甜品饮品",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 3,
+  "levelReason": "糖浆要起小泡却不能变色，离火后得不停翻到起沙",
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "清甜",
+  "intro": "炸好的芋条遇到糖浆，离火翻拌到糖霜一层层变白。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "反沙芋头",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/dessert/%E5%8F%8D%E6%B2%99%E8%8A%8B%E5%A4%B4/%E5%8F%8D%E6%B2%99%E8%8A%8B%E5%A4%B4.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "2b9d156e2e95c5a45d58f2389ec2cd16e3616360",
+    "path": "dishes/dessert/反沙芋头/反沙芋头.md",
+    "note": "选用白砂糖。葱和炸油见原文步骤，糖水另用净锅操作，避免水接触热油。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "芋头",
+      "quantity": "200克（荔浦芋头）"
+    },
+    {
+      "name": "白糖",
+      "quantity": "30克"
+    },
+    {
+      "name": "葱",
+      "quantity": "葱花，量未注明"
+    },
+    {
+      "name": "食用油",
+      "quantity": "以能没过芋条为准"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备料",
+      "text": "把芋头切成较粗的长条，沥干表面水分。葱切成葱花。",
+      "uses": [
+        "芋头",
+        "葱"
+      ]
+    },
+    {
+      "title": "炸芋条",
+      "text": "深锅加足够的油，油热后下芋条，炸到浮起、表面微黄，筷子能轻松扎透。确认芋头熟透后捞出。",
+      "uses": [
+        "食用油",
+        "芋头"
+      ]
+    },
+    {
+      "title": "熬糖",
+      "text": "另用干净无热油的锅，放30克白糖和15克水。加热到糖液冒细泡、仍未变色。",
+      "uses": [
+        "白糖"
+      ]
+    },
+    {
+      "title": "离火翻沙",
+      "text": "倒入葱花和芋条，关火后持续轻翻。随着温度下降，表面出现一层白糖霜就能装盘。",
+      "uses": [
+        "葱",
+        "芋头",
+        "白糖"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "r156",
+  "name": "香煎荷包蛋",
+  "art": 156,
+  "kind": "早餐",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "levelReason": "蛋白底面定形后再翻，不用来回拨",
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "用少量酱油调味，两面煎到微微焦香。",
+  "portion": "2个",
+  "source": {
+    "site": "美食天下",
+    "title": "荷包蛋",
+    "author": "四月豆",
+    "url": "https://home.meishichina.com/recipe-393260.html",
+    "note": "取原文炒锅煎法，油在步骤和小窍门里有说明，用量未量化。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "quantity": "2个"
+    },
+    {
+      "name": "食用油",
+      "quantity": "少许"
+    },
+    {
+      "name": "酱油",
+      "quantity": "适量"
+    }
+  ],
+  "steps": [
+    {
+      "title": "逐个下锅",
+      "text": "炒锅里放少许油，加热后打入一颗鸡蛋，先让蛋液自然铺开，不动锅铲。",
+      "uses": [
+        "食用油",
+        "鸡蛋"
+      ]
+    },
+    {
+      "title": "翻面调味",
+      "text": "底部凝固再翻，煎到两面定形、蛋黄熟透，淋少许酱油。另一颗同样煎好。",
+      "uses": [
+        "鸡蛋",
+        "酱油"
+      ]
+    }
+  ]
+}

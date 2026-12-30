@@ -1,0 +1,111 @@
+{
+  "id": "r180",
+  "name": "土豆粉蒸肉",
+  "art": 180,
+  "kind": "荤菜",
+  "minutes": null,
+  "timeLabel": "腌30分钟再蒸约1小时",
+  "level": 2,
+  "levelReason": "肉片切匀、腌好后要逐片裹粉，再分层蒸透",
+  "tools": [
+    "蒸锅"
+  ],
+  "taste": "咸香",
+  "intro": "土豆片垫底，接住五花肉蒸出来的油汁，米粉裹在肉片外。",
+  "portion": "原操作用量",
+  "source": {
+    "site": "HowToCook",
+    "title": "粉蒸肉",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E7%B2%89%E8%92%B8%E8%82%89.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "cc128c93dd4e44c87f2e858d8686ec13427681a6",
+    "path": "dishes/meat_dish/粉蒸肉.md",
+    "note": "原文计算段列250克肉，操作段按500克用料。此处整套采用操作段，配料和蒸锅用水也按同一份量，未套用计算段人数。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "五花肉",
+      "quantity": "500克"
+    },
+    {
+      "name": "蒸肉米粉",
+      "quantity": "100克"
+    },
+    {
+      "name": "生抽",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "老抽",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "料酒",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "豆瓣酱",
+      "quantity": "10克（郫县）"
+    },
+    {
+      "name": "姜",
+      "quantity": "10克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "10克"
+    },
+    {
+      "name": "白糖",
+      "quantity": "5克"
+    },
+    {
+      "name": "土豆",
+      "quantity": "300克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切肉调味",
+      "text": "五花肉切约半厘米厚的片，姜蒜切细末，和生抽、老抽、料酒、豆瓣酱、白糖一起拌进肉片。",
+      "uses": [
+        "五花肉",
+        "姜",
+        "蒜",
+        "生抽",
+        "老抽",
+        "料酒",
+        "豆瓣酱",
+        "白糖"
+      ]
+    },
+    {
+      "title": "腌后裹粉",
+      "text": "加盖冷藏腌30分钟，倒入蒸肉米粉，再翻拌约2分钟，让每片都裹满。",
+      "uses": [
+        "五花肉",
+        "蒸肉米粉"
+      ],
+      "seconds": 1800
+    },
+    {
+      "title": "码碗",
+      "text": "土豆削皮切0.8厘米左右的厚片，尽量摊在深碗底部。肉片铺在上层，轻轻压实。",
+      "uses": [
+        "土豆",
+        "五花肉"
+      ]
+    },
+    {
+      "title": "蒸到软烂",
+      "text": "蒸锅加约2升水，烧开上锅。中火保持沸腾，蒸60分钟，注意锅底水量。肉片应熟透、能轻松扎穿，偏硬可继续蒸10～15分钟。",
+      "uses": [
+        "五花肉",
+        "土豆"
+      ],
+      "seconds": 3600
+    }
+  ]
+}

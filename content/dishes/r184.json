@@ -1,0 +1,131 @@
+{
+  "id": "r184",
+  "name": "红烧猪蹄",
+  "art": 184,
+  "kind": "荤菜",
+  "minutes": 60,
+  "timeLabel": null,
+  "level": 3,
+  "levelReason": "先焯再炒糖色，转压力锅焖软后还要回锅收汁",
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "冰糖上色，香料焖到软糯，最后把汤汁收得油亮。",
+  "portion": "3～4人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "红烧猪蹄",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E7%BA%A2%E7%83%A7%E7%8C%AA%E8%B9%84/%E7%BA%A2%E7%83%A7%E7%8C%AA%E8%B9%84.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "68eae994906029ab26d16da8b5f19a1c92bf15d5",
+    "path": "dishes/meat_dish/红烧猪蹄/红烧猪蹄.md",
+    "note": "选用原文压力锅分支。15分钟为原文压制参考，不含升压泄压，设备自带程序优先。料酒按焯水20毫升、焖烧10毫升合计。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "猪蹄",
+      "quantity": "2～3根"
+    },
+    {
+      "name": "食用油",
+      "quantity": "30毫升"
+    },
+    {
+      "name": "香叶",
+      "quantity": "2片"
+    },
+    {
+      "name": "姜",
+      "quantity": "5片"
+    },
+    {
+      "name": "葱",
+      "quantity": "半根"
+    },
+    {
+      "name": "桂皮",
+      "quantity": "1块"
+    },
+    {
+      "name": "冰糖",
+      "quantity": "7～8粒"
+    },
+    {
+      "name": "料酒",
+      "quantity": "30毫升"
+    },
+    {
+      "name": "生抽",
+      "quantity": "20毫升"
+    },
+    {
+      "name": "老抽",
+      "quantity": "20毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "8克"
+    },
+    {
+      "name": "八角",
+      "quantity": "4个"
+    }
+  ],
+  "steps": [
+    {
+      "title": "焯猪蹄",
+      "text": "猪蹄请摊主提前剁块。冷水下锅，加20毫升料酒、葱和2片姜，煮15分钟，捞出充分沥干。",
+      "uses": [
+        "猪蹄",
+        "料酒",
+        "葱",
+        "姜"
+      ],
+      "seconds": 900
+    },
+    {
+      "title": "炒糖色",
+      "text": "热锅下油和冰糖，开小火慢慢压碎、熬到上色，约2分钟。放入猪蹄，翻炒至表面微黄。",
+      "uses": [
+        "食用油",
+        "冰糖",
+        "猪蹄"
+      ]
+    },
+    {
+      "title": "炒香煮开",
+      "text": "加香叶、桂皮、八角、两种酱油、余下料酒、3片姜和盐。中火炒1分钟，加水没过猪蹄，盖盖烧开。",
+      "uses": [
+        "香叶",
+        "桂皮",
+        "八角",
+        "生抽",
+        "老抽",
+        "料酒",
+        "姜",
+        "盐",
+        "猪蹄"
+      ],
+      "seconds": 60
+    },
+    {
+      "title": "压软",
+      "text": "转入电压力锅，不超过设备容量线。原文加压烹调约15分钟，按本机说明操作并完全泄压后再开盖。",
+      "uses": [
+        "猪蹄"
+      ]
+    },
+    {
+      "title": "收汁",
+      "text": "确认猪蹄熟透软糯，倒回炒锅大火收汁。原文约30秒，汤多时看浓度再关火。",
+      "uses": [
+        "猪蹄"
+      ],
+      "seconds": 30
+    }
+  ],
+  "alsoNeeds": "电压力锅"
+}

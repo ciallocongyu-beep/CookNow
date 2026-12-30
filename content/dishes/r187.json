@@ -1,0 +1,138 @@
+{
+  "id": "r187",
+  "name": "啤酒鸭",
+  "art": 187,
+  "kind": "荤菜",
+  "minutes": 60,
+  "timeLabel": null,
+  "level": 3,
+  "levelReason": "焯水沥干后要煸鸭肉、炒酱上色，再换火焖透",
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "香辣",
+  "intro": "鸭块煸过再用啤酒焖，香料和酱香都融进汤汁里。",
+  "portion": "半只鸭",
+  "source": {
+    "site": "HowToCook",
+    "title": "啤酒鸭",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E5%95%A4%E9%85%92%E9%B8%AD/%E5%95%A4%E9%85%92%E9%B8%AD.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "206268175aacc8561fc4174720e7fbeb16cef73b",
+    "path": "dishes/meat_dish/啤酒鸭/啤酒鸭.md",
+    "note": "油量取自原文炒制段。啤酒和料酒均列入清单，避酒时请跳过。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "鸭肉",
+      "quantity": "半只（约1千克）"
+    },
+    {
+      "name": "啤酒",
+      "quantity": "800毫升"
+    },
+    {
+      "name": "生抽",
+      "quantity": "10～15毫升"
+    },
+    {
+      "name": "老抽",
+      "quantity": "5～10毫升"
+    },
+    {
+      "name": "姜",
+      "quantity": "5片"
+    },
+    {
+      "name": "蒜",
+      "quantity": "12瓣"
+    },
+    {
+      "name": "冰糖",
+      "quantity": "10克"
+    },
+    {
+      "name": "干辣椒",
+      "quantity": "5个"
+    },
+    {
+      "name": "料酒",
+      "quantity": "30毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "8克"
+    },
+    {
+      "name": "鸡精",
+      "quantity": "5克"
+    },
+    {
+      "name": "丁香",
+      "quantity": "4颗"
+    },
+    {
+      "name": "八角",
+      "quantity": "3个"
+    },
+    {
+      "name": "香叶",
+      "quantity": "3片"
+    },
+    {
+      "name": "豆瓣酱",
+      "quantity": "20克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "约100毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "焯水",
+      "text": "鸭肉切约3厘米的块，冷水下锅加姜片、料酒焯水。捞出充分沥干。",
+      "uses": [
+        "鸭肉",
+        "姜",
+        "料酒"
+      ]
+    },
+    {
+      "title": "煸鸭炒酱",
+      "text": "锅中热油，放鸭肉翻炒到表面变色。把鸭块拨到一边，小火炒香豆瓣酱和冰糖，炒出糖色后与鸭肉翻匀。",
+      "uses": [
+        "食用油",
+        "鸭肉",
+        "豆瓣酱",
+        "冰糖"
+      ]
+    },
+    {
+      "title": "炒香料",
+      "text": "下丁香、八角、香叶、干辣椒、蒜瓣、生抽和老抽，翻炒出香味。",
+      "uses": [
+        "丁香",
+        "八角",
+        "香叶",
+        "干辣椒",
+        "蒜",
+        "生抽",
+        "老抽"
+      ]
+    },
+    {
+      "title": "啤酒焖鸭",
+      "text": "倒啤酒没过鸭块，加盐和鸡精，中火烧约30分钟。确认鸭肉中心熟透，想要再软些可多烧5分钟。",
+      "uses": [
+        "啤酒",
+        "鸭肉",
+        "盐",
+        "鸡精"
+      ],
+      "seconds": 1800
+    }
+  ]
+}

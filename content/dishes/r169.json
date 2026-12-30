@@ -1,0 +1,60 @@
+{
+  "id": "r169",
+  "name": "三文鱼炊饭",
+  "art": 169,
+  "kind": "主食",
+  "minutes": 45,
+  "timeLabel": null,
+  "level": 1,
+  "levelReason": "用处理好的去骨鱼肉，不用煎鱼或翻锅",
+  "tools": [
+    "电饭煲"
+  ],
+  "taste": "咸香",
+  "intro": "黄油化进饭里，三文鱼和大米用同一个煮饭程序。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "电饭煲三文鱼炊饭",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E7%94%B5%E9%A5%AD%E7%85%B2%E4%B8%89%E6%96%87%E9%B1%BC%E7%82%8A%E9%A5%AD/%E7%94%B5%E9%A5%AD%E7%85%B2%E4%B8%89%E6%96%87%E9%B1%BC%E7%82%8A%E9%A5%AD.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "b82eacd686b894d531f4168f42872b2a9c268857",
+    "path": "dishes/staple/电饭煲三文鱼炊饭/电饭煲三文鱼炊饭.md",
+    "note": "保留原文一人份的鱼米比例，省去可选的玉米和菇类。请确认饭量符合电饭煲最小用量。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "大米",
+      "quantity": "50克"
+    },
+    {
+      "name": "三文鱼",
+      "quantity": "300克（去骨）"
+    },
+    {
+      "name": "黄油",
+      "quantity": "1汤匙（有盐）"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备鱼淘米",
+      "text": "选已去鳞去骨的三文鱼，检查残刺。大米淘洗三次，放入电饭煲内胆。",
+      "uses": [
+        "三文鱼",
+        "大米"
+      ]
+    },
+    {
+      "title": "同锅煮熟",
+      "text": "加入鱼肉和有盐黄油，水量参照电饭煲刻度。启动煮饭程序，约30～45分钟。检查米饭和鱼肉中心都熟透再盛。",
+      "uses": [
+        "三文鱼",
+        "黄油",
+        "大米"
+      ]
+    }
+  ]
+}

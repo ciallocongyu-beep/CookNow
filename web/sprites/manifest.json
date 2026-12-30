@@ -15,6 +15,14 @@
     "source": "fb8722bca655526175076e467fcd8f65215095da16d9ebe4e73b8fc378dadd6b",
     "texture": "3013330a4d384a5f2d366d1bc91b807d8a2eea6a41976e0f78bdbe0c7d94639e"
   },
+  "food-e": {
+    "source": "348978234347e324bdc8791db120c525d696cb4f5fc72a31677cc56eeb21af72",
+    "texture": "1f99574c1bf5a9a241a66df4957a97bbb82ed5ae6d6885a973ff333a8b4e807b"
+  },
+  "food-f": {
+    "source": "ef6277468780e1492ebdf1b3e79f6fa77454841da8d75e0f771060bbea18308d",
+    "texture": "e91437d23890c3107078caf0eeeaece56b2b9839564e6813fdf81e16de275a27"
+  },
   "food": {
     "source": "fb5523b39b712d63d1f9bb2cda8741337ecacdaeae962e3d2d4ecb8c07f715f1",
     "texture": "a4b2be77c371a97caec91530a8216997d761e095c4226de3cd55701772796d0e"
@@ -50,5 +58,13 @@
   "plates-g": {
     "source": "60908738b5feefef5d329d232806ff4f29ce85f8d1fe7f1b3c8d58f6ac7d5944",
     "texture": "3d3643bcde51273637daae23d151b48a7fe57117b4a004489e918513508c7979"
+  },
+  "plates-h": {
+    "source": "49e8c606a0caee88000aeb3a1c4ea095ba2e1d9467b953678116fc9dba3c4e8f",
+    "texture": "d83e9e095508d223956c8ba7611d4a7ae96e86b1dbac0df35b5d657a6a8320bc"
+  },
+  "plates-i": {
+    "source": "ba8c448fbd1396c461f0527e9383c68aa80bc1d7e99cd72564870fcbf1962e29",
+    "texture": "ba482fec84a2bad29f336fed36d01e9dbdb90fec288e985ba1b8b6a9d6014f97"
   }
 }

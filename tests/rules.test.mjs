@@ -107,6 +107,73 @@ test('新增食材的别名、复合食材和缺料边界', () => {
   assert(more.some((x) => x.recipe.name === '糖醋里脊'));
   assert(more.every((x) => x.missing.length > 2 && x.used.includes('猪里脊')));
 });
+test('200 道菜的食材、分档与教程完整性', () => {
+  const fresh = dishes.filter((r) => r.art >= 155 && r.art <= 200);
+  assert.deepEqual(
+    [1, 2, 3].map((l) => fresh.filter((r) => r.level === l).length),
+    [20, 6, 20],
+  );
+  assert.equal(new Set(fresh.map((r) => r.source.url)).size, 46);
+  const extras = dict.pantryArt.split(' ');
+  assert.equal(new Set(extras).size, 50);
+  const used = new Set(fresh.flatMap((r) => r.ingredients.map((i) => i.name)));
+  assert(extras.every((x) => used.has(x)));
+  for (const r of fresh) {
+    for (const level of rules.levels.slice(1)) {
+      const p = state(
+        r.ingredients.map((i) => i.name),
+        [],
+        { level },
+      );
+      assert.equal(has(rules.match([r], p), r.id), rules.levels.indexOf(level) === r.level);
+    }
+  }
+  assert.equal(byId('r200').name, '猪肉水饺');
+  assert.deepEqual(rules.parse('地瓜 甜酒酿 高筋粉 猪手', dict).choices, [
+    '红薯',
+    '醪糟',
+    '高筋面粉',
+    '猪蹄',
+  ]);
+  assert.deepEqual(rules.parse('花生', dict).ambiguous[0].options, ['生花生', '熟花生米']);
+  assert(!has(match(['速冻水饺']), 'r200'));
+  assert(!has(match(['土豆']), 'r170'));
+  assert(has(match(['红薯'], [], { level: '简单' }), 'r157'));
+});
+test('新增配料同样遵守忌口、过敏、时间与厨具', () => {
+  for (const [n, allergy] of [
+    [160, '奶类'],
+    [163, '大豆'],
+    [169, '鱼类'],
+    [174, '甲壳类'],
+    [177, '鱼类'],
+    [185, '花生'],
+    [198, '小麦'],
+    [199, '花生'],
+    [200, '鸡蛋'],
+  ]) {
+    assert(
+      rules.access(byId('r' + n), { ...rules.defaults(), allergy: [allergy] }),
+      n + ' ' + allergy,
+    );
+  }
+  for (const [n, avoid] of [
+    [167, '猪肉'],
+    [164, '酒类'],
+    [172, '花生'],
+    [192, '辣椒'],
+    [190, '海鲜'],
+    [194, '面条'],
+    [187, '肉类'],
+  ]) {
+    assert(rules.access(byId('r' + n), { ...rules.defaults(), avoid: [avoid] }), n + ' ' + avoid);
+  }
+  assert.equal(
+    rules.rejection(byId('r184'), { ...rules.defaults(), tool: '炒锅' }),
+    '还需电压力锅',
+  );
+  assert.equal(rules.rejection(byId('r158'), { ...rules.defaults(), minutes: 15 }), '超出时间');
+});
 test('T01 别名、去重、歧义与否定', () => {
   const p = rules.parse('西红柿 番茄、洋芋，鸡肉 2个鸡蛋', dict);
   assert.deepEqual(p.choices, ['番茄', '土豆', '鸡蛋']);

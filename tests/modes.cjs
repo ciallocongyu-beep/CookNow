@@ -70,12 +70,12 @@ const fs = require('node:fs'),
       assert.equal(await active(), l);
     }
     await hit('本次上新');
-    assert.equal(await p.locator('.recipeRow').count(), 13);
+    assert.equal(await p.locator('.recipeRow').count(), 20);
     await capture('390-hard');
-    await el('#libSearch').fill('宫保鸡丁');
+    await el('#libSearch').fill('水煮牛肉');
     await tap('.recipeRow');
     assert.match(await el('.level-reason').innerText(), /困难.*上浆/);
-    await capture('390-gongbao');
+    await capture('390-beef');
     await hit('查看做法');
     assert.equal(await p.locator('.vid').count(), 3);
     await back();
@@ -84,7 +84,7 @@ const fs = require('node:fs'),
     assert.equal(await p.locator('.recipeRow').count(), 0);
     await hit('查看其他难度');
     assert.equal(await active(), '不限');
-    assert.equal(await el('#libSearch').inputValue(), '宫保鸡丁');
+    assert.equal(await el('#libSearch').inputValue(), '水煮牛肉');
     assert.equal(await p.locator('.recipeRow').count(), 1);
     await back();
     await input('猪里脊');
@@ -94,7 +94,7 @@ const fs = require('node:fs'),
     assert(await el('.more-needs').isVisible());
     assert.deepEqual(
       (await p.locator('.recipeRow b').allInnerTexts()).sort(),
-      ['香干肉丝', '鱼香肉丝', '糖醋里脊'].sort(),
+      ['香干肉丝', '鱼香肉丝', '糖醋里脊', '老式锅包肉'].sort(),
     );
     await tap('.bar .primary');
     assert(

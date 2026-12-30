@@ -1,0 +1,64 @@
+{
+  "id": "r168",
+  "name": "酱拌荞麦面",
+  "art": 168,
+  "kind": "主食",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 1,
+  "levelReason": "只煮面条，配菜切条后用现成酱拌",
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "香辣",
+  "intro": "清爽瓜条配上荞麦面，香辣酱拌开就能吃。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "酱拌荞麦面",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E9%85%B1%E6%8B%8C%E8%8D%9E%E9%BA%A6%E9%9D%A2/%E9%85%B1%E6%8B%8C%E8%8D%9E%E9%BA%A6%E9%9D%A2.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "26221a137d0384889dcc9b08bbface8761d78dd6",
+    "path": "dishes/staple/酱拌荞麦面/酱拌荞麦面.md",
+    "note": "按原文列出的面条煮法。不同种类的荞麦面以包装指引为准。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "荞麦面",
+      "quantity": "100克"
+    },
+    {
+      "name": "黄瓜",
+      "quantity": "半根"
+    },
+    {
+      "name": "胡萝卜",
+      "quantity": "半根"
+    },
+    {
+      "name": "老干妈",
+      "quantity": "20毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "煮面",
+      "text": "荞麦面冷水入锅，按原文煮8～10分钟。面条熟透后捞起，控干水分。",
+      "uses": [
+        "荞麦面"
+      ]
+    },
+    {
+      "title": "拌面",
+      "text": "洗净黄瓜和胡萝卜，切成小条，和面放在一起，加老干妈拌匀。",
+      "uses": [
+        "荞麦面",
+        "黄瓜",
+        "胡萝卜",
+        "老干妈"
+      ]
+    }
+  ]
+}

@@ -4,7 +4,8 @@ const { dict, dishes, videos } = DATA;
 const database = new Map(dishes.map((r) => [r.id, r]));
 const groups = Object.fromEntries(Object.entries(dict.groups).map(([k, v]) => [k, v.split(' ')]));
 const ingredients = Object.values(groups).flat();
-const newArt = dict.newArt.split(' '),
+const pantryArt = dict.pantryArt.split(' '),
+  newArt = dict.newArt.split(' '),
   moreArt = dict.moreArt.split(' '),
   baseArt = dict.art.split(' '),
   extraArt = dict.extra.split(' ');
@@ -42,11 +43,13 @@ function citation(r, small = false) {
 function precautions(r) {
   const includes = (names) => r.ingredients.some((x) => names.includes(x.name));
   const lines = [];
-  if (includes(['鸡腿', '鸡胸肉', '整鸡', '鸡翅'])) lines.push('禽肉请测最厚处，中心达到 74℃。');
+  if (includes(['鸡腿', '鸡胸肉', '整鸡', '鸡翅', '鸭肉']))
+    lines.push('禽肉请测最厚处，中心达到 74℃。');
   if (includes(['猪肉末'])) lines.push('碎肉中心至少达到 71℃。');
   if (includes(['鸡蛋'])) lines.push('蛋类菜肴要彻底加热，中心达到 71℃。');
   if (includes(['米饭'])) lines.push('若用冷藏的剩饭，复热至中心 74℃。');
-  if (includes(['鲈鱼', '鳊鱼', '鲫鱼'])) lines.push('鱼肉最厚处应达到 63℃。');
+  if (includes(['鲈鱼', '鳊鱼', '鲫鱼', '鲤鱼', '三文鱼', '巴沙鱼']))
+    lines.push('鱼肉最厚处应达到 63℃。');
   if (includes(['鲜虾', '虾仁'])) lines.push('虾肉应熟至整体不透明。');
   return lines.join('');
 }
@@ -54,7 +57,7 @@ function refPanel(r) {
   const s = r.source,
     gh = s.site === 'HowToCook';
   const timers = r.steps.filter((st) => st.seconds);
-  const specific = r.ingredients.filter((i) => ['未注明', '适量', '少许'].includes(i.quantity));
+  const specific = r.ingredients.filter((i) => /未注明|适量|少许/.test(i.quantity));
   const note = precautions(r);
   return [
     '文字做法参考',
@@ -185,6 +188,34 @@ function spr(sheet, n, col, cls = '', cx, cy, scale = col) {
 }
 const pot = (cls = '') => spr('kitchen', 0, 4, 'mascot ' + cls);
 function food(name, cls = '') {
+  const at = pantryArt.indexOf(name);
+  if (at >= 0) {
+    const cell = at % 25;
+    // Preserve narrow gutters between asymmetric ingredients on the two sheets.
+    const centers = {
+      20: 10.35,
+      21: 29.8,
+      22: 49.1,
+      23: 69,
+      24: 89.4,
+      35: 9.75,
+      36: 30.2,
+      37: 50,
+      38: 69.7,
+      39: 90.3,
+    };
+    const scales = { 21: 5.27, 22: 5.12, 23: 5.25, 24: 4.84, 36: 4.82, 37: 5.47, 38: 5, 39: 5.1 };
+    const x = centers[at] ?? [10, 30, 49.7, 69.7, 89.8][cell % 5];
+    return spr(
+      at < 25 ? 'food-e' : 'food-f',
+      cell,
+      5,
+      cls,
+      x,
+      [10.3, 30.35, 50.1, 70, 89.9][Math.floor(cell / 5)],
+      scales[at] ?? 5.04,
+    );
+  }
   const fresh = newArt.indexOf(name);
   if (fresh >= 0)
     return spr(
@@ -220,7 +251,17 @@ function plate(r, cls = '') {
   if (r.art > 54) {
     const index = r.art - 55,
       cell = index % 25;
-    // The newest sheet has narrower gutters and a lower top row.
+    if (r.art >= 155)
+      return spr(
+        r.art < 180 ? 'plates-h' : 'plates-i',
+        cell,
+        5,
+        cls,
+        [10.22, 30, 49.65, 69.38, 89.37][cell % 5],
+        [13.02, 32.21, 51.32, 70.47, 89.64][Math.floor(cell / 5)],
+        5.08,
+      );
+    // The 0.4 sheet has narrower gutters and a lower top row.
     if (r.art >= 130)
       return spr(
         'plates-g',
@@ -635,7 +676,7 @@ function prefSheet() {
     draft.allergy.join('、') || '未设置',
     'ShieldCheck',
   )}
-  <p class="tip">速冻饺子、速冻花卷和方便面的配料因品牌而异。设置忌口后会跳过这些食材。</p>
+  <p class="tip">速冻饺子、速冻花卷、方便面和袋装螺蛳粉的配料因品牌而异。设置忌口后会跳过这些食材。</p>
   <h3>做饭时间</h3>${choices('minutes', [0, 15, 30, 60], (n) => (n ? (n === 60 ? '1 小时内' : n + ' 分钟内') : '不限'))}
   <h3>难度</h3>${choices('level', levels)}<p class="tip">${levelHints[levels.indexOf(draft.level)]}。难度与耗时分开筛选。</p>
   ${actionRow(
@@ -780,7 +821,7 @@ function getSheet() {
     };
     return [
       '设置',
-      `<p class="tip">有啥吃啥　0.4.0<br>${dishes.length} 道家常菜，${Object.values(videos).flat().length} 条视频索引。图片和文字离线可读。点「文字做法参考」可看作者与原文。打开原文和视频需联网。</p>
+      `<p class="tip">有啥吃啥　0.5.0<br>${dishes.length} 道家常菜，${Object.values(videos).flat().length} 条视频索引。图片和文字离线可读。点「文字做法参考」可看作者与原文。打开原文和视频需联网。</p>
     ${opt('large', '大号文字')}${opt('dark', '深色模式')}${opt('motion', '界面动效')}${opt('sounds', '操作音效')}${opt('timerSound', '计时提醒音')}
     ${actionRow(
       '隐藏的菜',
@@ -1063,7 +1104,7 @@ function listPage() {
   const a = filterList(view === 'all' ? all : showMore ? m.more : m[view]);
   function filterList(a) {
     if (listQuick) a = a.filter((x) => x.recipe.minutes && x.recipe.minutes <= 15);
-    if (listKind === '本次上新') a = a.filter((x) => x.recipe.art >= 130);
+    if (listKind === '本次上新') a = a.filter((x) => x.recipe.art >= 155);
     else if (listKind === '有视频')
       a = a.filter(
         (x) => Rules.visibleVideos(videos[x.recipe.id] || [], prefs, db.badVideos).length,

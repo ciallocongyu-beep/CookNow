@@ -1,0 +1,92 @@
+{
+  "id": "r175",
+  "name": "凉拌木耳",
+  "art": 175,
+  "kind": "蛋蔬",
+  "minutes": null,
+  "timeLabel": "另泡发约45分钟",
+  "level": 2,
+  "levelReason": "泡发后要去硬根、煮透，再沥水调汁",
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "酸香",
+  "intro": "蒜和小米辣调一碗醋汁，拌在沥干的黑木耳上。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "凉拌木耳",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E6%9C%A8%E8%80%B3/%E5%87%89%E6%8B%8C%E6%9C%A8%E8%80%B3.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "db140ded46e338fa433c8bc1a64f3f25cb3fd753",
+    "path": "dishes/vegetable_dish/凉拌木耳/凉拌木耳.md",
+    "note": "选用干木耳，省去可选芥末。45分钟为原文浸泡参考值，冷藏泡发可能需要更久。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "干木耳",
+      "quantity": "20克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "2～3瓣"
+    },
+    {
+      "name": "辣椒",
+      "quantity": "2个（小米辣）"
+    },
+    {
+      "name": "盐",
+      "quantity": "2克"
+    },
+    {
+      "name": "白糖",
+      "quantity": "5～10克"
+    },
+    {
+      "name": "生抽",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "醋",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "香油",
+      "quantity": "5毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "泡发去根",
+      "text": "干木耳用约400毫升清水冷藏浸泡约45分钟，按实际泡发程度调整。去掉硬根，彻底洗净，及时烹煮。",
+      "uses": [
+        "干木耳"
+      ],
+      "seconds": 2700
+    },
+    {
+      "title": "煮熟",
+      "text": "水开后下木耳，大火煮约1分半至2分钟，确保完全熟透，捞起沥水。",
+      "uses": [
+        "干木耳"
+      ]
+    },
+    {
+      "title": "拌汁",
+      "text": "蒜和小米辣切碎放入大碗，加盐、糖、生抽、醋和香油搅匀，再把木耳倒进去充分翻拌。",
+      "uses": [
+        "蒜",
+        "辣椒",
+        "盐",
+        "白糖",
+        "生抽",
+        "醋",
+        "香油",
+        "干木耳"
+      ]
+    }
+  ]
+}

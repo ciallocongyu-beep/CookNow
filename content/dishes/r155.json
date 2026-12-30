@@ -1,0 +1,48 @@
+{
+  "id": "r155",
+  "name": "白水煮蛋",
+  "art": 155,
+  "kind": "早餐",
+  "minutes": null,
+  "timeLabel": "煮8分钟再焖5分钟",
+  "level": 1,
+  "levelReason": "冷水下蛋，只要记住煮和焖两个时间",
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清淡",
+  "intro": "一颗带壳鸡蛋，煮到蛋黄干爽凝固。",
+  "portion": "1个",
+  "source": {
+    "site": "美食天下",
+    "title": "水煮蛋碎",
+    "author": "纪念旅行",
+    "url": "https://home.meishichina.com/recipe-528387.html",
+    "note": "参考原文第一步的全熟煮蛋法，保留整蛋，省去后续切碎。原文总耗时含切碎，因此只列煮和焖的时间。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "quantity": "1个"
+    }
+  ],
+  "steps": [
+    {
+      "title": "冷水煮蛋",
+      "text": "鸡蛋轻放入锅，添冷水没过蛋壳，开中小火煮约8分钟。",
+      "uses": [
+        "鸡蛋"
+      ],
+      "seconds": 480
+    },
+    {
+      "title": "关火焖熟",
+      "text": "关火再焖5分钟。取出剥壳切开，蛋白和蛋黄都应凝固，过大的蛋若未熟需继续加热。",
+      "uses": [
+        "鸡蛋"
+      ],
+      "seconds": 300
+    }
+  ]
+}

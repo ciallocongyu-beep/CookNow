@@ -23,7 +23,17 @@ export function catalog() {
 
 export function check({ dict, dishes, videos }) {
   const known = new Set(Object.values(dict.groups).join(' ').split(' '));
-  const art = (dict.art + ' ' + dict.extra + ' ' + dict.moreArt + ' ' + dict.newArt).split(' ');
+  const art = (
+    dict.art +
+    ' ' +
+    dict.extra +
+    ' ' +
+    dict.moreArt +
+    ' ' +
+    dict.newArt +
+    ' ' +
+    dict.pantryArt
+  ).split(' ');
   const refs = json('content/references.json');
   const srcURLs = new Set();
   for (const s of known) assert(art.includes(s), '无食材图 ' + s);
@@ -38,8 +48,12 @@ export function check({ dict, dishes, videos }) {
   const ids = new Set();
   const artwork = new Set();
   const atlas = json('web/sprites/manifest.json');
-  const plateCount =
-    54 + 25 * Object.keys(atlas).filter((key) => /^plates-[d-z]$/.test(key)).length;
+  // The last four cells of plates-i are cooking tools, not recipe artwork.
+  const plateCount = 200;
+  for (const file of ['plates-h', 'plates-i', 'food-e', 'food-f'])
+    assert(atlas[file], '缺少图集 ' + file);
+  assert.equal(dict.pantryArt.split(' ').length, 50, '新增食材图数量');
+  assert.equal(known.size, Object.values(dict.groups).join(' ').split(' ').length, '食材重复');
   for (const r of dishes) {
     const error = (msg) => r.id + ' ' + r.name + ' / ' + msg;
     assert(/^r[0-9]{2,}$/.test(r.id) && !ids.has(r.id), error('编号重复或无效'));

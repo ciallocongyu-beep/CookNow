@@ -1,0 +1,56 @@
+{
+  "id": "r172",
+  "name": "袋装螺蛳粉",
+  "art": 172,
+  "kind": "主食",
+  "minutes": null,
+  "timeLabel": "最快约10分钟",
+  "level": 1,
+  "levelReason": "一锅煮粉，用随包的汤料调味",
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "香辣",
+  "intro": "按配料耐煮程度分两次加料，酸笋和豆皮留到装碗时。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "螺蛳粉",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E8%9E%BA%E8%9B%B3%E7%B2%89.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "c3d67a8907994d2c984858fbc19a63a7cddf07d0",
+    "path": "dishes/staple/螺蛳粉.md",
+    "note": "只适用于水煮型速食包。原文只给出最快用时，配料可能含花生、螺肉、大豆等，请查包装。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "袋装螺蛳粉",
+      "quantity": "1包（水煮型）"
+    }
+  ],
+  "steps": [
+    {
+      "title": "煮粉",
+      "text": "锅中加1升水烧开，放入米粉，边煮边拨散。原文先煮3～5分钟，按包装说明判断软硬。",
+      "uses": [
+        "袋装螺蛳粉"
+      ]
+    },
+    {
+      "title": "加料",
+      "text": "先加汤料，再放包装要求煮透的配料，按口味调入调味包，煮到米粉和配料完全熟透。",
+      "uses": [
+        "袋装螺蛳粉"
+      ]
+    },
+    {
+      "title": "装碗",
+      "text": "连汤带粉盛出，再放可直接食用、无需久泡的料包。酸笋和豆皮是否要煮以包装为准。",
+      "uses": [
+        "袋装螺蛳粉"
+      ]
+    }
+  ]
+}

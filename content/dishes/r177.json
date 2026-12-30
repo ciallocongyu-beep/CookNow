@@ -1,0 +1,82 @@
+{
+  "id": "r177",
+  "name": "豆豉鲮鱼油麦菜",
+  "art": 177,
+  "kind": "水产",
+  "minutes": 15,
+  "timeLabel": null,
+  "level": 2,
+  "levelReason": "菜和鱼分开炒，要沥掉菜汁，留好罐头里的油",
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "先把油麦菜炒出的水沥掉，再用罐头里的豆豉和油提香。",
+  "portion": "约2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "豆豉鲮鱼油麦菜",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E8%B1%86%E8%B1%89%E9%B2%AE%E9%B1%BC%E6%B2%B9%E9%BA%A6%E8%8F%9C/%E8%B1%86%E8%B1%89%E9%B2%AE%E9%B1%BC%E6%B2%B9%E9%BA%A6%E8%8F%9C.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "cc11a3fd3e799826844d348cccd2472b1b40f6fc",
+    "path": "dishes/meat_dish/豆豉鲮鱼油麦菜/豆豉鲮鱼油麦菜.md"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "油麦菜",
+      "quantity": "500克"
+    },
+    {
+      "name": "豆豉鲮鱼罐头",
+      "quantity": "1罐（约250克）"
+    },
+    {
+      "name": "蒜",
+      "quantity": "4瓣"
+    },
+    {
+      "name": "生抽",
+      "quantity": "20克"
+    },
+    {
+      "name": "白糖",
+      "quantity": "3克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "15毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "拆鱼切菜",
+      "text": "油麦菜洗净切段，蒜切末。鲮鱼去掉主刺再切小段，罐中的豆豉和油留用。",
+      "uses": [
+        "油麦菜",
+        "蒜",
+        "豆豉鲮鱼罐头"
+      ]
+    },
+    {
+      "title": "先炒菜",
+      "text": "锅热倒食用油，放油麦菜翻炒至变软出水，盛出沥去菜汁。",
+      "uses": [
+        "食用油",
+        "油麦菜"
+      ]
+    },
+    {
+      "title": "炒鱼合锅",
+      "text": "另用罐头里的油炒香蒜，先后加入豆豉和鱼块。放回菜，加生抽和糖，翻匀出锅。",
+      "uses": [
+        "蒜",
+        "豆豉鲮鱼罐头",
+        "油麦菜",
+        "生抽",
+        "白糖"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "r176",
+  "name": "黄瓜火腿炒蛋",
+  "art": 176,
+  "kind": "荤菜",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 2,
+  "levelReason": "小火炒蛋后要换大火炒黄瓜，再合炒",
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "黄瓜脆、鸡蛋软，薄薄的火腿肠片最后下锅。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "鸡蛋火腿炒黄瓜",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E9%B8%A1%E8%9B%8B%E7%81%AB%E8%85%BF%E7%82%92%E9%BB%84%E7%93%9C.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "222a05cdb18ee8939ad9fdd9cb193982a25502f5",
+    "path": "dishes/vegetable_dish/鸡蛋火腿炒黄瓜.md",
+    "note": "选即食火腿肠，省去可选红尖椒。两次下油各5毫升。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "黄瓜",
+      "quantity": "1根（约200克）"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "2个"
+    },
+    {
+      "name": "火腿肠",
+      "quantity": "1根（约40克）"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "生抽",
+      "quantity": "3毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "2克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配",
+      "text": "黄瓜洗净，火腿肠去包装，分别切成半圆薄片。鸡蛋打散。",
+      "uses": [
+        "黄瓜",
+        "火腿肠",
+        "鸡蛋"
+      ]
+    },
+    {
+      "title": "先炒蛋",
+      "text": "锅热加一半油，油热后转小火。下蛋液划散，凝固微黄时盛出。",
+      "uses": [
+        "鸡蛋",
+        "食用油"
+      ]
+    },
+    {
+      "title": "合炒",
+      "text": "锅内加余下的油，黄瓜大火炒1分钟。放回鸡蛋，加盐和生抽，随即下火腿片，翻匀至全部熟透。",
+      "uses": [
+        "黄瓜",
+        "鸡蛋",
+        "火腿肠",
+        "食用油",
+        "盐",
+        "生抽"
+      ],
+      "seconds": 60
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "r181",
+  "name": "水煮牛肉",
+  "art": 181,
+  "kind": "荤菜",
+  "minutes": 40,
+  "timeLabel": null,
+  "level": 3,
+  "levelReason": "肉片要切薄上浆，红汤和配菜分开做，最后还要淋热油",
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "香辣",
+  "intro": "豆芽垫底，薄牛肉片在豆瓣红汤里烫熟，最后用热油激出辣香。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "水煮牛肉",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E6%B0%B4%E7%85%AE%E7%89%9B%E8%82%89/%E6%B0%B4%E7%85%AE%E7%89%9B%E8%82%89.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "691de678723614821214af6e7d695fa77c12d8ea",
+    "path": "dishes/meat_dish/水煮牛肉/水煮牛肉.md",
+    "note": "用油分炒汤底和最后淋油两处，原文没有标出油量和汤量。提前沥去配菜表面的水。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "牛肉",
+      "quantity": "300克"
+    },
+    {
+      "name": "豆芽",
+      "quantity": "100克"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "1个"
+    },
+    {
+      "name": "香菜",
+      "quantity": "5根"
+    },
+    {
+      "name": "豆瓣酱",
+      "quantity": "10克"
+    },
+    {
+      "name": "料酒",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "淀粉",
+      "quantity": "15克"
+    },
+    {
+      "name": "辣椒粉",
+      "quantity": "5克"
+    },
+    {
+      "name": "姜",
+      "quantity": "20克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "3瓣"
+    },
+    {
+      "name": "红椒",
+      "quantity": "1根（辣）"
+    },
+    {
+      "name": "蚝油",
+      "quantity": "8克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "炒底料和淋油，量未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "腌牛肉",
+      "text": "牛肉切片，拌入15克姜丝、鸡蛋、淀粉、蚝油和料酒，抓匀后冷藏腌15分钟。",
+      "uses": [
+        "牛肉",
+        "姜",
+        "鸡蛋",
+        "淀粉",
+        "蚝油",
+        "料酒"
+      ],
+      "seconds": 900
+    },
+    {
+      "title": "做红汤",
+      "text": "蒜切片，红辣椒切圈，香菜切段。锅里热油，炒香豆瓣酱、剩下5克姜丝和蒜片，添开水煮成红汤。",
+      "uses": [
+        "食用油",
+        "豆瓣酱",
+        "姜",
+        "蒜",
+        "红椒",
+        "香菜"
+      ]
+    },
+    {
+      "title": "铺豆芽",
+      "text": "豆芽洗净去根须，另用沸水烫煮至完全熟透。沥水铺在耐热大碗底部。",
+      "uses": [
+        "豆芽"
+      ]
+    },
+    {
+      "title": "烫肉片",
+      "text": "肉片逐片放进滚热的红汤，等肉片和蛋浆都熟透，捞到豆芽上。",
+      "uses": [
+        "牛肉",
+        "鸡蛋",
+        "豆芽"
+      ]
+    },
+    {
+      "title": "泼香",
+      "text": "铺上香菜梗和叶，放辣椒粉和辣椒圈。另锅热油，离火后用长柄勺小心淋在干香料上。",
+      "uses": [
+        "食用油",
+        "香菜",
+        "红椒",
+        "辣椒粉"
+      ]
+    }
+  ],
+  "alsoNeeds": "汤锅"
+}
