@@ -1,0 +1,89 @@
+{
+  "id": "r129",
+  "name": "奇亚籽杨枝甘露",
+  "art": 129,
+  "kind": "甜品饮品",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "料理机"
+  ],
+  "taste": "酸甜",
+  "intro": "采用奇亚籽版本，不使用西米。需要能处理冰块的料理机。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "杨枝甘露",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/drink/%E6%9D%A8%E6%9E%9D%E7%94%98%E9%9C%B2.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "fa8ba5b7815fac829991281c11be6ad420516a74",
+    "path": "dishes/drink/杨枝甘露.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "奇亚籽",
+      "quantity": "24克"
+    },
+    {
+      "name": "牛奶",
+      "quantity": "50毫升"
+    },
+    {
+      "name": "冰块",
+      "quantity": "2块"
+    },
+    {
+      "name": "芒果",
+      "quantity": "1个"
+    },
+    {
+      "name": "葡萄柚",
+      "quantity": "半个"
+    },
+    {
+      "name": "椰奶",
+      "quantity": "150毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "泡籽",
+      "text": "奇亚籽在牛奶里浸泡10分钟，等待充分吸水。",
+      "uses": [
+        "奇亚籽",
+        "牛奶"
+      ],
+      "seconds": 600
+    },
+    {
+      "title": "切果",
+      "text": "半个芒果和剥好的葡萄柚切丁，放杯里。",
+      "uses": [
+        "芒果",
+        "葡萄柚"
+      ]
+    },
+    {
+      "title": "打泥",
+      "text": "另半个芒果切小块，与冰块、椰奶一起打细。",
+      "uses": [
+        "冰块",
+        "芒果",
+        "椰奶"
+      ]
+    },
+    {
+      "title": "组合",
+      "text": "将芒果椰奶泥倒进杯中，加入泡好的奇亚籽牛奶。",
+      "uses": [
+        "奇亚籽",
+        "牛奶",
+        "芒果",
+        "椰奶"
+      ]
+    }
+  ]
+}

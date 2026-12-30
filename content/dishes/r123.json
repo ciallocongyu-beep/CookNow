@@ -1,0 +1,64 @@
+{
+  "id": "r123",
+  "name": "老干妈拌面",
+  "art": 123,
+  "kind": "主食",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "香辣",
+  "intro": "只要两种调料的快手拌面。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "老干妈拌面",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E8%80%81%E5%B9%B2%E5%A6%88%E6%8B%8C%E9%9D%A2.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "83c5a7d48d7d4844286f7e997f0bababca46cdeb",
+    "path": "dishes/staple/老干妈拌面.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "面条",
+      "quantity": "120克"
+    },
+    {
+      "name": "老干妈",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "酱油",
+      "quantity": "5毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "下面",
+      "text": "锅里1升水烧开，分散放入面条，煮时搅动防粘。",
+      "uses": [
+        "面条"
+      ]
+    },
+    {
+      "title": "煮面",
+      "text": "挑起面条，当能自然滑落时再煮约30秒，确认熟透后捞出。",
+      "uses": [
+        "面条"
+      ],
+      "seconds": 30
+    },
+    {
+      "title": "拌匀",
+      "text": "老干妈和酱油一起加入碗里，把面拌匀。",
+      "uses": [
+        "老干妈",
+        "酱油"
+      ]
+    }
+  ]
+}

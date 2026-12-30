@@ -1,0 +1,71 @@
+{
+  "id": "r108",
+  "name": "美式炒蛋",
+  "art": 108,
+  "kind": "早餐",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "咸香",
+  "intro": "小火搅成细蛋粒，选用全脂牛奶。熟度按全熟调整。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "美式炒蛋",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/breakfast/%E7%BE%8E%E5%BC%8F%E7%82%92%E8%9B%8B.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "4eb85b9785d575ca16ac8f3306ac60e989768f14",
+    "path": "dishes/breakfast/美式炒蛋.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "quantity": "3个"
+    },
+    {
+      "name": "牛奶",
+      "quantity": "10克"
+    },
+    {
+      "name": "黄油",
+      "quantity": "5克"
+    },
+    {
+      "name": "盐",
+      "quantity": "1克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "静置",
+      "text": "鸡蛋和盐一起搅到起泡，静置15分钟。",
+      "uses": [
+        "鸡蛋",
+        "盐"
+      ],
+      "seconds": 900
+    },
+    {
+      "title": "小火炒",
+      "text": "黄油切小块和蛋液同入锅，小火不停搅动。",
+      "uses": [
+        "黄油"
+      ]
+    },
+    {
+      "title": "拌奶",
+      "text": "黄油融化后加快翻动，将蛋划细。拌入牛奶搅约15秒，确保鸡蛋完全凝固再盛出。",
+      "uses": [
+        "鸡蛋",
+        "牛奶",
+        "黄油"
+      ],
+      "seconds": 15
+    }
+  ]
+}

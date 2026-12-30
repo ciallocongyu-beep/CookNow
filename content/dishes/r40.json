@@ -1,0 +1,51 @@
+{
+  "id": "r40",
+  "name": "白粥",
+  "art": 40,
+  "kind": "主食",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "电压力锅"
+  ],
+  "taste": "清淡",
+  "intro": "参考用的是带煮粥程序的电压力锅，不要套用到普通汤锅。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "粥——大米白粥",
+    "author": "水蔓夕雨",
+    "url": "https://home.meishichina.com/recipe-373687.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "大米",
+      "quantity": "适量"
+    }
+  ],
+  "steps": [
+    {
+      "title": "淘米",
+      "text": "把大米淘净，放入电压力锅内胆。",
+      "uses": [
+        "大米"
+      ]
+    },
+    {
+      "title": "加水",
+      "text": "原文未给米水比例，按锅具煮粥刻度和容量限制加水。",
+      "uses": [
+        "大米"
+      ]
+    },
+    {
+      "title": "煮粥",
+      "text": "选择煮粥程序。原例设为15分钟，按设备说明完成泄压后再开盖。",
+      "uses": [
+        "大米"
+      ]
+    }
+  ]
+}

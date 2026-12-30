@@ -1,0 +1,94 @@
+{
+  "id": "r17",
+  "name": "青椒肉丝",
+  "art": 17,
+  "kind": "荤菜",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "这版只用青椒，省去原作者说明可以不放的尖椒。肉类以猪肉为例。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "青椒肉丝",
+    "author": "欣儿麻麻",
+    "url": "https://home.meishichina.com/recipe-325637.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "青椒",
+      "quantity": "100克"
+    },
+    {
+      "name": "猪肉",
+      "quantity": "200克"
+    },
+    {
+      "name": "料酒",
+      "quantity": "适量"
+    },
+    {
+      "name": "淀粉",
+      "quantity": "适量"
+    },
+    {
+      "name": "姜",
+      "quantity": "适量"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    },
+    {
+      "name": "鸡精",
+      "quantity": "适量"
+    },
+    {
+      "name": "葱",
+      "quantity": "适量"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "腌肉",
+      "text": "猪瘦肉切成丝，加盐、料酒、姜、葱与淀粉拌好。",
+      "uses": [
+        "猪肉",
+        "料酒",
+        "淀粉",
+        "姜",
+        "盐",
+        "葱"
+      ]
+    },
+    {
+      "title": "分炒",
+      "text": "青椒切丝。用油把肉丝炒到变色先盛起。",
+      "uses": [
+        "青椒",
+        "猪肉",
+        "食用油"
+      ]
+    },
+    {
+      "title": "合炒",
+      "text": "再下油把青椒炒至变色，肉丝回锅翻炒至全熟，以盐和鸡精调味。",
+      "uses": [
+        "青椒",
+        "猪肉",
+        "盐",
+        "鸡精",
+        "食用油"
+      ]
+    }
+  ]
+}

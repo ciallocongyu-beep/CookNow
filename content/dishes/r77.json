@@ -1,0 +1,64 @@
+{
+  "id": "r77",
+  "name": "水油焖生菜",
+  "art": 77,
+  "kind": "蛋蔬",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "清淡",
+  "intro": "原文适用于叶菜，这里选生菜，不放可选蚝油。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "水油焖蔬菜",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E6%B0%B4%E6%B2%B9%E7%84%96%E8%94%AC%E8%8F%9C.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "843a13bf18da320a3a70727a9c81db8802f848b3",
+    "path": "dishes/vegetable_dish/水油焖蔬菜.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "生菜",
+      "quantity": "300～500克"
+    },
+    {
+      "name": "盐",
+      "quantity": "3克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "2毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "洗菜",
+      "text": "把生菜逐片洗净。",
+      "uses": [
+        "生菜"
+      ]
+    },
+    {
+      "title": "烧水",
+      "text": "烧开150毫升水，加入盐和油。",
+      "uses": [
+        "盐",
+        "食用油"
+      ]
+    },
+    {
+      "title": "焖菜",
+      "text": "放入菜叶，翻拌后盖锅焖约1分钟至熟。",
+      "uses": [
+        "生菜"
+      ],
+      "seconds": 60
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "r48",
+  "name": "菠菜鸡蛋汤",
+  "art": 48,
+  "kind": "汤羹",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清淡",
+  "intro": "先淋蛋液，再放菠菜段和葱丝。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "菠菜鸡蛋汤",
+    "author": "馋嘴乐",
+    "url": "https://home.meishichina.com/recipe-249446.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "菠菜",
+      "quantity": "3棵"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "1个"
+    },
+    {
+      "name": "盐",
+      "quantity": "3克"
+    },
+    {
+      "name": "葱",
+      "quantity": "适量"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备菜",
+      "text": "菠菜洗净切段，葱切细丝，鸡蛋搅散。",
+      "uses": [
+        "菠菜",
+        "鸡蛋",
+        "葱"
+      ]
+    },
+    {
+      "title": "淋蛋",
+      "text": "水烧开后淋入鸡蛋液。",
+      "uses": [
+        "鸡蛋"
+      ]
+    },
+    {
+      "title": "煮菜",
+      "text": "下菠菜和葱丝，加盐。再次煮开并确认蛋和菜都熟透。",
+      "uses": [
+        "菠菜",
+        "盐",
+        "葱"
+      ]
+    }
+  ]
+}

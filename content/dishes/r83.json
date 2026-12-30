@@ -1,0 +1,106 @@
+{
+  "id": "r83",
+  "name": "姜炒鸡",
+  "art": 83,
+  "kind": "荤菜",
+  "minutes": 60,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "香辣",
+  "intro": "姜片和泡椒是主味，另两种用量从零起的鲜椒不放。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "姜炒鸡",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E5%A7%9C%E7%82%92%E9%B8%A1/%E5%A7%9C%E7%82%92%E9%B8%A1.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "109797654c3fb06b9607fc0167561c9b532b79a6",
+    "path": "dishes/meat_dish/姜炒鸡/姜炒鸡.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "整鸡",
+      "quantity": "半只约650克"
+    },
+    {
+      "name": "姜",
+      "quantity": "250克"
+    },
+    {
+      "name": "啤酒",
+      "quantity": "250毫升"
+    },
+    {
+      "name": "生抽",
+      "quantity": "20毫升"
+    },
+    {
+      "name": "老抽",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "3克"
+    },
+    {
+      "name": "泡椒",
+      "quantity": "5个"
+    },
+    {
+      "name": "蒜",
+      "quantity": "50克"
+    },
+    {
+      "name": "料酒",
+      "quantity": "未注明"
+    },
+    {
+      "name": "菜籽油",
+      "quantity": "50毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "腌鸡",
+      "text": "鸡切约1厘米小块，加生抽和料酒冷藏腌30分钟。",
+      "uses": [
+        "生抽",
+        "料酒",
+        "整鸡"
+      ],
+      "seconds": 1800
+    },
+    {
+      "title": "炒姜",
+      "text": "热油中火炒姜片30秒，再下鸡块炒约3分钟，炒干水分。",
+      "uses": [
+        "姜",
+        "菜籽油"
+      ]
+    },
+    {
+      "title": "炒椒",
+      "text": "加入泡椒碎和蒜，放盐及老抽再炒30秒。",
+      "uses": [
+        "老抽",
+        "盐",
+        "泡椒",
+        "蒜",
+        "整鸡"
+      ],
+      "seconds": 30
+    },
+    {
+      "title": "焖鸡",
+      "text": "倒啤酒，中小火焖约2分钟，鸡肉熟透后大火收汁。",
+      "uses": [
+        "啤酒"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "r86",
+  "name": "香煎五花肉",
+  "art": 86,
+  "kind": "荤菜",
+  "minutes": 30,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "咸香",
+  "intro": "生菜包煎肉，搭配豆瓣酱。原文按一条五花肉给料，未标重量。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "香煎五花肉",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E9%A6%99%E7%85%8E%E4%BA%94%E8%8A%B1%E8%82%89/%E9%A6%99%E7%85%8E%E4%BA%94%E8%8A%B1%E8%82%89.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "c773822d5820a6fcd87cc6efb01047a8f407864d",
+    "path": "dishes/meat_dish/香煎五花肉/香煎五花肉.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "五花肉",
+      "quantity": "1条"
+    },
+    {
+      "name": "生菜",
+      "quantity": "1棵"
+    },
+    {
+      "name": "酱油",
+      "quantity": "8克"
+    },
+    {
+      "name": "盐",
+      "quantity": "1克"
+    },
+    {
+      "name": "味精",
+      "quantity": "1克"
+    },
+    {
+      "name": "料酒",
+      "quantity": "10克"
+    },
+    {
+      "name": "姜",
+      "quantity": "2片"
+    },
+    {
+      "name": "蒜",
+      "quantity": "2瓣"
+    },
+    {
+      "name": "食用油",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "豆瓣酱",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "腌肉",
+      "text": "五花肉切1～1.5毫米薄片，加入酱油、盐、味精、料酒、姜和拍碎的蒜，冷藏腌10分钟。",
+      "uses": [
+        "五花肉",
+        "酱油",
+        "盐",
+        "味精",
+        "料酒",
+        "姜",
+        "蒜",
+        "食用油"
+      ],
+      "seconds": 600
+    },
+    {
+      "title": "煎熟",
+      "text": "热锅加油，把肉片铺开，两面煎至焦黄，确保全熟。",
+      "uses": [
+        "食用油"
+      ]
+    },
+    {
+      "title": "搭配",
+      "text": "洗净的生菜叶上抹豆瓣酱，包入熟肉。",
+      "uses": [
+        "生菜",
+        "豆瓣酱"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "r95",
+  "name": "荷兰豆炒腊肠",
+  "art": 95,
+  "kind": "荤菜",
+  "minutes": 15,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "腊肠采用熟制品，小火慢炒防糊。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "荷兰豆炒腊肠",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E8%8D%B7%E5%85%B0%E8%B1%86%E7%82%92%E8%85%8A%E8%82%A0/%E8%8D%B7%E5%85%B0%E8%B1%86%E7%82%92%E8%85%8A%E8%82%A0.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "89fa058581d6bf298296d37ac3ef649a87ce8d92",
+    "path": "dishes/meat_dish/荷兰豆炒腊肠/荷兰豆炒腊肠.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "荷兰豆",
+      "quantity": "约50个"
+    },
+    {
+      "name": "熟腊肠",
+      "quantity": "100克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "生抽",
+      "quantity": "10毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "处理豆荚",
+      "text": "荷兰豆摘蒂洗净，焯约45秒后过凉。",
+      "uses": [
+        "荷兰豆"
+      ],
+      "seconds": 45
+    },
+    {
+      "title": "炒腊肠",
+      "text": "热油后换小火，炒熟腊肠片至边缘微卷。",
+      "uses": [
+        "熟腊肠",
+        "食用油"
+      ]
+    },
+    {
+      "title": "合炒",
+      "text": "加入荷兰豆中大火炒30秒，下生抽再炒20～30秒，确保豆荚完全熟透。",
+      "uses": [
+        "荷兰豆",
+        "生抽"
+      ]
+    }
+  ]
+}

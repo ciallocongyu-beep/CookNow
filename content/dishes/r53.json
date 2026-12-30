@@ -1,0 +1,113 @@
+{
+  "id": "r53",
+  "name": "酸辣土豆丝",
+  "art": 53,
+  "kind": "蛋蔬",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "香辣",
+  "intro": "蒜末和葱花分两次放，最后才加陈醋。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "酸辣土豆丝",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E9%85%B8%E8%BE%A3%E5%9C%9F%E8%B1%86%E4%B8%9D.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "f93bb62fdb625738e7414c6374df97e94864fde6",
+    "path": "dishes/vegetable_dish/酸辣土豆丝.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "土豆",
+      "quantity": "240克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "4瓣"
+    },
+    {
+      "name": "青椒",
+      "quantity": "半个"
+    },
+    {
+      "name": "红椒",
+      "quantity": "半个"
+    },
+    {
+      "name": "干辣椒",
+      "quantity": "3个"
+    },
+    {
+      "name": "葱",
+      "quantity": "1根"
+    },
+    {
+      "name": "生抽",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "陈醋",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "2克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10～15毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切丝",
+      "text": "土豆去皮切丝，洗去淀粉。青红椒切丝，干辣椒切段，蒜和葱切碎。",
+      "uses": [
+        "土豆",
+        "蒜",
+        "红椒",
+        "干辣椒",
+        "葱",
+        "青椒"
+      ]
+    },
+    {
+      "title": "焯水",
+      "text": "土豆丝焯10秒，捞出沥干。",
+      "uses": [
+        "土豆"
+      ],
+      "seconds": 10
+    },
+    {
+      "title": "炒香",
+      "text": "小火热油，用一半葱蒜和干辣椒炝锅，放青红椒，再炒土豆丝。",
+      "uses": [
+        "土豆",
+        "蒜",
+        "红椒",
+        "干辣椒",
+        "葱",
+        "食用油",
+        "青椒"
+      ]
+    },
+    {
+      "title": "调味",
+      "text": "以生抽、陈醋、盐和余下的蒜末快炒，炒熟后加剩余葱花。",
+      "uses": [
+        "蒜",
+        "葱",
+        "生抽",
+        "陈醋",
+        "盐"
+      ]
+    }
+  ]
+}

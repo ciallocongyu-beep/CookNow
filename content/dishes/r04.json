@@ -1,0 +1,78 @@
+{
+  "id": "r04",
+  "name": "青椒土豆丝",
+  "art": 4,
+  "kind": "蛋蔬",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "清淡",
+  "intro": "先焯土豆丝，青椒丝先下炒锅。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "青椒炒土豆丝",
+    "author": "花鱼儿",
+    "url": "https://home.meishichina.com/recipe-138630.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "土豆",
+      "quantity": "210克"
+    },
+    {
+      "name": "青椒",
+      "quantity": "60克"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    },
+    {
+      "name": "鸡精",
+      "quantity": "适量"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切丝",
+      "text": "土豆和青椒分开切细丝。",
+      "uses": [
+        "土豆",
+        "青椒"
+      ]
+    },
+    {
+      "title": "焯水",
+      "text": "土豆丝在沸水中焯1～2分钟，沥水。",
+      "uses": [
+        "土豆"
+      ]
+    },
+    {
+      "title": "合炒",
+      "text": "油热后先炒青椒，再拌入土豆丝翻炒至熟。",
+      "uses": [
+        "土豆",
+        "青椒",
+        "食用油"
+      ]
+    },
+    {
+      "title": "调味",
+      "text": "用盐和鸡精收味。",
+      "uses": [
+        "盐",
+        "鸡精"
+      ]
+    }
+  ]
+}

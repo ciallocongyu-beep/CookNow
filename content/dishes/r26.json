@@ -1,0 +1,72 @@
+{
+  "id": "r26",
+  "name": "土豆烧肉",
+  "art": 26,
+  "kind": "荤菜",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "用前夹肉自身的油脂煸肉片，不另放油。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "土豆烧肉",
+    "author": "夏秀丽",
+    "url": "https://home.meishichina.com/recipe-86881.html",
+    "note": "肉片用自身的油脂煸炒。原文列了鸡精，收尾明确可省，本版不放。"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "土豆",
+      "quantity": "适量"
+    },
+    {
+      "name": "猪肉",
+      "quantity": "适量"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    },
+    {
+      "name": "醋",
+      "quantity": "适量"
+    },
+    {
+      "name": "老抽",
+      "quantity": "适量"
+    }
+  ],
+  "steps": [
+    {
+      "title": "煸油",
+      "text": "猪前夹肉切片，放锅里小火慢慢逼出油脂。",
+      "uses": [
+        "猪肉"
+      ]
+    },
+    {
+      "title": "上色",
+      "text": "肉片加醋和老抽翻炒，接着拌入土豆让表面上色。",
+      "uses": [
+        "土豆",
+        "猪肉",
+        "醋",
+        "老抽"
+      ]
+    },
+    {
+      "title": "烧透",
+      "text": "放盐，加水到与土豆齐平，先煮沸再转中小火，烧熟收汁。",
+      "uses": [
+        "土豆",
+        "盐"
+      ]
+    }
+  ]
+}

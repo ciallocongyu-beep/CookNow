@@ -1,0 +1,115 @@
+{
+  "id": "r115",
+  "name": "排骨山药玉米汤",
+  "art": 115,
+  "kind": "汤羹",
+  "minutes": 60,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清淡",
+  "intro": "山药、玉米和胡萝卜同排骨一起入汤。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "排骨山药玉米汤",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/soup/%E6%8E%92%E9%AA%A8%E5%B1%B1%E8%8D%AF%E7%8E%89%E7%B1%B3%E6%B1%A4/%E6%8E%92%E9%AA%A8%E5%B1%B1%E8%8D%AF%E7%8E%89%E7%B1%B3%E6%B1%A4.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "7c7283231a31a2fd7d68463c53df056b382f4234",
+    "path": "dishes/soup/排骨山药玉米汤/排骨山药玉米汤.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "排骨",
+      "quantity": "500克"
+    },
+    {
+      "name": "山药",
+      "quantity": "1根"
+    },
+    {
+      "name": "胡萝卜",
+      "quantity": "1根"
+    },
+    {
+      "name": "玉米",
+      "quantity": "1根"
+    },
+    {
+      "name": "姜",
+      "quantity": "20克"
+    },
+    {
+      "name": "葱",
+      "quantity": "15克"
+    },
+    {
+      "name": "料酒",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "6～8克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备菜",
+      "text": "胡萝卜切约3厘米块，玉米和去皮山药切约4厘米段，姜切片。",
+      "uses": [
+        "山药",
+        "胡萝卜",
+        "玉米",
+        "姜"
+      ]
+    },
+    {
+      "title": "焯排骨",
+      "text": "排骨冷水下锅，放一半姜、葱结和料酒，沸后焯3分钟去沫，沥干。",
+      "uses": [
+        "排骨",
+        "姜",
+        "葱",
+        "料酒"
+      ],
+      "seconds": 180
+    },
+    {
+      "title": "炒香",
+      "text": "热油炒香余下的姜片，排骨中火炒约1分钟至略焦。",
+      "uses": [
+        "排骨",
+        "姜",
+        "食用油"
+      ],
+      "seconds": 60
+    },
+    {
+      "title": "炖汤",
+      "text": "加1.5～2升水，倒入全部蔬菜，煮开转小火加盖40分钟。",
+      "uses": [
+        "排骨",
+        "山药",
+        "胡萝卜",
+        "玉米"
+      ],
+      "seconds": 2400
+    },
+    {
+      "title": "调味",
+      "text": "肉熟透后加盐，小火再煮2分钟。",
+      "uses": [
+        "盐"
+      ],
+      "seconds": 120
+    }
+  ]
+}

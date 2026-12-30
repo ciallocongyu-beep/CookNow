@@ -1,0 +1,95 @@
+{
+  "id": "r65",
+  "name": "虎皮青椒",
+  "art": 65,
+  "kind": "蛋蔬",
+  "minutes": 15,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "酸甜",
+  "intro": "青椒铺成单层，压出虎皮后才加酸甜汁。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "虎皮青椒",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E8%99%8E%E7%9A%AE%E9%9D%92%E6%A4%92/%E8%99%8E%E7%9A%AE%E9%9D%92%E6%A4%92.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "60e491995a8bc20c179f3f5bf6fcfa8e1bf16ce2",
+    "path": "dishes/vegetable_dish/虎皮青椒/虎皮青椒.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "青椒",
+      "quantity": "5个"
+    },
+    {
+      "name": "蒜",
+      "quantity": "2～3瓣"
+    },
+    {
+      "name": "食用油",
+      "quantity": "20毫升"
+    },
+    {
+      "name": "白糖",
+      "quantity": "15克"
+    },
+    {
+      "name": "生抽",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "香醋",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "4克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配",
+      "text": "去蒂青椒纵切成三四片，蒜剁碎。",
+      "uses": [
+        "青椒",
+        "蒜"
+      ]
+    },
+    {
+      "title": "调汁",
+      "text": "蒜末拌油，白糖、生抽、香醋、盐另调成汁。",
+      "uses": [
+        "蒜",
+        "食用油",
+        "白糖",
+        "生抽",
+        "香醋",
+        "盐"
+      ]
+    },
+    {
+      "title": "煎椒",
+      "text": "锅中加蒜油，青椒平铺，边按压边翻面约2分钟，表面起皱。",
+      "uses": [
+        "青椒",
+        "蒜",
+        "食用油"
+      ],
+      "seconds": 120
+    },
+    {
+      "title": "收汁",
+      "text": "倒入料汁，调大火翻炒30秒。",
+      "uses": [
+        "青椒"
+      ],
+      "seconds": 30
+    }
+  ]
+}

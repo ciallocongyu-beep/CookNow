@@ -1,0 +1,97 @@
+{
+  "id": "r92",
+  "name": "咖喱肥牛",
+  "art": 92,
+  "kind": "荤菜",
+  "minutes": 40,
+  "timeLabel": null,
+  "level": 3,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "咸香",
+  "intro": "先把根茎菜煮软，肥牛和牛奶最后加。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "咖喱肥牛",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E5%92%96%E5%96%B1%E8%82%A5%E7%89%9B/%E5%92%96%E5%96%B1%E8%82%A5%E7%89%9B.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "ba1bcd7eee1fb76c318f87ff45eddce2943366f5",
+    "path": "dishes/meat_dish/咖喱肥牛/咖喱肥牛.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "香叶",
+      "quantity": "1片"
+    },
+    {
+      "name": "牛奶",
+      "quantity": "50毫升"
+    },
+    {
+      "name": "洋葱",
+      "quantity": "100克"
+    },
+    {
+      "name": "胡萝卜",
+      "quantity": "150克"
+    },
+    {
+      "name": "土豆",
+      "quantity": "200克"
+    },
+    {
+      "name": "肥牛卷",
+      "quantity": "300克"
+    },
+    {
+      "name": "咖喱块",
+      "quantity": "约100克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10～15毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "焯牛肉",
+      "text": "洋葱切条，土豆、胡萝卜切块。牛肉卷放沸水，去沫捞出沥干。",
+      "uses": [
+        "洋葱",
+        "胡萝卜",
+        "土豆"
+      ]
+    },
+    {
+      "title": "炒菜",
+      "text": "热油炒洋葱到透亮，下土豆和胡萝卜翻炒2分钟。",
+      "uses": [
+        "洋葱",
+        "胡萝卜",
+        "土豆",
+        "食用油"
+      ],
+      "seconds": 120
+    },
+    {
+      "title": "焖煮",
+      "text": "加水没过食材，放香叶、咖喱块。盖锅煮沸后调小火至薯块软烂。",
+      "uses": [
+        "香叶",
+        "咖喱块"
+      ]
+    },
+    {
+      "title": "合煮",
+      "text": "下肥牛卷和牛奶，小火再煮2～3分钟，轻搅至牛肉全熟。",
+      "uses": [
+        "牛奶",
+        "肥牛卷"
+      ]
+    }
+  ]
+}

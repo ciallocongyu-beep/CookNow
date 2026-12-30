@@ -1,0 +1,74 @@
+{
+  "id": "r08",
+  "name": "胡萝卜炒蛋",
+  "art": 8,
+  "kind": "蛋蔬",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "清淡",
+  "intro": "胡萝卜切成片，炒到油色发黄再放回鸡蛋。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "胡萝卜炒鸡蛋",
+    "author": "七彩糖果",
+    "url": "https://home.meishichina.com/recipe-53755.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "胡萝卜",
+      "quantity": "200克"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "2个"
+    },
+    {
+      "name": "食用油",
+      "quantity": "适量"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配",
+      "text": "胡萝卜改刀成片，鸡蛋搅散。",
+      "uses": [
+        "胡萝卜",
+        "鸡蛋"
+      ]
+    },
+    {
+      "title": "炒鸡蛋",
+      "text": "用油把蛋液炒成块，先盛出来。",
+      "uses": [
+        "鸡蛋",
+        "食用油"
+      ]
+    },
+    {
+      "title": "炒胡萝卜",
+      "text": "再加油翻炒胡萝卜片，观察油色变黄。",
+      "uses": [
+        "胡萝卜",
+        "食用油"
+      ]
+    },
+    {
+      "title": "合炒",
+      "text": "放回鸡蛋，加盐翻匀至熟。",
+      "uses": [
+        "鸡蛋",
+        "盐"
+      ]
+    }
+  ]
+}

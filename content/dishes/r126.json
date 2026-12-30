@@ -1,0 +1,82 @@
+{
+  "id": "r126",
+  "name": "烤蛋挞",
+  "art": 126,
+  "kind": "甜品饮品",
+  "minutes": 60,
+  "timeLabel": null,
+  "level": 3,
+  "tools": [
+    "烤箱"
+  ],
+  "taste": "清甜",
+  "intro": "只取蛋黄，按一整包挞皮配制。预热和正式烘烤的温度不同。",
+  "portion": "约30只",
+  "source": {
+    "site": "HowToCook",
+    "title": "烤蛋挞",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/dessert/%E7%83%A4%E8%9B%8B%E6%8C%9E/%E7%83%A4%E8%9B%8B%E6%8C%9E.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "91e55373e84f2b24043c2f13b80f5d9be1351d98",
+    "path": "dishes/dessert/烤蛋挞/烤蛋挞.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "蛋挞皮",
+      "quantity": "约30只"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "8个取蛋黄"
+    },
+    {
+      "name": "牛奶",
+      "quantity": "200毫升"
+    },
+    {
+      "name": "淡奶油",
+      "quantity": "450毫升"
+    },
+    {
+      "name": "白糖",
+      "quantity": "80克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "调蛋液",
+      "text": "把淡奶油、糖、牛奶和8个蛋黄搅到糖溶解，再过筛。",
+      "uses": [
+        "鸡蛋",
+        "牛奶",
+        "淡奶油",
+        "白糖"
+      ]
+    },
+    {
+      "title": "预热",
+      "text": "取出烤盘，烤箱设220℃，预热约10分钟。",
+      "uses": [
+        "蛋挞皮"
+      ],
+      "seconds": 600
+    },
+    {
+      "title": "装挞",
+      "text": "挞皮之间留约半厘米空隙，挞液倒到离上沿半厘米。",
+      "uses": [
+        "蛋挞皮"
+      ]
+    },
+    {
+      "title": "烘烤",
+      "text": "改设200℃烤约25分钟，检查挞心已完全凝固熟透。",
+      "uses": [
+        "蛋挞皮"
+      ],
+      "seconds": 1500
+    }
+  ]
+}

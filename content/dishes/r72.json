@@ -1,0 +1,64 @@
+{
+  "id": "r72",
+  "name": "炒茄子",
+  "art": 72,
+  "kind": "蛋蔬",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "取原文的无肉简版，省去可选配料，酱油可减量。",
+  "portion": "1～2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "炒茄子",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E7%82%92%E8%8C%84%E5%AD%90.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "d3ca32c1b1f5fb28acb51c50f6b7f6ac8317cc4f",
+    "path": "dishes/vegetable_dish/炒茄子.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "茄子",
+      "quantity": "约1.8个"
+    },
+    {
+      "name": "酱油",
+      "quantity": "至多40毫升"
+    },
+    {
+      "name": "菜籽油",
+      "quantity": "按锅底"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配",
+      "text": "茄子洗净纵剖，再斜切成菱形块。",
+      "uses": [
+        "茄子"
+      ]
+    },
+    {
+      "title": "炒茄子",
+      "text": "热锅加菜籽油覆盖锅底，下茄子翻炒约40秒。",
+      "uses": [
+        "茄子",
+        "菜籽油"
+      ],
+      "seconds": 40
+    },
+    {
+      "title": "上色",
+      "text": "放酱油，继续翻炒，直到每块都变色、变软。",
+      "uses": [
+        "酱油"
+      ]
+    }
+  ]
+}

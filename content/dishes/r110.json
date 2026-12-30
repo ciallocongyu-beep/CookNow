@@ -1,0 +1,69 @@
+{
+  "id": "r110",
+  "name": "桂圆红枣粥",
+  "art": 110,
+  "kind": "早餐",
+  "minutes": 70,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "电饭煲"
+  ],
+  "taste": "清甜",
+  "intro": "桂圆和红枣先泡再煮。原配方用水2升，先确认锅具的煮粥容量。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "桂圆红枣粥",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/breakfast/%E6%A1%82%E5%9C%86%E7%BA%A2%E6%9E%A3%E7%B2%A5.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "63da5ca4cd6201583ab6fedeaece6d2fe5fe57da",
+    "path": "dishes/breakfast/桂圆红枣粥.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "糯米",
+      "quantity": "100克"
+    },
+    {
+      "name": "红枣",
+      "quantity": "15颗"
+    },
+    {
+      "name": "桂圆",
+      "quantity": "15颗"
+    }
+  ],
+  "steps": [
+    {
+      "title": "浸泡",
+      "text": "剥出桂圆肉，与红枣分别洗两次，再泡10分钟。",
+      "uses": [
+        "红枣",
+        "桂圆"
+      ],
+      "seconds": 600
+    },
+    {
+      "title": "入锅",
+      "text": "糯米淘洗两遍，加入2升水和泡好的桂圆、红枣。",
+      "uses": [
+        "糯米",
+        "红枣",
+        "桂圆"
+      ]
+    },
+    {
+      "title": "煮粥",
+      "text": "按电饭煲煮粥说明操作，原例约1小时，煮至米软烂。",
+      "uses": [
+        "糯米",
+        "红枣",
+        "桂圆"
+      ],
+      "seconds": 3600
+    }
+  ]
+}

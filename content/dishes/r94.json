@@ -1,0 +1,104 @@
+{
+  "id": "r94",
+  "name": "白菜猪肉炖粉条",
+  "art": 94,
+  "kind": "荤菜",
+  "minutes": null,
+  "timeLabel": "分段计时",
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "选红薯粉条，不用原文可省略的辣椒。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "白菜猪肉炖粉条",
+    "author": "钱钱de餐桌",
+    "url": "https://home.meishichina.com/recipe-433924.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "五花肉",
+      "quantity": "250克"
+    },
+    {
+      "name": "红薯粉条",
+      "quantity": "200克"
+    },
+    {
+      "name": "白菜",
+      "quantity": "300克"
+    },
+    {
+      "name": "姜",
+      "quantity": "20克"
+    },
+    {
+      "name": "八角",
+      "quantity": "2颗"
+    },
+    {
+      "name": "食用油",
+      "quantity": "少许"
+    },
+    {
+      "name": "冰糖",
+      "quantity": "未注明"
+    },
+    {
+      "name": "盐",
+      "quantity": "未注明"
+    },
+    {
+      "name": "料酒",
+      "quantity": "未注明"
+    },
+    {
+      "name": "生抽",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备菜",
+      "text": "粉条泡软，白菜切块。五花肉焯水后切块。",
+      "uses": [
+        "五花肉",
+        "红薯粉条",
+        "白菜"
+      ]
+    },
+    {
+      "title": "炒香",
+      "text": "用少量油炒肉至微黄，加冰糖、姜和八角上色，再放盐、料酒和生抽。",
+      "uses": [
+        "姜",
+        "八角",
+        "食用油",
+        "冰糖",
+        "盐",
+        "料酒",
+        "生抽"
+      ]
+    },
+    {
+      "title": "炖肉",
+      "text": "加水煮15分钟后放粉条。",
+      "uses": [
+        "红薯粉条"
+      ],
+      "seconds": 900
+    },
+    {
+      "title": "收尾",
+      "text": "按粉条耐煮程度再炖约10分钟，下白菜拌匀再炖2～5分钟，确认肉已熟透。",
+      "uses": [
+        "红薯粉条",
+        "白菜"
+      ]
+    }
+  ]
+}

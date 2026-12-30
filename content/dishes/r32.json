@@ -1,0 +1,77 @@
+{
+  "id": "r32",
+  "name": "肉末豆腐",
+  "art": 32,
+  "kind": "豆腐",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "香辣",
+  "intro": "前腿肉剁末配剁椒，老豆腐先煎后炒。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "肉末豆腐",
+    "author": "美乐猪",
+    "url": "https://home.meishichina.com/recipe-339390.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "豆腐",
+      "quantity": "400克"
+    },
+    {
+      "name": "猪肉末",
+      "quantity": "120克"
+    },
+    {
+      "name": "葱",
+      "quantity": "2棵"
+    },
+    {
+      "name": "剁椒",
+      "quantity": "1勺"
+    },
+    {
+      "name": "酱油",
+      "quantity": "适量"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "煎豆腐",
+      "text": "老豆腐切块，热油中火煎到两面金黄，盛起。",
+      "uses": [
+        "豆腐",
+        "食用油"
+      ]
+    },
+    {
+      "title": "炒肉末",
+      "text": "用余油炒散猪前腿肉末，略焦时下剁椒，炒至熟透。",
+      "uses": [
+        "猪肉末",
+        "剁椒",
+        "食用油"
+      ]
+    },
+    {
+      "title": "合炒",
+      "text": "倒回豆腐，淋酱油轻推入味，最后放葱。",
+      "uses": [
+        "豆腐",
+        "葱",
+        "酱油",
+        "食用油"
+      ]
+    }
+  ]
+}

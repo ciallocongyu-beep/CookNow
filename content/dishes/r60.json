@@ -1,0 +1,121 @@
+{
+  "id": "r60",
+  "name": "手撕包菜",
+  "art": 60,
+  "kind": "荤菜",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "香辣",
+  "intro": "有五花肉的手撕包菜，非素菜。原配方列出生抽，未写具体下锅时机。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "手撕包菜",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E6%89%8B%E6%92%95%E5%8C%85%E8%8F%9C/%E6%89%8B%E6%92%95%E5%8C%85%E8%8F%9C.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "32b3dd4915b946994ba5275c3deece4fce339d0d",
+    "path": "dishes/vegetable_dish/手撕包菜/手撕包菜.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "包菜",
+      "quantity": "1颗"
+    },
+    {
+      "name": "五花肉",
+      "quantity": "200克"
+    },
+    {
+      "name": "辣椒",
+      "quantity": "2根"
+    },
+    {
+      "name": "食用油",
+      "quantity": "60毫升"
+    },
+    {
+      "name": "料酒",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "生抽",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "香醋",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "鸡精",
+      "quantity": "2克"
+    },
+    {
+      "name": "姜",
+      "quantity": "2片"
+    },
+    {
+      "name": "蒜",
+      "quantity": "2瓣"
+    },
+    {
+      "name": "蒜苗",
+      "quantity": "半根"
+    },
+    {
+      "name": "盐",
+      "quantity": "5克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备料",
+      "text": "去包菜硬芯，撕片，用2克盐清洗沥水。五花肉切片，备姜蒜、蒜苗和小米辣。",
+      "uses": [
+        "包菜",
+        "五花肉",
+        "姜",
+        "蒜",
+        "蒜苗",
+        "盐"
+      ]
+    },
+    {
+      "title": "炒包菜",
+      "text": "30毫升油大火炒包菜1分钟，加余下3克盐再炒2分钟后盛起。",
+      "uses": [
+        "包菜",
+        "食用油",
+        "盐"
+      ]
+    },
+    {
+      "title": "炒肉",
+      "text": "用其余油大火炒肉片1分钟，下姜蒜、蒜苗和辣椒再炒1分钟。",
+      "uses": [
+        "辣椒",
+        "食用油",
+        "姜",
+        "蒜",
+        "蒜苗"
+      ]
+    },
+    {
+      "title": "回锅",
+      "text": "倒回包菜，加香醋、料酒、鸡精，大火继续炒约2分钟至肉片熟透。原料表另列生抽，正文未明确加入时机。",
+      "uses": [
+        "包菜",
+        "料酒",
+        "香醋",
+        "鸡精",
+        "生抽"
+      ],
+      "seconds": 120
+    }
+  ]
+}

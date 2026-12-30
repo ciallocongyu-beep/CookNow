@@ -1,0 +1,87 @@
+{
+  "id": "r90",
+  "name": "黄瓜炒肉片",
+  "art": 90,
+  "kind": "荤菜",
+  "minutes": null,
+  "timeLabel": "另需腌制",
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "香辣",
+  "intro": "用剁椒调味，黄瓜提前腌后冲洗。原文中的肉片以猪肉为例。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "黄瓜炒肉",
+    "author": "采衣",
+    "url": "https://home.meishichina.com/recipe-2135.html",
+    "note": "原文的耗时标签为十分钟，但未明确腌黄瓜的时长。请根据实际腌制情况预留时间。"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "黄瓜",
+      "quantity": "适量"
+    },
+    {
+      "name": "猪肉",
+      "quantity": "适量"
+    },
+    {
+      "name": "剁椒",
+      "quantity": "适量"
+    },
+    {
+      "name": "盐",
+      "quantity": "未注明"
+    },
+    {
+      "name": "淀粉",
+      "quantity": "未注明"
+    },
+    {
+      "name": "食用油",
+      "quantity": "少许"
+    },
+    {
+      "name": "蒜",
+      "quantity": "未注明"
+    },
+    {
+      "name": "白糖",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备料",
+      "text": "黄瓜先腌，炒前冲洗。猪肉片加盐和淀粉稍腌。",
+      "uses": [
+        "黄瓜",
+        "猪肉",
+        "盐",
+        "淀粉"
+      ]
+    },
+    {
+      "title": "炒香",
+      "text": "少油炒蒜，放入肉片翻炒至断生。",
+      "uses": [
+        "食用油",
+        "蒜"
+      ]
+    },
+    {
+      "title": "合炒",
+      "text": "倒入黄瓜，加剁椒和白糖，大火炒约3分钟至肉熟透。",
+      "uses": [
+        "黄瓜",
+        "剁椒",
+        "白糖"
+      ],
+      "seconds": 180
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "r21",
+  "name": "蒜香鸡翅",
+  "art": 21,
+  "kind": "荤菜",
+  "minutes": null,
+  "timeLabel": "含腌制",
+  "level": 2,
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "咸香",
+  "intro": "蒜蓉和蜂蜜同腌，最后撒白芝麻。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "蒜香鸡翅",
+    "author": "萌萌虾球",
+    "url": "https://home.meishichina.com/recipe-486976.html",
+    "note": "至少冷藏腌20分钟，煎好后还需焖约15分钟。请另留备料和煎制时间。"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "鸡翅",
+      "quantity": "7只"
+    },
+    {
+      "name": "蒜",
+      "quantity": "20克"
+    },
+    {
+      "name": "胡椒粉",
+      "quantity": "1匙"
+    },
+    {
+      "name": "料酒",
+      "quantity": "1勺"
+    },
+    {
+      "name": "蜂蜜",
+      "quantity": "1勺"
+    },
+    {
+      "name": "生抽",
+      "quantity": "2勺"
+    },
+    {
+      "name": "老抽",
+      "quantity": "1勺"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    },
+    {
+      "name": "白芝麻",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "腌翅",
+      "text": "蒜切蓉，加胡椒粉、料酒、蜂蜜、生抽和老抽揉匀鸡翅，冷藏至少20分钟。",
+      "uses": [
+        "鸡翅",
+        "蒜",
+        "胡椒粉",
+        "料酒",
+        "蜂蜜",
+        "生抽",
+        "老抽"
+      ],
+      "seconds": 1200
+    },
+    {
+      "title": "煎翅",
+      "text": "用油煎鸡翅，待两面变成金黄。",
+      "uses": [
+        "鸡翅",
+        "食用油"
+      ]
+    },
+    {
+      "title": "焖熟",
+      "text": "锅内加腌料和水，充分煮开后加盖焖约15分钟，检查熟度再撒芝麻。",
+      "uses": [
+        "白芝麻"
+      ],
+      "seconds": 900
+    }
+  ]
+}

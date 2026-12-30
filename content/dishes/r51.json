@@ -1,0 +1,72 @@
+{
+  "id": "r51",
+  "name": "蒜蓉茄子",
+  "art": 51,
+  "kind": "蛋蔬",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "蒸锅"
+  ],
+  "taste": "香辣",
+  "intro": "先蒸后淋汁，红椒和蒜蓉用热油激香。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "蒜蓉茄子",
+    "author": "清野小食",
+    "url": "https://home.meishichina.com/recipe-410323.html"
+  },
+  "revision": 2,
+  "alsoNeeds": "小锅",
+  "ingredients": [
+    {
+      "name": "茄子",
+      "quantity": "500克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "适量"
+    },
+    {
+      "name": "辣椒",
+      "quantity": "适量"
+    },
+    {
+      "name": "生抽",
+      "quantity": "适量"
+    },
+    {
+      "name": "食用油",
+      "quantity": "适量"
+    }
+  ],
+  "steps": [
+    {
+      "title": "蒸制",
+      "text": "茄子洗净撕成长条，蒸约8分钟，检查是否熟软。",
+      "uses": [
+        "茄子"
+      ],
+      "seconds": 480
+    },
+    {
+      "title": "调汁",
+      "text": "把红辣椒切碎、蒜捣成蓉。另锅热油，淋在蒜和椒上，拌入生抽。",
+      "uses": [
+        "蒜",
+        "辣椒",
+        "生抽",
+        "食用油"
+      ]
+    },
+    {
+      "title": "上桌",
+      "text": "将调好的蒜汁浇到茄条上。",
+      "uses": [
+        "蒜"
+      ]
+    }
+  ]
+}

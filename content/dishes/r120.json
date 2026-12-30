@@ -1,0 +1,74 @@
+{
+  "id": "r120",
+  "name": "炒方便面",
+  "art": 120,
+  "kind": "主食",
+  "minutes": 15,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "调料包也会入菜，粉包只取一部分。不用可选火腿肠。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "炒方便面",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E7%82%92%E6%96%B9%E4%BE%BF%E9%9D%A2/%E7%82%92%E6%96%B9%E4%BE%BF%E9%9D%A2.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "73cf334540d90dfa389a7933233da5228084adfa",
+    "path": "dishes/staple/炒方便面/炒方便面.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "方便面",
+      "quantity": "1包"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "1个"
+    },
+    {
+      "name": "食用油",
+      "quantity": "18毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "煮散",
+      "text": "1.2升水烧开，放面饼煮45秒挑散。留80毫升面汤，面条过凉水沥干。",
+      "uses": [
+        "方便面"
+      ],
+      "seconds": 45
+    },
+    {
+      "title": "调汁",
+      "text": "面汤拌入菜包、酱包和一半到八成的粉包。",
+      "uses": [
+        "方便面"
+      ]
+    },
+    {
+      "title": "炒蛋",
+      "text": "用8毫升油炒鸡蛋约20秒至定形，先盛起。",
+      "uses": [
+        "鸡蛋",
+        "食用油"
+      ],
+      "seconds": 20
+    },
+    {
+      "title": "炒面",
+      "text": "余下10毫升油先炒面30秒，加调汁炒30秒，回锅鸡蛋再炒约30秒至熟透。",
+      "uses": [
+        "鸡蛋",
+        "食用油",
+        "方便面"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "r70",
+  "name": "清炒花菜",
+  "art": 70,
+  "kind": "蛋蔬",
+  "minutes": 15,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "清淡",
+  "intro": "先焯后焖，让花球和菜梗一起熟透。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "清炒花菜",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E6%B8%85%E7%82%92%E8%8A%B1%E8%8F%9C.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "4ab91b2c89cf0ef299377e643dba34f8012c98b6",
+    "path": "dishes/vegetable_dish/清炒花菜.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "花菜",
+      "quantity": "300克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "2～3瓣"
+    },
+    {
+      "name": "盐",
+      "quantity": "3克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "15毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "准备",
+      "text": "花菜洗净分小朵，厚梗切片。蒜切片。",
+      "uses": [
+        "花菜",
+        "蒜"
+      ]
+    },
+    {
+      "title": "焯水",
+      "text": "1升清水烧开，放花菜煮2～3分钟，稍软时沥出。",
+      "uses": [
+        "花菜"
+      ]
+    },
+    {
+      "title": "炒香",
+      "text": "热油煸蒜片，放菜转中大火炒约2分钟，加盐翻匀。",
+      "uses": [
+        "蒜",
+        "盐",
+        "食用油"
+      ],
+      "seconds": 120
+    },
+    {
+      "title": "短焖",
+      "text": "沿锅边淋50毫升水，加盖焖1分钟再翻匀。",
+      "uses": [
+        "花菜"
+      ],
+      "seconds": 60
+    }
+  ]
+}

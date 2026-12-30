@@ -1,0 +1,76 @@
+{
+  "id": "r52",
+  "name": "番茄烧茄子",
+  "art": 52,
+  "kind": "蛋蔬",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "酸甜",
+  "intro": "先炒番茄再放茄条，调味时分次翻匀。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "番茄烧茄子",
+    "author": "花擦擦",
+    "url": "https://home.meishichina.com/recipe-413076.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "茄子",
+      "quantity": "5根"
+    },
+    {
+      "name": "番茄",
+      "quantity": "1个"
+    },
+    {
+      "name": "食用油",
+      "quantity": "适量"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    },
+    {
+      "name": "白糖",
+      "quantity": "适量"
+    },
+    {
+      "name": "味精",
+      "quantity": "适量"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配",
+      "text": "把番茄改成块、茄子切成长条。",
+      "uses": [
+        "茄子",
+        "番茄"
+      ]
+    },
+    {
+      "title": "烧茄子",
+      "text": "油热先下番茄煸炒，再放茄条炒透。",
+      "uses": [
+        "茄子",
+        "番茄",
+        "食用油"
+      ]
+    },
+    {
+      "title": "调味",
+      "text": "依次加盐、白糖、味精，每次加料后翻匀。",
+      "uses": [
+        "盐",
+        "白糖",
+        "味精"
+      ]
+    }
+  ]
+}

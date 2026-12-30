@@ -1,0 +1,99 @@
+{
+  "id": "r99",
+  "name": "油焖大虾",
+  "art": 99,
+  "kind": "水产",
+  "minutes": 40,
+  "timeLabel": null,
+  "level": 3,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "料酒和黄酒的写法不一致，按原文计算及操作段用黄酒。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "油焖大虾",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/aquatic/%E6%B2%B9%E7%84%96%E5%A4%A7%E8%99%BE/%E6%B2%B9%E7%84%96%E5%A4%A7%E8%99%BE.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "feae7a30d591fdfeb063e9ea917ea6fc1e7cca9a",
+    "path": "dishes/aquatic/油焖大虾/油焖大虾.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "鲜虾",
+      "quantity": "10只"
+    },
+    {
+      "name": "花椒",
+      "quantity": "5克"
+    },
+    {
+      "name": "葱",
+      "quantity": "50克"
+    },
+    {
+      "name": "姜",
+      "quantity": "20克"
+    },
+    {
+      "name": "黄酒",
+      "quantity": "30克"
+    },
+    {
+      "name": "盐",
+      "quantity": "3克"
+    },
+    {
+      "name": "冰糖",
+      "quantity": "10克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备虾",
+      "text": "去除虾须、虾脚和虾线，洗净沥干。",
+      "uses": [
+        "鲜虾"
+      ]
+    },
+    {
+      "title": "做料油",
+      "text": "油里下花椒，热后离火放葱和部分姜，葱微黄时滤出葱油备用。",
+      "uses": [
+        "花椒",
+        "葱",
+        "姜",
+        "食用油"
+      ]
+    },
+    {
+      "title": "焖虾",
+      "text": "用油将虾两面煎到变色，加姜末、黄酒、两小碗水、盐和冰糖，煮开后小火加盖焖至虾熟。",
+      "uses": [
+        "鲜虾",
+        "姜",
+        "黄酒",
+        "盐",
+        "冰糖",
+        "食用油"
+      ]
+    },
+    {
+      "title": "浇汁",
+      "text": "装盘取虾，将汤滤后收至约四分之一，调入葱油，浇回虾上。",
+      "uses": [
+        "鲜虾",
+        "葱",
+        "食用油"
+      ]
+    }
+  ]
+}

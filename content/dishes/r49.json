@@ -1,0 +1,76 @@
+{
+  "id": "r49",
+  "name": "香菇小白菜汤",
+  "art": 49,
+  "kind": "汤羹",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清淡",
+  "intro": "参考的是小白菜搭配香菇的版本，两样都先焯水。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "香菇小白菜汤",
+    "author": "putimama",
+    "url": "https://home.meishichina.com/recipe-665567.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "小白菜",
+      "quantity": "适量"
+    },
+    {
+      "name": "香菇",
+      "quantity": "3个"
+    },
+    {
+      "name": "料酒",
+      "quantity": "适量"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    },
+    {
+      "name": "鸡精",
+      "quantity": "少许"
+    },
+    {
+      "name": "食用油",
+      "quantity": "适量"
+    }
+  ],
+  "steps": [
+    {
+      "title": "处理",
+      "text": "小白菜和香菇洗净切开。",
+      "uses": [
+        "小白菜",
+        "香菇"
+      ]
+    },
+    {
+      "title": "焯煮",
+      "text": "两样食材先焯水，再放入汤锅煮熟。",
+      "uses": [
+        "香菇",
+        "小白菜"
+      ]
+    },
+    {
+      "title": "调味",
+      "text": "加入料酒、盐和鸡精。原料表列有油，正文未指定加入时机。",
+      "uses": [
+        "料酒",
+        "盐",
+        "鸡精",
+        "食用油"
+      ]
+    }
+  ]
+}

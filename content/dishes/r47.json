@@ -1,0 +1,75 @@
+{
+  "id": "r47",
+  "name": "萝卜排骨汤",
+  "art": 47,
+  "kind": "汤羹",
+  "minutes": null,
+  "timeLabel": "至少1小时",
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清淡",
+  "intro": "排骨焯过水后还要煸香，再和萝卜一起转入砂锅。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "萝卜排骨汤",
+    "author": "侠女煮妇",
+    "url": "https://home.meishichina.com/recipe-382307.html",
+    "note": "小火煲汤约1小时，切配、焯水和煸炒另计。省去原文可不放的香菜，炒排骨的油未注明用量。"
+  },
+  "revision": 2,
+  "alsoNeeds": "炒锅",
+  "ingredients": [
+    {
+      "name": "白萝卜",
+      "quantity": "1个"
+    },
+    {
+      "name": "排骨",
+      "quantity": "1000克"
+    },
+    {
+      "name": "姜",
+      "quantity": "5片"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "焯排骨",
+      "text": "排骨焯水、撇沫、沥干。白萝卜切块，姜切片。",
+      "uses": [
+        "白萝卜",
+        "排骨",
+        "姜"
+      ]
+    },
+    {
+      "title": "煸炒",
+      "text": "炒锅用油煸黄排骨，加入萝卜、姜片再炒3分钟。",
+      "uses": [
+        "排骨",
+        "姜",
+        "食用油"
+      ],
+      "seconds": 180
+    },
+    {
+      "title": "煲汤",
+      "text": "转入装有沸水的砂锅，大火煮滚后小火煲1小时至熟透，按口味用盐。",
+      "uses": [
+        "盐"
+      ],
+      "seconds": 3600
+    }
+  ]
+}

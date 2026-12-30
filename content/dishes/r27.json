@@ -1,0 +1,83 @@
+{
+  "id": "r27",
+  "name": "滑蛋牛肉",
+  "art": 27,
+  "kind": "荤菜",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "牛肉和蛋分锅炒，避免把蛋炒得太干。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "滑蛋牛肉",
+    "author": "凤梨小厨房",
+    "url": "https://home.meishichina.com/recipe-532921.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "牛肉",
+      "quantity": "250克"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "3个"
+    },
+    {
+      "name": "食用油",
+      "quantity": "适量"
+    },
+    {
+      "name": "淀粉",
+      "quantity": "适量"
+    },
+    {
+      "name": "酱油",
+      "quantity": "适量"
+    },
+    {
+      "name": "姜",
+      "quantity": "粉"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    }
+  ],
+  "steps": [
+    {
+      "title": "上浆",
+      "text": "牛肉薄片用姜粉、油、酱油和淀粉拌匀，另碗打散鸡蛋。",
+      "uses": [
+        "牛肉",
+        "鸡蛋",
+        "食用油",
+        "淀粉",
+        "酱油",
+        "姜"
+      ]
+    },
+    {
+      "title": "炒肉",
+      "text": "热油把牛肉片滑散，快速翻炒后盛出。",
+      "uses": [
+        "牛肉",
+        "食用油"
+      ]
+    },
+    {
+      "title": "滑蛋",
+      "text": "净锅滑炒鸡蛋，再同牛肉拌炒至熟，按口味用盐。",
+      "uses": [
+        "牛肉",
+        "鸡蛋",
+        "盐"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "r121",
+  "name": "照烧鸡腿饭",
+  "art": 121,
+  "kind": "主食",
+  "minutes": 30,
+  "timeLabel": null,
+  "level": 3,
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "咸香",
+  "intro": "先煎后焖，鸡腿和配菜放上米饭后淋汁。",
+  "portion": "1～2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "照烧鸡腿饭",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E7%85%A7%E7%83%A7%E9%B8%A1%E8%85%BF%E9%A5%AD.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "103bec9939b7ddbf90a80d8941b885b0c8cdc61b",
+    "path": "dishes/staple/照烧鸡腿饭.md"
+  },
+  "revision": 2,
+  "alsoNeeds": "煮锅",
+  "ingredients": [
+    {
+      "name": "鸡腿",
+      "quantity": "500克"
+    },
+    {
+      "name": "料酒",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "生抽",
+      "quantity": "30毫升"
+    },
+    {
+      "name": "蜂蜜",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "黑胡椒",
+      "quantity": "粉、碎各5克"
+    },
+    {
+      "name": "盐",
+      "quantity": "2.5克"
+    },
+    {
+      "name": "西兰花",
+      "quantity": "50克"
+    },
+    {
+      "name": "胡萝卜",
+      "quantity": "50克"
+    },
+    {
+      "name": "老抽",
+      "quantity": "12毫升"
+    },
+    {
+      "name": "蒜",
+      "quantity": "10克"
+    },
+    {
+      "name": "姜",
+      "quantity": "10克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "15～25毫升"
+    },
+    {
+      "name": "米饭",
+      "quantity": "300～400克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "腌制",
+      "text": "鸡腿去骨，拌黑胡椒粉、黑胡椒碎、盐和姜片，冷藏5分钟。",
+      "uses": [
+        "鸡腿",
+        "黑胡椒",
+        "盐",
+        "姜"
+      ],
+      "seconds": 300
+    },
+    {
+      "title": "调汁",
+      "text": "料酒、生抽、蜂蜜、老抽和30毫升清水拌匀。西兰花和胡萝卜焯1～2分钟至熟。",
+      "uses": [
+        "料酒",
+        "生抽",
+        "蜂蜜",
+        "西兰花",
+        "胡萝卜",
+        "老抽"
+      ]
+    },
+    {
+      "title": "煎鸡肉",
+      "text": "热油爆香拍碎的大蒜，中小火将鸡腿肉两面煎黄。",
+      "uses": [
+        "鸡腿",
+        "蒜",
+        "食用油"
+      ]
+    },
+    {
+      "title": "焖煮",
+      "text": "倒入酱汁加盖焖5～10分钟，确认中心熟透。切件，和蔬菜铺在饭上淋汁。",
+      "uses": [
+        "米饭"
+      ]
+    }
+  ]
+}

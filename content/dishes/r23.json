@@ -1,0 +1,70 @@
+{
+  "id": "r23",
+  "name": "白灼大虾",
+  "art": 23,
+  "kind": "水产",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清淡",
+  "intro": "大虾用姜水煮，尖椒和葱放在另配的蘸汁里。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "白灼大虾",
+    "author": "琴心剑胆",
+    "url": "https://home.meishichina.com/recipe-42195.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "鲜虾",
+      "quantity": "400克"
+    },
+    {
+      "name": "辣椒",
+      "quantity": "1个"
+    },
+    {
+      "name": "酱油",
+      "quantity": "适量"
+    },
+    {
+      "name": "姜",
+      "quantity": "适量"
+    },
+    {
+      "name": "葱",
+      "quantity": "适量"
+    }
+  ],
+  "steps": [
+    {
+      "title": "处理",
+      "text": "将鲜虾洗净沥干，姜拍松。",
+      "uses": [
+        "鲜虾",
+        "姜"
+      ]
+    },
+    {
+      "title": "灼虾",
+      "text": "烧开清水，先放姜再下虾，煮到虾肉完全不透明且紧实。",
+      "uses": [
+        "姜"
+      ]
+    },
+    {
+      "title": "蘸汁",
+      "text": "尖椒和葱花加酱油煮成蘸汁，单独盛放。",
+      "uses": [
+        "辣椒",
+        "酱油",
+        "葱"
+      ]
+    }
+  ]
+}

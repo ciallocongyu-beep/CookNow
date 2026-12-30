@@ -1,0 +1,86 @@
+{
+  "id": "r07",
+  "name": "蒜蓉西兰花",
+  "art": 7,
+  "kind": "蛋蔬",
+  "minutes": 15,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "西兰花先煮熟摆盘，最后浇热蒜汁。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "蒜蓉西兰花",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E8%92%9C%E8%93%89%E8%A5%BF%E5%85%B0%E8%8A%B1.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "1ee282e1c472bff777b82885e0e0779bdcef6375",
+    "path": "dishes/vegetable_dish/蒜蓉西兰花.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "西兰花",
+      "quantity": "200克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "3～4瓣"
+    },
+    {
+      "name": "生抽",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "蚝油",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "白糖",
+      "quantity": "2克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配",
+      "text": "洗净西兰花拆成小朵，蒜剁碎。",
+      "uses": [
+        "西兰花",
+        "蒜"
+      ]
+    },
+    {
+      "title": "煮菜",
+      "text": "烧开1升水，大火煮西兰花2～3分钟，变绿变软后沥干摆盘。",
+      "uses": [
+        "西兰花"
+      ]
+    },
+    {
+      "title": "做汁",
+      "text": "热油后以小火把蒜末炒香，加生抽、蚝油、白糖和30毫升水。",
+      "uses": [
+        "蒜",
+        "生抽",
+        "蚝油",
+        "白糖",
+        "食用油"
+      ]
+    },
+    {
+      "title": "浇汁",
+      "text": "将调味汁煮开后均匀浇到西兰花上。",
+      "uses": [
+        "西兰花"
+      ]
+    }
+  ]
+}

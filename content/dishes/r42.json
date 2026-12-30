@@ -1,0 +1,66 @@
+{
+  "id": "r42",
+  "name": "腊肠炒饭",
+  "art": 42,
+  "kind": "主食",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "利用腊肠自己的油脂炒饭。这版不放鸡蛋。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "腊肠炒饭",
+    "author": "老U爱小轩哥",
+    "url": "https://home.meishichina.com/recipe-597075.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "米饭",
+      "quantity": "适量"
+    },
+    {
+      "name": "熟腊肠",
+      "quantity": "适量"
+    },
+    {
+      "name": "葱",
+      "quantity": "适量"
+    },
+    {
+      "name": "生抽",
+      "quantity": "适量"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切料",
+      "text": "熟腊肠切小丁，葱叶切碎。",
+      "uses": [
+        "熟腊肠",
+        "葱"
+      ]
+    },
+    {
+      "title": "煸炒",
+      "text": "先将腊肠放热锅中炒香，再把米饭炒散。",
+      "uses": [
+        "米饭"
+      ]
+    },
+    {
+      "title": "调味",
+      "text": "拌入生抽和葱末，把米饭彻底热透。",
+      "uses": [
+        "米饭",
+        "葱",
+        "生抽"
+      ]
+    }
+  ]
+}

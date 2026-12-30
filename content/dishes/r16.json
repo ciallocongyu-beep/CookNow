@@ -1,0 +1,114 @@
+{
+  "id": "r16",
+  "name": "可乐鸡翅",
+  "art": 16,
+  "kind": "荤菜",
+  "minutes": 40,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "酸甜",
+  "intro": "选用焯水版。生抽按腌制和调味两步合计，不加可选老抽。",
+  "portion": "1盘",
+  "source": {
+    "site": "HowToCook",
+    "title": "可乐鸡翅",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E5%8F%AF%E4%B9%90%E9%B8%A1%E7%BF%85.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "e1b65f28a8e1a5530755db257237b37d648fb2a9",
+    "path": "dishes/meat_dish/可乐鸡翅.md",
+    "note": "腌鸡翅时约用10克生抽，炖煮时另加3克，清单合并为约13克。按步骤加入的食用油原文没有给出用量。"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "鸡翅",
+      "quantity": "10～12只"
+    },
+    {
+      "name": "可乐",
+      "quantity": "500毫升"
+    },
+    {
+      "name": "白糖",
+      "quantity": "10克"
+    },
+    {
+      "name": "生抽",
+      "quantity": "约13克"
+    },
+    {
+      "name": "盐",
+      "quantity": "2克"
+    },
+    {
+      "name": "姜",
+      "quantity": "2片"
+    },
+    {
+      "name": "料酒",
+      "quantity": "10～20毫升"
+    },
+    {
+      "name": "葱",
+      "quantity": "1结"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "焯翅",
+      "text": "鸡翅中加冷水没过，放1片姜和料酒，煮沸撇沫，沥干。",
+      "uses": [
+        "鸡翅",
+        "姜",
+        "料酒"
+      ]
+    },
+    {
+      "title": "腌味",
+      "text": "鸡翅两面划口，加约10克生抽，冷藏腌10分钟。",
+      "uses": [
+        "鸡翅",
+        "生抽"
+      ],
+      "seconds": 600
+    },
+    {
+      "title": "煎鸡翅",
+      "text": "小火加油煸香余下的姜，下鸡翅煎至两面金黄。",
+      "uses": [
+        "鸡翅",
+        "姜",
+        "食用油"
+      ]
+    },
+    {
+      "title": "煮可乐",
+      "text": "加可乐没过鸡翅，大火煮开撇沫，加葱结、盐、糖和3克生抽。",
+      "uses": [
+        "鸡翅",
+        "可乐",
+        "白糖",
+        "生抽",
+        "盐",
+        "葱"
+      ]
+    },
+    {
+      "title": "收汁",
+      "text": "葱结变黄后和姜一起取出，改中火慢煮。鸡翅彻底熟透、汁变黏后小火裹匀。",
+      "uses": [
+        "鸡翅",
+        "姜",
+        "葱"
+      ]
+    }
+  ]
+}

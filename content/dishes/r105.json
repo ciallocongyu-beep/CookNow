@@ -1,0 +1,60 @@
+{
+  "id": "r105",
+  "name": "水煮玉米",
+  "art": 105,
+  "kind": "早餐",
+  "minutes": null,
+  "timeLabel": "煮15～20分钟",
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清淡",
+  "intro": "留少许玉米皮同煮，选不放糖的版本。",
+  "portion": "1根",
+  "source": {
+    "site": "HowToCook",
+    "title": "水煮玉米",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/breakfast/%E6%B0%B4%E7%85%AE%E7%8E%89%E7%B1%B3.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "d6f46391d75e2fc662eba8023b2d6f4fbaeac178",
+    "path": "dishes/breakfast/水煮玉米.md",
+    "note": "原文的操作段写的是水开后约15～20分钟。烧水时间另计。"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "玉米",
+      "quantity": "1根"
+    },
+    {
+      "name": "盐",
+      "quantity": "约2克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "准备",
+      "text": "剥去玉米外层较硬的皮，留一部分嫩皮一起入锅。",
+      "uses": [
+        "玉米"
+      ]
+    },
+    {
+      "title": "加水",
+      "text": "清水略高于玉米，放盐。",
+      "uses": [
+        "玉米",
+        "盐"
+      ]
+    },
+    {
+      "title": "煮熟",
+      "text": "水开转小火，盖锅煮约15～20分钟，煮熟后沥水晾凉。",
+      "uses": [
+        "玉米"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "r02",
+  "name": "土豆炒蛋",
+  "art": 2,
+  "kind": "蛋蔬",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "清淡",
+  "intro": "土豆丝先在水里煮熟，再和蛋块一起调味。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "鸡蛋炒土豆",
+    "author": "花鱼儿",
+    "url": "https://home.meishichina.com/recipe-192234.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "quantity": "3个"
+    },
+    {
+      "name": "土豆",
+      "quantity": "225克"
+    },
+    {
+      "name": "葱",
+      "quantity": "适量"
+    },
+    {
+      "name": "料酒",
+      "quantity": "适量"
+    },
+    {
+      "name": "生抽",
+      "quantity": "适量"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切丝",
+      "text": "土豆削皮切丝，鸡蛋与料酒打匀。",
+      "uses": [
+        "鸡蛋",
+        "土豆",
+        "料酒"
+      ]
+    },
+    {
+      "title": "煮土豆",
+      "text": "土豆丝用清水煮熟，沥水。",
+      "uses": [
+        "土豆"
+      ]
+    },
+    {
+      "title": "炒蛋",
+      "text": "用油把鸡蛋炒成块，再拌入土豆丝。",
+      "uses": [
+        "鸡蛋",
+        "土豆",
+        "食用油"
+      ]
+    },
+    {
+      "title": "收尾",
+      "text": "以生抽和盐调味，炒熟后撒葱花。",
+      "uses": [
+        "葱",
+        "生抽",
+        "盐"
+      ]
+    }
+  ]
+}

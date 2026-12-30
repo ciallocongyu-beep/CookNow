@@ -1,0 +1,60 @@
+{
+  "id": "r106",
+  "name": "牛奶燕麦杯",
+  "art": 106,
+  "kind": "早餐",
+  "minutes": 3,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清淡",
+  "intro": "按原文常规法煮燕麦，仅收录燕麦杯，不含另配的煎蛋。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "牛奶燕麦",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/breakfast/%E7%89%9B%E5%A5%B6%E7%87%95%E9%BA%A6.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "b977b832412acddb757bc7d62b6a46aaf5a6e178",
+    "path": "dishes/breakfast/牛奶燕麦.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "牛奶",
+      "quantity": "280毫升"
+    },
+    {
+      "name": "燕麦",
+      "quantity": "40克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "准备",
+      "text": "杯中倒牛奶，锅中另烧200毫升水。",
+      "uses": [
+        "牛奶"
+      ]
+    },
+    {
+      "title": "煮燕麦",
+      "text": "水开后放燕麦，参考约2分钟，按燕麦包装要求煮熟。",
+      "uses": [
+        "燕麦"
+      ],
+      "seconds": 120
+    },
+    {
+      "title": "混合",
+      "text": "捞出燕麦，尽量沥掉煮麦片的水，再拌进牛奶。",
+      "uses": [
+        "牛奶",
+        "燕麦"
+      ]
+    }
+  ]
+}

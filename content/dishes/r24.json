@@ -1,0 +1,89 @@
+{
+  "id": "r24",
+  "name": "清蒸鲈鱼",
+  "art": 24,
+  "kind": "水产",
+  "minutes": 30,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "蒸锅"
+  ],
+  "taste": "清淡",
+  "intro": "蒸前用葱白姜片，蒸后换新葱姜。料酒仅列于原料表，原操作未使用。",
+  "portion": "1条",
+  "source": {
+    "site": "HowToCook",
+    "title": "清蒸鲈鱼",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/aquatic/%E6%B8%85%E8%92%B8%E9%B2%88%E9%B1%BC/%E6%B8%85%E8%92%B8%E9%B2%88%E9%B1%BC.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "838927818ef70f2f294fe9cdfa5163182993c38b",
+    "path": "dishes/aquatic/清蒸鲈鱼/清蒸鲈鱼.md"
+  },
+  "revision": 2,
+  "alsoNeeds": "小锅",
+  "ingredients": [
+    {
+      "name": "鲈鱼",
+      "quantity": "1条"
+    },
+    {
+      "name": "葱",
+      "quantity": "3根"
+    },
+    {
+      "name": "姜",
+      "quantity": "1块"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "蒸鱼豉油",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "10克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "腌鱼",
+      "text": "处理好的鲈鱼擦干，两侧划口，内外抹盐，冷藏至少10分钟。",
+      "uses": [
+        "鲈鱼",
+        "盐"
+      ],
+      "seconds": 600
+    },
+    {
+      "title": "摆盘",
+      "text": "葱白和部分姜片放进鱼腹及鱼身，架起鱼身方便受热。",
+      "uses": [
+        "葱",
+        "姜"
+      ]
+    },
+    {
+      "title": "蒸鱼",
+      "text": "锅中水热后上锅，大火蒸约10分钟。检查最厚处，未熟继续蒸。",
+      "uses": [
+        "鲈鱼"
+      ],
+      "seconds": 600
+    },
+    {
+      "title": "淋油",
+      "text": "换净盘并撤掉旧葱姜，浇蒸鱼豉油，铺新姜丝和葱丝，另锅烧热油后小心淋上。",
+      "uses": [
+        "葱",
+        "姜",
+        "食用油",
+        "蒸鱼豉油"
+      ]
+    }
+  ]
+}

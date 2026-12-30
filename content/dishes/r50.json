@@ -1,0 +1,103 @@
+{
+  "id": "r50",
+  "name": "番茄豆腐蛋花羹",
+  "art": 50,
+  "kind": "汤羹",
+  "minutes": 15,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "酸甜",
+  "intro": "参考的是加蛋和薄芡的番茄豆腐羹。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "西红柿豆腐汤羹",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E8%B1%86%E8%85%90%E6%B1%A4%E7%BE%B9/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E8%B1%86%E8%85%90%E6%B1%A4%E7%BE%B9.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "102344245c7f401f5bfe09ee33e8245cbf34690c",
+    "path": "dishes/vegetable_dish/西红柿豆腐汤羹/西红柿豆腐汤羹.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "番茄",
+      "quantity": "1个"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "1个"
+    },
+    {
+      "name": "豆腐",
+      "quantity": "100克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "2克"
+    },
+    {
+      "name": "淀粉",
+      "quantity": "5克"
+    },
+    {
+      "name": "鸡精",
+      "quantity": "2克"
+    },
+    {
+      "name": "葱",
+      "quantity": "半根"
+    },
+    {
+      "name": "姜",
+      "quantity": "1片"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配",
+      "text": "番茄切丁，豆腐切块，鸡蛋搅散。",
+      "uses": [
+        "番茄",
+        "鸡蛋",
+        "豆腐"
+      ]
+    },
+    {
+      "title": "炒汤底",
+      "text": "热油下姜片，约5秒后加番茄炒30秒。",
+      "uses": [
+        "番茄",
+        "食用油",
+        "姜"
+      ],
+      "seconds": 30
+    },
+    {
+      "title": "加水",
+      "text": "加350毫升开水，煮沸60秒后，倒入蛋液和豆腐。",
+      "uses": [
+        "豆腐"
+      ],
+      "seconds": 60
+    },
+    {
+      "title": "勾芡",
+      "text": "再次沸腾后加水淀粉，同向搅匀。下鸡精、盐和葱，再煮30秒至熟。",
+      "uses": [
+        "盐",
+        "淀粉",
+        "鸡精",
+        "葱"
+      ],
+      "seconds": 30
+    }
+  ]
+}

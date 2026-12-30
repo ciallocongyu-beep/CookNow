@@ -1,0 +1,48 @@
+{
+  "id": "r125",
+  "name": "空气炸锅面包片",
+  "art": 125,
+  "kind": "主食",
+  "minutes": 5,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "空气炸锅"
+  ],
+  "taste": "清淡",
+  "intro": "原文建议使用粗粮吐司，不需要额外抹油。",
+  "portion": "2片",
+  "source": {
+    "site": "HowToCook",
+    "title": "空气炸锅面包片",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/breakfast/%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%E9%9D%A2%E5%8C%85%E7%89%87.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "5def3fb885059bb2c68c756034ebe0fe051cfe44",
+    "path": "dishes/breakfast/空气炸锅面包片.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "吐司",
+      "quantity": "2片"
+    }
+  ],
+  "steps": [
+    {
+      "title": "放面包",
+      "text": "把两片吐司放进炸篮，按设备空间摆放，避免接触加热管。",
+      "uses": [
+        "吐司"
+      ]
+    },
+    {
+      "title": "烘烤",
+      "text": "参考温度200℃，约5分钟，观察上色情况后取出。",
+      "uses": [
+        "吐司"
+      ],
+      "seconds": 300
+    }
+  ]
+}

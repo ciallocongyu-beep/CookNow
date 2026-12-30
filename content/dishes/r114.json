@@ -1,0 +1,87 @@
+{
+  "id": "r114",
+  "name": "金针菇汤",
+  "art": 114,
+  "kind": "汤羹",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清淡",
+  "intro": "菌菇先煸炒，再加水做汤，配少量菠菜叶。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "金针菇汤",
+    "author": "金凤栖梧",
+    "url": "https://home.meishichina.com/recipe-399198.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "金针菇",
+      "quantity": "1把"
+    },
+    {
+      "name": "菠菜",
+      "quantity": "少许"
+    },
+    {
+      "name": "葱",
+      "quantity": "少许"
+    },
+    {
+      "name": "姜",
+      "quantity": "少许"
+    },
+    {
+      "name": "胡椒粉",
+      "quantity": "少许"
+    },
+    {
+      "name": "盐",
+      "quantity": "1勺"
+    },
+    {
+      "name": "鸡精",
+      "quantity": "少许"
+    },
+    {
+      "name": "食用油",
+      "quantity": "少许"
+    }
+  ],
+  "steps": [
+    {
+      "title": "处理",
+      "text": "去掉金针菇根部，用盐水稍泡再洗净。",
+      "uses": [
+        "金针菇",
+        "盐"
+      ]
+    },
+    {
+      "title": "煸香",
+      "text": "锅中放油，葱姜炒出香气后放金针菇翻炒。",
+      "uses": [
+        "金针菇",
+        "葱",
+        "姜",
+        "食用油"
+      ]
+    },
+    {
+      "title": "烧汤",
+      "text": "添水，加入盐、鸡精和胡椒粉，煮到菇熟透。放菠菜叶煮熟，最后撒葱花。",
+      "uses": [
+        "菠菜",
+        "葱",
+        "胡椒粉",
+        "盐",
+        "鸡精"
+      ]
+    }
+  ]
+}

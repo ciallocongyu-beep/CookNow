@@ -1,0 +1,74 @@
+{
+  "id": "r37",
+  "name": "番茄鸡蛋面",
+  "art": 37,
+  "kind": "主食",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清淡",
+  "intro": "先煎鸡蛋，番茄煮出汤底后再放面。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "番茄鸡蛋面",
+    "author": "夏天苦滋滋",
+    "url": "https://home.meishichina.com/recipe-538537.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "面条",
+      "quantity": "1块"
+    },
+    {
+      "name": "番茄",
+      "quantity": "2个"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "1个"
+    },
+    {
+      "name": "食用油",
+      "quantity": "适量"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备料",
+      "text": "番茄切块。鸡蛋搅匀，先煎成块后盛起。",
+      "uses": [
+        "番茄",
+        "鸡蛋",
+        "食用油"
+      ]
+    },
+    {
+      "title": "煮汤",
+      "text": "锅里放少许油，番茄加盐翻炒后加清水，中火煮约3分钟。",
+      "uses": [
+        "番茄",
+        "食用油",
+        "盐"
+      ],
+      "seconds": 180
+    },
+    {
+      "title": "下面",
+      "text": "将面块和鸡蛋入汤，原文约煮2分钟。不同面条以包装要求和实际熟度为准。",
+      "uses": [
+        "面条",
+        "鸡蛋"
+      ],
+      "seconds": 120
+    }
+  ]
+}

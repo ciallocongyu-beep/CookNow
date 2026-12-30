@@ -1,0 +1,78 @@
+{
+  "id": "r10",
+  "name": "蒸蛋羹",
+  "art": 10,
+  "kind": "蛋蔬",
+  "minutes": null,
+  "timeLabel": "蒸焖15分钟",
+  "level": 1,
+  "tools": [
+    "蒸锅"
+  ],
+  "taste": "清淡",
+  "intro": "中火蒸熟，关火后再焖。蒸焖共15分钟，另需打蛋和烧水。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "鸡蛋羹",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E9%B8%A1%E8%9B%8B%E7%BE%B9/%E9%B8%A1%E8%9B%8B%E7%BE%B9.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "98a0fc1d854f8720bda64d459a886cfbc91488ad",
+    "path": "dishes/vegetable_dish/鸡蛋羹/鸡蛋羹.md",
+    "note": "中火蒸10分钟，再焖5分钟。加热已经用满原文所写的15分钟，打蛋和烧水也要留时间。"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "quantity": "2个"
+    },
+    {
+      "name": "盐",
+      "quantity": "3克"
+    },
+    {
+      "name": "香油",
+      "quantity": "2～4毫升"
+    },
+    {
+      "name": "生抽",
+      "quantity": "8毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "调蛋液",
+      "text": "鸡蛋打散，加盐。倒入蛋液体积1～1.5倍的约70℃温水搅匀，滤去泡沫。",
+      "uses": [
+        "鸡蛋",
+        "盐"
+      ]
+    },
+    {
+      "title": "蒸蛋",
+      "text": "蒸锅放300～500毫升水烧开，蒸碗盖好入锅，中火蒸10分钟。",
+      "uses": [
+        "鸡蛋"
+      ],
+      "seconds": 600
+    },
+    {
+      "title": "焖蛋",
+      "text": "关火继续焖5分钟。检查中心凝固且充分熟透，不足则继续蒸。",
+      "uses": [
+        "鸡蛋"
+      ],
+      "seconds": 300
+    },
+    {
+      "title": "调味",
+      "text": "出锅配生抽、香油。",
+      "uses": [
+        "香油",
+        "生抽"
+      ]
+    }
+  ]
+}

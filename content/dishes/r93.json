@@ -1,0 +1,121 @@
+{
+  "id": "r93",
+  "name": "红烧肉",
+  "art": 93,
+  "kind": "荤菜",
+  "minutes": null,
+  "timeLabel": "至少1小时",
+  "level": 2,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "咸香",
+  "intro": "先炒糖色，再转砂锅慢炖。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "红烧肉",
+    "author": "韦丽芳",
+    "url": "https://home.meishichina.com/recipe-281306.html",
+    "note": "慢炖约1小时。焯水、炒糖色和收汁还需要时间。"
+  },
+  "revision": 2,
+  "alsoNeeds": "炒锅",
+  "ingredients": [
+    {
+      "name": "五花肉",
+      "quantity": "500克"
+    },
+    {
+      "name": "香叶",
+      "quantity": "适量"
+    },
+    {
+      "name": "草果",
+      "quantity": "适量"
+    },
+    {
+      "name": "桂皮",
+      "quantity": "适量"
+    },
+    {
+      "name": "冰糖",
+      "quantity": "适量"
+    },
+    {
+      "name": "十三香",
+      "quantity": "适量"
+    },
+    {
+      "name": "生抽",
+      "quantity": "2汤匙"
+    },
+    {
+      "name": "老抽",
+      "quantity": "1汤匙"
+    },
+    {
+      "name": "料酒",
+      "quantity": "2汤匙"
+    },
+    {
+      "name": "姜",
+      "quantity": "未注明"
+    },
+    {
+      "name": "八角",
+      "quantity": "未注明"
+    },
+    {
+      "name": "蚝油",
+      "quantity": "未注明"
+    },
+    {
+      "name": "食用油",
+      "quantity": "少许"
+    }
+  ],
+  "steps": [
+    {
+      "title": "预煮",
+      "text": "五花肉煮5分钟，捞出冲净沥干。",
+      "uses": [
+        "五花肉"
+      ],
+      "seconds": 300
+    },
+    {
+      "title": "上色",
+      "text": "炒锅少油，小火炒冰糖至冒小泡，加肉煸至微黄。",
+      "uses": [
+        "冰糖",
+        "食用油"
+      ]
+    },
+    {
+      "title": "炒香",
+      "text": "下草果、八角、姜、桂皮、香叶炒香，加水没过肉，拌入蚝油、生抽、老抽、料酒和十三香。",
+      "uses": [
+        "香叶",
+        "草果",
+        "桂皮",
+        "十三香",
+        "生抽",
+        "老抽",
+        "料酒",
+        "姜",
+        "八角",
+        "蚝油",
+        "食用油"
+      ]
+    },
+    {
+      "title": "慢炖",
+      "text": "煮开后转砂锅小火炖约1小时，待肉软熟、汤汁能裹住肉块。",
+      "uses": [
+        "五花肉"
+      ],
+      "seconds": 3600
+    }
+  ]
+}

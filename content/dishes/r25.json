@@ -1,0 +1,117 @@
+{
+  "id": "r25",
+  "name": "番茄炖牛腩",
+  "art": 25,
+  "kind": "荤菜",
+  "minutes": 90,
+  "timeLabel": null,
+  "level": 3,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "酸甜",
+  "intro": "采用砂锅炖牛腩的路线，再另锅炒番茄。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "西红柿牛腩",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E7%89%9B%E8%85%A9/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E7%89%9B%E8%85%A9.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "f1403bd14e18415baa7833c801e202feb05a8c0c",
+    "path": "dishes/meat_dish/西红柿牛腩/西红柿牛腩.md"
+  },
+  "revision": 2,
+  "alsoNeeds": "炒锅",
+  "ingredients": [
+    {
+      "name": "番茄",
+      "quantity": "3～4个"
+    },
+    {
+      "name": "牛腩",
+      "quantity": "500克"
+    },
+    {
+      "name": "葱",
+      "quantity": "2段另备葱花"
+    },
+    {
+      "name": "姜",
+      "quantity": "2片另备姜末"
+    },
+    {
+      "name": "八角",
+      "quantity": "3小片"
+    },
+    {
+      "name": "料酒",
+      "quantity": "5～10毫升"
+    },
+    {
+      "name": "食用油",
+      "quantity": "20～30毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "按口味"
+    },
+    {
+      "name": "白糖",
+      "quantity": "按口味"
+    },
+    {
+      "name": "生抽",
+      "quantity": "按口味"
+    }
+  ],
+  "steps": [
+    {
+      "title": "焯水",
+      "text": "牛腩切约2厘米块，冷水下锅。沸腾后再煮2分钟，捞出沥干。",
+      "uses": [
+        "牛腩"
+      ],
+      "seconds": 120
+    },
+    {
+      "title": "炖煮",
+      "text": "砂锅烧开2升水，下牛腩、葱段、姜片、八角与料酒，加盖炖约1小时至软。",
+      "uses": [
+        "牛腩",
+        "葱",
+        "姜",
+        "八角",
+        "料酒"
+      ],
+      "seconds": 3600
+    },
+    {
+      "title": "炒番茄",
+      "text": "番茄去皮切小块，另用油炒香葱姜末，下番茄炒到出红汁。",
+      "uses": [
+        "番茄",
+        "葱",
+        "姜",
+        "食用油"
+      ]
+    },
+    {
+      "title": "合炖",
+      "text": "倒回牛腩，加原汤至刚好没过肉。用盐、糖和生抽调味，加盖煮开。",
+      "uses": [
+        "牛腩",
+        "盐",
+        "白糖",
+        "生抽"
+      ]
+    },
+    {
+      "title": "收浓",
+      "text": "大火再煮3～5分钟，汤汁浓稠后撒葱花。",
+      "uses": [
+        "葱"
+      ]
+    }
+  ]
+}

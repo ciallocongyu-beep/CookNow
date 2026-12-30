@@ -1,0 +1,71 @@
+{
+  "id": "r45",
+  "name": "黄瓜鸡蛋汤",
+  "art": 45,
+  "kind": "汤羹",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清淡",
+  "intro": "蒜丝先煮汤，黄瓜煮开后再淋蛋。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "黄瓜鸡蛋汤",
+    "author": "hb俗人",
+    "url": "https://home.meishichina.com/recipe-345632.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "黄瓜",
+      "quantity": "1根"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "2个"
+    },
+    {
+      "name": "蒜",
+      "quantity": "适量"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    },
+    {
+      "name": "香油",
+      "quantity": "适量"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配",
+      "text": "黄瓜和蒜切成丝，鸡蛋搅散。",
+      "uses": [
+        "黄瓜",
+        "鸡蛋",
+        "蒜"
+      ]
+    },
+    {
+      "title": "煮瓜",
+      "text": "清水加蒜和盐煮开，下黄瓜丝再次煮沸。",
+      "uses": [
+        "黄瓜",
+        "蒜",
+        "盐"
+      ]
+    },
+    {
+      "title": "淋蛋",
+      "text": "把蛋液淋入汤里，蛋花熟透后滴香油关火。",
+      "uses": [
+        "香油"
+      ]
+    }
+  ]
+}

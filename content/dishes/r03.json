@@ -1,0 +1,80 @@
+{
+  "id": "r03",
+  "name": "蒜香土豆",
+  "art": 3,
+  "kind": "蛋蔬",
+  "minutes": 30,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "咸香",
+  "intro": "先煮再压裂，最后用蒜香橄榄油煎出焦边。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "蒜香椒盐小土豆",
+    "author": "梦悦的小灶炉",
+    "url": "https://home.meishichina.com/recipe-218418.html"
+  },
+  "revision": 2,
+  "alsoNeeds": "汤锅",
+  "ingredients": [
+    {
+      "name": "土豆",
+      "quantity": "200克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "1瓣"
+    },
+    {
+      "name": "黑胡椒",
+      "quantity": "0.5匙"
+    },
+    {
+      "name": "盐",
+      "quantity": "2克"
+    },
+    {
+      "name": "橄榄油",
+      "quantity": "15毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "煮薯",
+      "text": "刷净小土豆，另备煮锅加水煮约20分钟，直到筷子能穿透。",
+      "uses": [
+        "土豆"
+      ],
+      "seconds": 1200
+    },
+    {
+      "title": "压裂",
+      "text": "把熟土豆轻轻压裂，蒜切细末。",
+      "uses": [
+        "土豆",
+        "蒜"
+      ]
+    },
+    {
+      "title": "煎香",
+      "text": "用平底锅小火加热橄榄油与蒜末，放入土豆转中火煎黄两面。",
+      "uses": [
+        "土豆",
+        "蒜",
+        "橄榄油"
+      ]
+    },
+    {
+      "title": "调味",
+      "text": "撒盐和黑胡椒。",
+      "uses": [
+        "黑胡椒",
+        "盐"
+      ]
+    }
+  ]
+}

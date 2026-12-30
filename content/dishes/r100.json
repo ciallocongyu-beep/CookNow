@@ -1,0 +1,71 @@
+{
+  "id": "r100",
+  "name": "蒜蓉虾",
+  "art": 100,
+  "kind": "水产",
+  "minutes": 15,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "蒸锅"
+  ],
+  "taste": "咸香",
+  "intro": "蒸虾前把蒜蓉酱铺入开口处。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "蒜蓉虾",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/aquatic/%E8%92%9C%E8%93%89%E8%99%BE/%E8%92%9C%E8%93%89%E8%99%BE.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "318d762f322537d1a79820027a10309f69667378",
+    "path": "dishes/aquatic/蒜蓉虾/蒜蓉虾.md"
+  },
+  "revision": 2,
+  "alsoNeeds": "小锅",
+  "ingredients": [
+    {
+      "name": "鲜虾",
+      "quantity": "8只"
+    },
+    {
+      "name": "蒜蓉酱",
+      "quantity": "50克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "20毫升"
+    },
+    {
+      "name": "生抽",
+      "quantity": "5毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "开虾",
+      "text": "选择海虾，从头部向尾剖开，尾部留约1厘米相连。",
+      "uses": [
+        "鲜虾"
+      ]
+    },
+    {
+      "title": "蒸虾",
+      "text": "蒜蓉酱铺在虾肉中间，装盘入热水蒸锅，大火约3分钟。检查虾肉已熟透。",
+      "uses": [
+        "鲜虾",
+        "蒜蓉酱"
+      ],
+      "seconds": 180
+    },
+    {
+      "title": "淋油",
+      "text": "另锅烧热油，小心淋到虾上，最后加生抽。",
+      "uses": [
+        "鲜虾",
+        "食用油",
+        "生抽"
+      ]
+    }
+  ]
+}

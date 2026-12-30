@@ -1,0 +1,139 @@
+{
+  "id": "r80",
+  "name": "红烧鸡翅",
+  "art": 80,
+  "kind": "荤菜",
+  "minutes": 40,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "先炒糖色再焖鸡翅，选用料酒，不放可选的干辣椒。",
+  "portion": "3～4人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "红烧鸡翅",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E7%BA%A2%E7%83%A7%E9%B8%A1%E7%BF%85.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "f88f6bb44a749c9c63296228c3c1a6a522fa3164",
+    "path": "dishes/meat_dish/红烧鸡翅.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "鸡翅",
+      "quantity": "500克"
+    },
+    {
+      "name": "姜",
+      "quantity": "10克"
+    },
+    {
+      "name": "葱",
+      "quantity": "20克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "3～4瓣"
+    },
+    {
+      "name": "香叶",
+      "quantity": "1片"
+    },
+    {
+      "name": "八角",
+      "quantity": "1个"
+    },
+    {
+      "name": "冰糖",
+      "quantity": "15克"
+    },
+    {
+      "name": "料酒",
+      "quantity": "35毫升"
+    },
+    {
+      "name": "生抽",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "老抽",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "3克"
+    },
+    {
+      "name": "白糖",
+      "quantity": "2克"
+    },
+    {
+      "name": "白胡椒",
+      "quantity": "1克"
+    },
+    {
+      "name": "白芝麻",
+      "quantity": "3克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10～15毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "焯翅",
+      "text": "鸡翅划口，冷水没过，加20毫升料酒和一半姜，沸后煮2～3分钟，捞出沥干。",
+      "uses": [
+        "鸡翅",
+        "姜",
+        "料酒"
+      ]
+    },
+    {
+      "title": "上色",
+      "text": "油锅中融化冰糖，变色后转小火，至枣红时小心下擦干的鸡翅，炒1～2分钟。",
+      "uses": [
+        "鸡翅",
+        "冰糖",
+        "食用油"
+      ]
+    },
+    {
+      "title": "炒香",
+      "text": "下香叶、八角、姜、葱段和蒜煸30秒。加余下料酒、生抽炒10秒。",
+      "uses": [
+        "姜",
+        "葱",
+        "蒜",
+        "香叶",
+        "八角",
+        "料酒",
+        "生抽"
+      ]
+    },
+    {
+      "title": "焖烧",
+      "text": "添温水刚盖住鸡翅，加老抽、盐、白糖和白胡椒。中火加盖烧7～8分钟，检查中心是否熟透。",
+      "uses": [
+        "鸡翅",
+        "老抽",
+        "盐",
+        "白糖",
+        "白胡椒"
+      ]
+    },
+    {
+      "title": "出锅",
+      "text": "取出香料，大火翻炒收浓，撒熟白芝麻和预留的葱花。",
+      "uses": [
+        "葱",
+        "白芝麻"
+      ]
+    }
+  ]
+}

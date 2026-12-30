@@ -1,0 +1,120 @@
+{
+  "id": "r68",
+  "name": "包菜炒鸡蛋粉丝",
+  "art": 68,
+  "kind": "蛋蔬",
+  "minutes": 80,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "香辣",
+  "intro": "先泡粉丝，再分开炒蛋、蔬菜和粉丝。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "包菜炒鸡蛋粉丝",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E5%8C%85%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B%E7%B2%89%E4%B8%9D/%E5%8C%85%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B%E7%B2%89%E4%B8%9D.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "39e33e97d11038e5e07a85a52caaf55b43838994",
+    "path": "dishes/vegetable_dish/包菜炒鸡蛋粉丝/包菜炒鸡蛋粉丝.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "包菜",
+      "quantity": "半颗"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "2个"
+    },
+    {
+      "name": "粉丝",
+      "quantity": "1把"
+    },
+    {
+      "name": "胡萝卜",
+      "quantity": "半根"
+    },
+    {
+      "name": "菜籽油",
+      "quantity": "20毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "2克"
+    },
+    {
+      "name": "生抽",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "老抽",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "蚝油",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "葱",
+      "quantity": "半根"
+    },
+    {
+      "name": "蒜",
+      "quantity": "2片"
+    },
+    {
+      "name": "干辣椒",
+      "quantity": "5根"
+    }
+  ],
+  "steps": [
+    {
+      "title": "泡粉丝",
+      "text": "冷水浸泡1小时，再用开水烫软沥出。",
+      "uses": [
+        "粉丝"
+      ],
+      "seconds": 3600
+    },
+    {
+      "title": "备料",
+      "text": "包菜和胡萝卜切丝，切碎葱、蒜、干辣椒。蛋液加盐打匀。",
+      "uses": [
+        "包菜",
+        "胡萝卜",
+        "盐",
+        "葱",
+        "蒜",
+        "干辣椒"
+      ]
+    },
+    {
+      "title": "炒蛋菜",
+      "text": "用部分菜籽油炒熟鸡蛋盛出。再用余油煸葱蒜干辣椒约8秒，接着炒菜丝约30秒。",
+      "uses": [
+        "鸡蛋",
+        "菜籽油",
+        "葱",
+        "蒜",
+        "干辣椒"
+      ]
+    },
+    {
+      "title": "合炒",
+      "text": "放粉丝、生抽、老抽和蚝油，回锅鸡蛋炒匀约15秒。",
+      "uses": [
+        "鸡蛋",
+        "粉丝",
+        "生抽",
+        "老抽",
+        "蚝油"
+      ],
+      "seconds": 15
+    }
+  ]
+}

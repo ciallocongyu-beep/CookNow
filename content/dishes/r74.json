@@ -1,0 +1,78 @@
+{
+  "id": "r74",
+  "name": "乾隆白菜",
+  "art": 74,
+  "kind": "蛋蔬",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "免开火"
+  ],
+  "taste": "酸甜",
+  "intro": "只取白菜嫩叶，沥干后更容易挂上芝麻酱。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "乾隆白菜",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E4%B9%BE%E9%9A%86%E7%99%BD%E8%8F%9C/%E4%B9%BE%E9%9A%86%E7%99%BD%E8%8F%9C.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "6ed9095b7bbc66f66b4711e0aa0e7c0324774fbc",
+    "path": "dishes/vegetable_dish/乾隆白菜/乾隆白菜.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "白菜",
+      "quantity": "300克"
+    },
+    {
+      "name": "芝麻酱",
+      "quantity": "30克"
+    },
+    {
+      "name": "陈醋",
+      "quantity": "45毫升"
+    },
+    {
+      "name": "白糖",
+      "quantity": "5克"
+    },
+    {
+      "name": "香油",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "1克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "撕菜",
+      "text": "去掉硬帮，手撕嫩叶，洗净彻底沥干。",
+      "uses": [
+        "白菜"
+      ]
+    },
+    {
+      "title": "澥酱",
+      "text": "把陈醋加到芝麻酱里，同方向搅到能呈细线流下。",
+      "uses": [
+        "芝麻酱",
+        "陈醋"
+      ]
+    },
+    {
+      "title": "拌菜",
+      "text": "分次加入白糖、盐和香油，每次都拌匀再加下一样。把料汁拌在白菜上。",
+      "uses": [
+        "白菜",
+        "白糖",
+        "香油",
+        "盐"
+      ]
+    }
+  ]
+}

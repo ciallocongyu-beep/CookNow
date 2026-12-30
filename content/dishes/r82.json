@@ -1,0 +1,104 @@
+{
+  "id": "r82",
+  "name": "孜然牛肉",
+  "art": 82,
+  "kind": "荤菜",
+  "minutes": 45,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "香辣",
+  "intro": "用牛柳或牛肩肉，孜然和小米辣一起捣碎。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "孜然牛肉",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E5%AD%9C%E7%84%B6%E7%89%9B%E8%82%89.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "6c0218f69116cc7843d7996bc6b35af5a88fe31d",
+    "path": "dishes/meat_dish/孜然牛肉.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "牛肉",
+      "quantity": "250克"
+    },
+    {
+      "name": "青椒",
+      "quantity": "2个"
+    },
+    {
+      "name": "孜然",
+      "quantity": "20克"
+    },
+    {
+      "name": "辣椒",
+      "quantity": "3个"
+    },
+    {
+      "name": "生抽",
+      "quantity": "20毫升"
+    },
+    {
+      "name": "淀粉",
+      "quantity": "10克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "3克"
+    },
+    {
+      "name": "葱",
+      "quantity": "1根"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备料",
+      "text": "青椒切丝，葱切段。小米辣切碎后和孜然一起捣。",
+      "uses": [
+        "青椒",
+        "孜然",
+        "葱"
+      ]
+    },
+    {
+      "title": "腌肉",
+      "text": "牛肉切片，加生抽、淀粉和部分油，拌匀冷藏30分钟。",
+      "uses": [
+        "牛肉",
+        "生抽",
+        "淀粉",
+        "食用油"
+      ],
+      "seconds": 1800
+    },
+    {
+      "title": "炒熟",
+      "text": "油热先放葱，加入牛肉。肉变色后加孜然和辣椒碎，翻炒至熟。",
+      "uses": [
+        "牛肉",
+        "孜然",
+        "辣椒",
+        "食用油",
+        "葱"
+      ]
+    },
+    {
+      "title": "下青椒",
+      "text": "青椒断生后加盐，大火炒1分钟，关火再翻30秒。",
+      "uses": [
+        "青椒",
+        "盐"
+      ]
+    }
+  ]
+}

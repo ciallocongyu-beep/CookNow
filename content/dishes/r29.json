@@ -1,0 +1,91 @@
+{
+  "id": "r29",
+  "name": "番茄豆腐",
+  "art": 29,
+  "kind": "豆腐",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "酸甜",
+  "intro": "把番茄先煮成汁，再下内酯豆腐。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "番茄豆腐",
+    "author": "斋厨房",
+    "url": "https://home.meishichina.com/recipe-534861.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "内酯豆腐",
+      "quantity": "1盒"
+    },
+    {
+      "name": "番茄",
+      "quantity": "适量"
+    },
+    {
+      "name": "葱",
+      "quantity": "适量"
+    },
+    {
+      "name": "蒜",
+      "quantity": "适量"
+    },
+    {
+      "name": "白糖",
+      "quantity": "适量"
+    },
+    {
+      "name": "淀粉",
+      "quantity": "适量"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备料",
+      "text": "内酯豆腐切块，番茄烫去外皮后切丁。",
+      "uses": [
+        "内酯豆腐",
+        "番茄"
+      ]
+    },
+    {
+      "title": "熬汁",
+      "text": "油热放蒜炒香，下番茄丁和白糖，加水煮到果肉散开。",
+      "uses": [
+        "番茄",
+        "蒜",
+        "白糖",
+        "食用油"
+      ]
+    },
+    {
+      "title": "煮豆腐",
+      "text": "豆腐入锅，用盐调味，煮开后调入水淀粉。",
+      "uses": [
+        "淀粉",
+        "盐"
+      ]
+    },
+    {
+      "title": "装盘",
+      "text": "最后撒葱花。",
+      "uses": [
+        "葱"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "r30",
+  "name": "香煎豆腐",
+  "art": 30,
+  "kind": "豆腐",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "咸香",
+  "intro": "薄豆腐两面煎香，最后才加蒜。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "香煎豆腐",
+    "author": "容氏家族",
+    "url": "https://home.meishichina.com/recipe-6547.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "豆腐",
+      "quantity": "500克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "2瓣"
+    },
+    {
+      "name": "生抽",
+      "quantity": "适量"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "沥干",
+      "text": "豆腐切薄片并沥干水分。",
+      "uses": [
+        "豆腐"
+      ]
+    },
+    {
+      "title": "慢煎",
+      "text": "油热后摊开豆腐，小火煎到两面都显金黄。",
+      "uses": [
+        "豆腐",
+        "食用油"
+      ]
+    },
+    {
+      "title": "收尾",
+      "text": "加拍破的蒜，淋生抽拌匀。",
+      "uses": [
+        "蒜",
+        "生抽"
+      ]
+    }
+  ]
+}

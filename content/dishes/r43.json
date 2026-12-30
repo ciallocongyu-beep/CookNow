@@ -1,0 +1,100 @@
+{
+  "id": "r43",
+  "name": "番茄肉酱面",
+  "art": 43,
+  "kind": "主食",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "意大利面配番茄、豆瓣酱和肉末做的酱汁。肉类以猪肉为例。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "番茄肉酱面",
+    "author": "MY633",
+    "url": "https://home.meishichina.com/recipe-38640.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "意大利面",
+      "quantity": "60克"
+    },
+    {
+      "name": "猪肉末",
+      "quantity": "适量"
+    },
+    {
+      "name": "洋葱",
+      "quantity": "30克"
+    },
+    {
+      "name": "番茄",
+      "quantity": "半个"
+    },
+    {
+      "name": "蒜",
+      "quantity": "2瓣"
+    },
+    {
+      "name": "豆瓣酱",
+      "quantity": "适量"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    },
+    {
+      "name": "香菇",
+      "quantity": "未注明"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配",
+      "text": "切小洋葱丁、番茄丁、香菇丁，蒜剁碎，瘦肉切末。",
+      "uses": [
+        "洋葱",
+        "番茄",
+        "蒜",
+        "香菇"
+      ]
+    },
+    {
+      "title": "煮面",
+      "text": "沸水中把意大利面煮熟，先捞出。",
+      "uses": [
+        "意大利面"
+      ]
+    },
+    {
+      "title": "炒酱",
+      "text": "热油炒散肉末，放番茄、洋葱、香菇和蒜，再大火炒香豆瓣酱。",
+      "uses": [
+        "猪肉末",
+        "洋葱",
+        "番茄",
+        "蒜",
+        "豆瓣酱",
+        "香菇",
+        "食用油"
+      ]
+    },
+    {
+      "title": "拌面",
+      "text": "确认肉末熟透后转小火，以盐调味，加入面条拌匀。",
+      "uses": [
+        "猪肉末",
+        "盐"
+      ]
+    }
+  ]
+}

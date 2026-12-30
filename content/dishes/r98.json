@@ -1,0 +1,108 @@
+{
+  "id": "r98",
+  "name": "葱烧鸡腿",
+  "art": 98,
+  "kind": "荤菜",
+  "minutes": null,
+  "timeLabel": "按步骤",
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "先炒大葱，临出锅放小葱。此版省去姜、花椒和芝麻。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "葱烧鸡腿",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E8%91%B1%E7%83%A7%E9%B8%A1%E8%85%BF.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "73e279646e508d3390a13a835c77f64c9966273e",
+    "path": "dishes/meat_dish/葱烧鸡腿.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "鸡腿",
+      "quantity": "2个"
+    },
+    {
+      "name": "葱",
+      "quantity": "大葱1根、小葱3～4根"
+    },
+    {
+      "name": "生抽",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "老抽",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "蚝油",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "白糖",
+      "quantity": "5克"
+    },
+    {
+      "name": "料酒",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "2克"
+    },
+    {
+      "name": "白胡椒",
+      "quantity": "1克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "15～20毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "腌肉",
+      "text": "鸡腿去骨切2～3厘米块，加料酒、5毫升生抽、盐和白胡椒，冷藏腌10分钟。",
+      "uses": [
+        "鸡腿",
+        "生抽",
+        "料酒",
+        "盐",
+        "白胡椒"
+      ],
+      "seconds": 600
+    },
+    {
+      "title": "调碗汁",
+      "text": "余下生抽拌入老抽、蚝油和白糖。大葱切厚片，小葱切小段。",
+      "uses": [
+        "葱",
+        "生抽",
+        "老抽",
+        "蚝油",
+        "白糖",
+        "食用油"
+      ]
+    },
+    {
+      "title": "煎鸡丁",
+      "text": "热油中大火平铺鸡丁，2～3分钟后翻动，炒到各面变色。",
+      "uses": [
+        "食用油"
+      ]
+    },
+    {
+      "title": "葱烧",
+      "text": "下大葱炒1分钟，倒碗汁炒匀，加盖焖2分钟。确认熟透后放小葱快炒。",
+      "uses": [
+        "葱"
+      ],
+      "seconds": 120
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "r36",
+  "name": "葱油拌面",
+  "art": 36,
+  "kind": "主食",
+  "minutes": null,
+  "timeLabel": "分段计时",
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "咸香",
+  "intro": "清单中的葱油料可做多份。每80克干面只取15毫升调好的葱油汁。",
+  "portion": "1份面",
+  "source": {
+    "site": "HowToCook",
+    "title": "葱油拌面",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E8%91%B1%E6%B2%B9%E6%8B%8C%E9%9D%A2.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "1552e056e9bff35cdf266038e391f99852687f31",
+    "path": "dishes/staple/葱油拌面.md",
+    "note": "煸葱要15～20分钟，另有调味和煮面。因火力和煮面时间不同，按步骤计时。"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "面条",
+      "quantity": "80克"
+    },
+    {
+      "name": "葱",
+      "quantity": "100克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "100毫升"
+    },
+    {
+      "name": "生抽",
+      "quantity": "60毫升"
+    },
+    {
+      "name": "老抽",
+      "quantity": "20毫升"
+    },
+    {
+      "name": "白糖",
+      "quantity": "15克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "熬葱油",
+      "text": "葱切5～7厘米长，中火热油，先煸黄葱白再下葱绿。",
+      "uses": [
+        "葱",
+        "食用油"
+      ]
+    },
+    {
+      "title": "慢煸",
+      "text": "调小火煸15～20分钟，葱段焦黄变脆后捞出，保留葱油。",
+      "uses": [
+        "葱",
+        "食用油"
+      ]
+    },
+    {
+      "title": "调酱",
+      "text": "在葱油中加入生抽、老抽和糖，小火拌约1分钟至糖溶化，关火盛出。",
+      "uses": [
+        "葱",
+        "食用油",
+        "生抽",
+        "老抽",
+        "白糖"
+      ],
+      "seconds": 60
+    },
+    {
+      "title": "煮面",
+      "text": "烧开1升水，按包装说明煮熟干面条，捞出沥水。",
+      "uses": [
+        "面条"
+      ]
+    },
+    {
+      "title": "拌匀",
+      "text": "每份面拌入15毫升葱油酱汁。",
+      "uses": [
+        "葱",
+        "食用油"
+      ]
+    }
+  ]
+}

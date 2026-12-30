@@ -1,0 +1,109 @@
+{
+  "id": "r69",
+  "name": "红烧冬瓜",
+  "art": 69,
+  "kind": "蛋蔬",
+  "minutes": 25,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "冬瓜先煎至微黄，再煮软勾芡。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "红烧冬瓜",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E7%BA%A2%E7%83%A7%E5%86%AC%E7%93%9C/%E7%BA%A2%E7%83%A7%E5%86%AC%E7%93%9C.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "3dc0c705c6ba23555adb811af707d4be5d56a5ba",
+    "path": "dishes/vegetable_dish/红烧冬瓜/红烧冬瓜.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "冬瓜",
+      "quantity": "300克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "50毫升"
+    },
+    {
+      "name": "料酒",
+      "quantity": "2毫升"
+    },
+    {
+      "name": "淀粉",
+      "quantity": "10克"
+    },
+    {
+      "name": "生抽",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "老抽",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "鸡精",
+      "quantity": "3克"
+    },
+    {
+      "name": "葱",
+      "quantity": "半根"
+    },
+    {
+      "name": "姜",
+      "quantity": "1粒"
+    },
+    {
+      "name": "蚝油",
+      "quantity": "15毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "煎冬瓜",
+      "text": "削皮切成不超过2厘米的块。下油煎约2分钟，转动煎黄各面后盛出。",
+      "uses": [
+        "冬瓜",
+        "食用油"
+      ],
+      "seconds": 120
+    },
+    {
+      "title": "调味",
+      "text": "锅里余油加入姜末、生抽和蚝油炒约15秒，倒回冬瓜再炒30秒。",
+      "uses": [
+        "冬瓜",
+        "食用油",
+        "生抽",
+        "姜",
+        "蚝油"
+      ]
+    },
+    {
+      "title": "焖煮",
+      "text": "加开水没过冬瓜，大火煮10分钟，加老抽煮到可轻易扎透。",
+      "uses": [
+        "冬瓜",
+        "老抽"
+      ],
+      "seconds": 600
+    },
+    {
+      "title": "勾芡",
+      "text": "拌入鸡精、料酒和葱炒30秒，盛出冬瓜。余汁加水淀粉煮开浇回。",
+      "uses": [
+        "冬瓜",
+        "料酒",
+        "淀粉",
+        "鸡精",
+        "葱"
+      ]
+    }
+  ]
+}

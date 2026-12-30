@@ -1,0 +1,82 @@
+{
+  "id": "r13",
+  "name": "醋溜白菜",
+  "art": 13,
+  "kind": "蛋蔬",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "酸香",
+  "intro": "醋香和薄芡挂在白菜上。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "醋溜白菜",
+    "author": "敏zhu",
+    "url": "https://home.meishichina.com/recipe-493479.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "白菜",
+      "quantity": "适量"
+    },
+    {
+      "name": "陈醋",
+      "quantity": "2勺"
+    },
+    {
+      "name": "白糖",
+      "quantity": "1勺"
+    },
+    {
+      "name": "盐",
+      "quantity": "少许"
+    },
+    {
+      "name": "淀粉",
+      "quantity": "少许"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备菜",
+      "text": "将洗好的白菜沥干、掰块。",
+      "uses": [
+        "白菜"
+      ]
+    },
+    {
+      "title": "煸炒",
+      "text": "热油煸到白菜发软出水，加入白糖。",
+      "uses": [
+        "白菜",
+        "白糖",
+        "食用油"
+      ]
+    },
+    {
+      "title": "淋醋",
+      "text": "加陈醋继续翻炒直到白菜熟。",
+      "uses": [
+        "白菜",
+        "陈醋"
+      ]
+    },
+    {
+      "title": "勾芡",
+      "text": "淀粉加清水调开，入锅快速翻匀，最后撒盐。",
+      "uses": [
+        "盐",
+        "淀粉"
+      ]
+    }
+  ]
+}

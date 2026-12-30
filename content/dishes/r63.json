@@ -1,0 +1,87 @@
+{
+  "id": "r63",
+  "name": "蚝油生菜",
+  "art": 63,
+  "kind": "蛋蔬",
+  "minutes": 15,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "用量按操作段合计。原文清单写生抽6毫升，调汁步骤写10毫升，此处取后者。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "蚝油生菜",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E8%9A%9D%E6%B2%B9%E7%94%9F%E8%8F%9C.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "7cf38ee91354f5f053482f3101d9cfdce24d38d9",
+    "path": "dishes/vegetable_dish/蚝油生菜.md",
+    "note": "焯水加油2～3毫升，煸蒜另加5～8毫升，所以油共7～11毫升。原料表写生抽6毫升，调汁步骤写10毫升，本版按调汁步骤。"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "生菜",
+      "quantity": "1棵约200克"
+    },
+    {
+      "name": "蚝油",
+      "quantity": "6～8毫升"
+    },
+    {
+      "name": "蒜",
+      "quantity": "4～5瓣"
+    },
+    {
+      "name": "生抽",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "1克"
+    },
+    {
+      "name": "白糖",
+      "quantity": "1克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "7～11毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "烫菜",
+      "text": "1升水加油2～3毫升和盐0.5克，煮开后将洗好的生菜焯10秒，沥干。",
+      "uses": [
+        "生菜",
+        "盐",
+        "食用油"
+      ],
+      "seconds": 10
+    },
+    {
+      "title": "调汁",
+      "text": "混合生抽、蚝油、糖、剩下的盐与10～15毫升水。",
+      "uses": [
+        "蚝油",
+        "生抽",
+        "盐",
+        "白糖",
+        "食用油"
+      ]
+    },
+    {
+      "title": "浇汁",
+      "text": "另用5～8毫升油煸香蒜泥，倒入料汁，烧开立即淋菜。",
+      "uses": [
+        "蒜",
+        "食用油"
+      ]
+    }
+  ]
+}

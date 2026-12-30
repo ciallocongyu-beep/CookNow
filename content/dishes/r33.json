@@ -1,0 +1,82 @@
+{
+  "id": "r33",
+  "name": "小白菜炖豆腐",
+  "art": 33,
+  "kind": "豆腐",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清淡",
+  "intro": "卤水豆腐切薄片，和小白菜一起炖软。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "小白菜炖豆腐",
+    "author": "catherinelyy",
+    "url": "https://home.meishichina.com/recipe-62560.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "小白菜",
+      "quantity": "几小捆"
+    },
+    {
+      "name": "豆腐",
+      "quantity": "1块"
+    },
+    {
+      "name": "葱",
+      "quantity": "适量"
+    },
+    {
+      "name": "豆油",
+      "quantity": "少许"
+    },
+    {
+      "name": "鸡精",
+      "quantity": "少许"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    },
+    {
+      "name": "生抽",
+      "quantity": "少许"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配",
+      "text": "小白菜洗净，豆腐切薄片，葱切碎。",
+      "uses": [
+        "小白菜",
+        "豆腐",
+        "葱"
+      ]
+    },
+    {
+      "title": "煸菜",
+      "text": "豆油热后下葱花，加入小白菜炒出汁。",
+      "uses": [
+        "小白菜",
+        "葱",
+        "豆油"
+      ]
+    },
+    {
+      "title": "炖煮",
+      "text": "放豆腐、少量水、鸡精、盐和生抽，煮到菜软。",
+      "uses": [
+        "豆腐",
+        "鸡精",
+        "盐",
+        "生抽"
+      ]
+    }
+  ]
+}

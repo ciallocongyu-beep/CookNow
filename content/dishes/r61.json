@@ -1,0 +1,71 @@
+{
+  "id": "r61",
+  "name": "蒜蓉炒芹菜",
+  "art": 61,
+  "kind": "蛋蔬",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "沿用原文允许的植物油替代，不用猪油。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "蒜蓉炒芹菜",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E8%92%9C%E8%93%89%E7%82%92%E8%8A%B9%E8%8F%9C/%E8%92%9C%E8%93%89%E7%82%92%E8%8A%B9%E8%8F%9C.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "0f5146096c20f031a51664a5d57755a2ad161d3d",
+    "path": "dishes/vegetable_dish/蒜蓉炒芹菜/蒜蓉炒芹菜.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "芹菜",
+      "quantity": "300克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "4瓣"
+    },
+    {
+      "name": "食用油",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "2克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切段",
+      "text": "芹菜摘去老叶，粗梗剖细后切成不超过5厘米的小段，沥干。蒜切末。",
+      "uses": [
+        "芹菜",
+        "蒜"
+      ]
+    },
+    {
+      "title": "煸香",
+      "text": "热油先加盐，再小火炒蒜末10秒。",
+      "uses": [
+        "蒜",
+        "食用油",
+        "盐"
+      ],
+      "seconds": 10
+    },
+    {
+      "title": "快炒",
+      "text": "转大火翻炒芹菜约30秒，趁颜色翠绿装盘。",
+      "uses": [
+        "芹菜"
+      ],
+      "seconds": 30
+    }
+  ]
+}

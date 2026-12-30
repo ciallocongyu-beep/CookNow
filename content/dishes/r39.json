@@ -1,0 +1,57 @@
+{
+  "id": "r39",
+  "name": "南瓜粥",
+  "art": 39,
+  "kind": "主食",
+  "minutes": null,
+  "timeLabel": "分段计时",
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清淡",
+  "intro": "先单独把南瓜蒸软，再把南瓜泥拌进白粥。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "南瓜粥",
+    "author": "艾然",
+    "url": "https://home.meishichina.com/recipe-50221.html",
+    "note": "蒸南瓜和煮粥分别有时间范围，若同时做，两者用时会重叠。"
+  },
+  "revision": 2,
+  "alsoNeeds": "蒸锅",
+  "ingredients": [
+    {
+      "name": "南瓜",
+      "quantity": "1个"
+    },
+    {
+      "name": "大米",
+      "quantity": "100克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "蒸南瓜",
+      "text": "南瓜洗净切大块，另用蒸锅蒸15～20分钟，软后压成泥。",
+      "uses": [
+        "南瓜"
+      ]
+    },
+    {
+      "title": "煮米",
+      "text": "淘净的大米加水煮20～30分钟，观察米粒是否软烂。",
+      "uses": [
+        "大米"
+      ]
+    },
+    {
+      "title": "混匀",
+      "text": "把南瓜泥拌入熟粥，搅到颜色均匀。",
+      "uses": [
+        "南瓜"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "r54",
+  "name": "香菜拌黄瓜",
+  "art": 54,
+  "kind": "蛋蔬",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "免开火"
+  ],
+  "taste": "香辣",
+  "intro": "用熟花生米和香菜拌拍黄瓜，调料含香油与辣椒油。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "凉拌黄瓜",
+    "author": "香香的小厨房",
+    "url": "https://home.meishichina.com/recipe-335465.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "黄瓜",
+      "quantity": "1根"
+    },
+    {
+      "name": "盐",
+      "quantity": "1小勺"
+    },
+    {
+      "name": "白糖",
+      "quantity": "1汤匙"
+    },
+    {
+      "name": "香醋",
+      "quantity": "2汤匙"
+    },
+    {
+      "name": "生抽",
+      "quantity": "2汤匙"
+    },
+    {
+      "name": "香油",
+      "quantity": "1汤匙"
+    },
+    {
+      "name": "辣椒油",
+      "quantity": "2汤匙"
+    },
+    {
+      "name": "香菜",
+      "quantity": "2棵"
+    },
+    {
+      "name": "蒜",
+      "quantity": "5瓣"
+    },
+    {
+      "name": "熟花生米",
+      "quantity": "1小把"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备料",
+      "text": "洗净黄瓜和香菜。熟花生米压碎，香菜和蒜切末。",
+      "uses": [
+        "黄瓜",
+        "香菜",
+        "蒜",
+        "熟花生米"
+      ]
+    },
+    {
+      "title": "拍瓜",
+      "text": "用干净的熟食砧板操作，拍裂黄瓜后切条。",
+      "uses": [
+        "黄瓜"
+      ]
+    },
+    {
+      "title": "拌匀",
+      "text": "加香醋、生抽、香油、辣椒油、盐和白糖，最后拌入蒜、花生和香菜。",
+      "uses": [
+        "盐",
+        "白糖",
+        "香醋",
+        "生抽",
+        "香油",
+        "辣椒油",
+        "香菜",
+        "蒜"
+      ]
+    }
+  ]
+}

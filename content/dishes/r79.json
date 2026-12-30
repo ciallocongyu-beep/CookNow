@@ -1,0 +1,93 @@
+{
+  "id": "r79",
+  "name": "小炒藕丁",
+  "art": 79,
+  "kind": "蛋蔬",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "香辣",
+  "intro": "藕丁先入水焯，再和小米辣同炒。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "小炒藕丁",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E5%B0%8F%E7%82%92%E8%97%95%E4%B8%81/%E5%B0%8F%E7%82%92%E8%97%95%E4%B8%81.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "dfa3227764e2c59cee92e3666e6b4f940d5437f1",
+    "path": "dishes/vegetable_dish/小炒藕丁/小炒藕丁.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "葱",
+      "quantity": "1段"
+    },
+    {
+      "name": "辣椒",
+      "quantity": "1～2根"
+    },
+    {
+      "name": "莲藕",
+      "quantity": "1段"
+    },
+    {
+      "name": "生抽",
+      "quantity": "30毫升"
+    },
+    {
+      "name": "老抽",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "蚝油",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10～15毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备菜",
+      "text": "莲藕去皮切成小于3厘米的块，浸清水。葱和小米辣切段。",
+      "uses": [
+        "葱",
+        "莲藕"
+      ]
+    },
+    {
+      "title": "焯藕",
+      "text": "500毫升水烧开，下藕丁焯2分钟后沥出。",
+      "uses": [
+        "莲藕"
+      ],
+      "seconds": 120
+    },
+    {
+      "title": "炒香",
+      "text": "锅干后加油炒香葱和辣椒，大火下藕丁。",
+      "uses": [
+        "葱",
+        "辣椒",
+        "食用油"
+      ]
+    },
+    {
+      "title": "调味",
+      "text": "加入生抽、老抽、蚝油翻炒约2分钟。",
+      "uses": [
+        "生抽",
+        "老抽",
+        "蚝油",
+        "食用油"
+      ],
+      "seconds": 120
+    }
+  ]
+}

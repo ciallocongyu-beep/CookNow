@@ -1,0 +1,101 @@
+{
+  "id": "r118",
+  "name": "日式咖喱饭",
+  "art": 118,
+  "kind": "主食",
+  "minutes": 60,
+  "timeLabel": null,
+  "level": 3,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "咸香",
+  "intro": "选用猪肉做咖喱。用量是整锅咖喱，配饭需另备。",
+  "portion": "约6碗",
+  "source": {
+    "site": "HowToCook",
+    "title": "日式咖喱饭",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E6%97%A5%E5%BC%8F%E5%92%96%E5%96%B1%E9%A5%AD/%E6%97%A5%E5%BC%8F%E5%92%96%E5%96%B1%E9%A5%AD.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "03c1f22af6ef9185d7fe3080e249a517b23c9440",
+    "path": "dishes/staple/日式咖喱饭/日式咖喱饭.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "咖喱块",
+      "quantity": "115克"
+    },
+    {
+      "name": "土豆",
+      "quantity": "2个"
+    },
+    {
+      "name": "胡萝卜",
+      "quantity": "1根"
+    },
+    {
+      "name": "洋葱",
+      "quantity": "2个"
+    },
+    {
+      "name": "猪肉",
+      "quantity": "2斤"
+    },
+    {
+      "name": "蒜",
+      "quantity": "2～3瓣"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    },
+    {
+      "name": "米饭",
+      "quantity": "按食量"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备菜",
+      "text": "肉、土豆和胡萝卜切块，洋葱切瓣，蒜和咖喱块切碎。",
+      "uses": [
+        "咖喱块",
+        "土豆",
+        "胡萝卜",
+        "洋葱",
+        "蒜",
+        "猪肉"
+      ]
+    },
+    {
+      "title": "炒料",
+      "text": "热油炒蒜和肉，肉表面变白后加胡萝卜，再炒洋葱至透亮，放土豆炒软。",
+      "uses": [
+        "土豆",
+        "胡萝卜",
+        "洋葱",
+        "蒜",
+        "食用油",
+        "猪肉"
+      ]
+    },
+    {
+      "title": "炖煮",
+      "text": "加水没过食材，沸后煮15分钟。关火拌入咖喱块。",
+      "uses": [
+        "咖喱块"
+      ],
+      "seconds": 900
+    },
+    {
+      "title": "拌饭",
+      "text": "咖喱融化后再开火搅煮约10分钟，肉熟透、酱浓稠时浇在米饭上。",
+      "uses": [
+        "米饭"
+      ],
+      "seconds": 600
+    }
+  ]
+}

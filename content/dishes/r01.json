@@ -1,0 +1,80 @@
+{
+  "id": "r01",
+  "name": "番茄炒蛋",
+  "art": 1,
+  "kind": "蛋蔬",
+  "minutes": 15,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "酸甜",
+  "intro": "两人份按原配方换算。采用不放糖和葱花的基础版，盐分两次加。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "西红柿炒鸡蛋",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E7%82%92%E9%B8%A1%E8%9B%8B.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "c94b0ca05505ac47e509235ed2b4c5bd4e079370",
+    "path": "dishes/vegetable_dish/西红柿炒鸡蛋.md",
+    "note": "原文每份用1个番茄、1.5个鸡蛋。两人份用3个蛋，每个蛋配4毫升油，油共12毫升。盐按每份1.5～2克换算，先用2克打蛋，剩余的合炒时放。"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "番茄",
+      "quantity": "2个（约360克）"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "3个"
+    },
+    {
+      "name": "食用油",
+      "quantity": "12毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "3～4克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备好食材",
+      "text": "番茄洗净去蒂，切成不超过4厘米的小块。鸡蛋加2克盐打匀。",
+      "uses": [
+        "番茄",
+        "鸡蛋",
+        "盐"
+      ]
+    },
+    {
+      "title": "炒鸡蛋",
+      "text": "热锅加入食用油，倒蛋液翻炒至凝固微黄，先盛出，保留原锅。",
+      "uses": [
+        "鸡蛋",
+        "食用油"
+      ]
+    },
+    {
+      "title": "炒番茄",
+      "text": "倒入番茄，边压边炒约20秒，或炒到软烂。",
+      "uses": [
+        "番茄"
+      ],
+      "seconds": 20
+    },
+    {
+      "title": "合炒出锅",
+      "text": "鸡蛋回锅，加余下的盐，翻匀至蛋熟透再盛盘。",
+      "uses": [
+        "鸡蛋",
+        "盐",
+        "番茄"
+      ]
+    }
+  ]
+}

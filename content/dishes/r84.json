@@ -1,0 +1,122 @@
+{
+  "id": "r84",
+  "name": "糖醋排骨",
+  "art": 84,
+  "kind": "荤菜",
+  "minutes": 45,
+  "timeLabel": null,
+  "level": 3,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "酸甜",
+  "intro": "参考先炸后烧的做法，用油量含炸制用油。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "糖醋排骨",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E7%B3%96%E9%86%8B%E6%8E%92%E9%AA%A8/%E7%B3%96%E9%86%8B%E6%8E%92%E9%AA%A8.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "9d059bfbcaf6c17427a5e65f7eed8f3a125d69ad",
+    "path": "dishes/meat_dish/糖醋排骨/糖醋排骨.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "排骨",
+      "quantity": "300克"
+    },
+    {
+      "name": "白糖",
+      "quantity": "30克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "300～350毫升"
+    },
+    {
+      "name": "生抽",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "蚝油",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "老抽",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "鸡精",
+      "quantity": "2克"
+    },
+    {
+      "name": "姜",
+      "quantity": "2片"
+    },
+    {
+      "name": "白芝麻",
+      "quantity": "2克"
+    },
+    {
+      "name": "番茄酱",
+      "quantity": "10克"
+    },
+    {
+      "name": "香醋",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "五香粉",
+      "quantity": "0.5克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "焯水",
+      "text": "排骨和姜片冷水起煮，沸后调低火力，焯2～3分钟，去浮沫并彻底控干。",
+      "uses": [
+        "排骨",
+        "姜"
+      ]
+    },
+    {
+      "title": "炸制",
+      "text": "约170℃的油中把排骨炸3～5分钟至浅金黄，捞出沥油。",
+      "uses": [
+        "排骨",
+        "食用油"
+      ]
+    },
+    {
+      "title": "挂糖",
+      "text": "另起净锅，小火用50毫升热水化开白糖至微黄，放入排骨翻炒30秒。",
+      "uses": [
+        "排骨",
+        "白糖"
+      ]
+    },
+    {
+      "title": "调味",
+      "text": "加香醋、生抽、蚝油、鸡精、番茄酱和五香粉再炒30秒，加开水没过肉。",
+      "uses": [
+        "食用油",
+        "生抽",
+        "蚝油",
+        "鸡精",
+        "番茄酱",
+        "香醋",
+        "五香粉"
+      ]
+    },
+    {
+      "title": "收汁",
+      "text": "大火烧开，老抽上色。大块可再焖5～10分钟，确认熟透后收汁撒芝麻。",
+      "uses": [
+        "老抽",
+        "白芝麻"
+      ]
+    }
+  ]
+}

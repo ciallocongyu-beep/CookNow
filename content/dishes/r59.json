@@ -1,0 +1,77 @@
+{
+  "id": "r59",
+  "name": "韭菜炒蛋",
+  "art": 59,
+  "kind": "蛋蔬",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "大火快炒韭菜段，最后和鸡蛋汇合。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "韭菜炒蛋",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E9%9F%AD%E8%8F%9C%E7%82%92%E8%9B%8B/%E9%9F%AD%E8%8F%9C%E7%82%92%E8%9B%8B.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "841c8e104317f48a7deb5daacc87841099f1c710",
+    "path": "dishes/vegetable_dish/韭菜炒蛋/韭菜炒蛋.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "韭菜",
+      "quantity": "100克"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "2个"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "2克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配",
+      "text": "沥干韭菜，切约3厘米段，鸡蛋打散。",
+      "uses": [
+        "韭菜",
+        "鸡蛋"
+      ]
+    },
+    {
+      "title": "炒蛋",
+      "text": "用部分油把蛋液炒成凝固的蛋块，暂时盛起。",
+      "uses": [
+        "食用油"
+      ]
+    },
+    {
+      "title": "炒韭菜",
+      "text": "锅里再加5毫升油，下韭菜大火翻炒30秒。",
+      "uses": [
+        "韭菜",
+        "食用油"
+      ],
+      "seconds": 30
+    },
+    {
+      "title": "合炒",
+      "text": "放回鸡蛋，加盐炒匀至熟。",
+      "uses": [
+        "鸡蛋",
+        "盐"
+      ]
+    }
+  ]
+}

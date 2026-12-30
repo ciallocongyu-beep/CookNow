@@ -1,0 +1,112 @@
+{
+  "id": "r119",
+  "name": "日式肥牛饭",
+  "art": 119,
+  "kind": "主食",
+  "minutes": 30,
+  "timeLabel": null,
+  "level": 3,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "米饭提前备好，炒煮约30分钟。按原文选用料酒，不加温泉蛋。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "日式肥牛丼饭",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E6%97%A5%E5%BC%8F%E8%82%A5%E7%89%9B%E4%B8%BC%E9%A5%AD/%E6%97%A5%E5%BC%8F%E8%82%A5%E7%89%9B%E4%B8%BC%E9%A5%AD.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "593b4af755d13a4c9bded40f0992f72cb5e0d30c",
+    "path": "dishes/staple/日式肥牛丼饭/日式肥牛丼饭.md",
+    "note": "原文的30分钟指炒煮。开始前需要准备米饭。"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "米饭",
+      "quantity": "1杯生米煮成"
+    },
+    {
+      "name": "洋葱",
+      "quantity": "1个"
+    },
+    {
+      "name": "肥牛卷",
+      "quantity": "250克"
+    },
+    {
+      "name": "葱",
+      "quantity": "1～2根"
+    },
+    {
+      "name": "白芝麻",
+      "quantity": "5克"
+    },
+    {
+      "name": "料酒",
+      "quantity": "30克"
+    },
+    {
+      "name": "酱油",
+      "quantity": "30克"
+    },
+    {
+      "name": "蚝油",
+      "quantity": "20克"
+    },
+    {
+      "name": "白糖",
+      "quantity": "5克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备料",
+      "text": "洋葱切月牙片，葱切短段。白芝麻干炒到金黄。肥牛焯约1分钟后捞起。",
+      "uses": [
+        "洋葱",
+        "肥牛卷",
+        "葱",
+        "白芝麻"
+      ],
+      "seconds": 60
+    },
+    {
+      "title": "调汁",
+      "text": "将料酒、酱油、蚝油和糖拌匀。",
+      "uses": [
+        "料酒",
+        "酱油",
+        "蚝油",
+        "白糖",
+        "食用油"
+      ]
+    },
+    {
+      "title": "炒洋葱",
+      "text": "热油炒洋葱至透明，减火加250克水，再转大火加热3分钟。",
+      "uses": [
+        "洋葱",
+        "葱",
+        "食用油"
+      ],
+      "seconds": 180
+    },
+    {
+      "title": "烧牛肉",
+      "text": "下肥牛和料汁，翻动煮约10分钟到全熟。连汁浇在饭上，撒葱和芝麻。",
+      "uses": [
+        "米饭",
+        "肥牛卷",
+        "葱"
+      ],
+      "seconds": 600
+    }
+  ]
+}

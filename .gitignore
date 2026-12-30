@@ -1,0 +1,14 @@
+dist/
+.local/
+node_modules/
+*.p12
+*.keystore
+*.jks
+*.apk
+*.idsig
+*.class
+*.dex
+.env*
+*.log
+.DS_Store
+Thumbs.db

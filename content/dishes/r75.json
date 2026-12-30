@@ -1,0 +1,75 @@
+{
+  "id": "r75",
+  "name": "凉拌金针菇",
+  "art": 75,
+  "kind": "蛋蔬",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "酸香",
+  "intro": "先把金针菇煮熟，原文可选的糖和两种油不放。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "凉拌金针菇",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E9%87%91%E9%92%88%E8%8F%87.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "193b4d2d6426e63f04542c5efea6d8051a064d2d",
+    "path": "dishes/vegetable_dish/凉拌金针菇.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "金针菇",
+      "quantity": "150克"
+    },
+    {
+      "name": "葱",
+      "quantity": "5克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "2瓣"
+    },
+    {
+      "name": "生抽",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "醋",
+      "quantity": "10毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "准备",
+      "text": "切去金针菇根部，洗净分开。葱蒜切碎。",
+      "uses": [
+        "金针菇",
+        "葱",
+        "蒜"
+      ]
+    },
+    {
+      "title": "煮熟",
+      "text": "烧开1升水，下金针菇，参考时间1～2分钟，确保彻底煮熟再沥水。",
+      "uses": [
+        "金针菇"
+      ]
+    },
+    {
+      "title": "拌匀",
+      "text": "把蒜末和生抽、醋混合，淋到菇上，撒葱拌匀。",
+      "uses": [
+        "葱",
+        "蒜",
+        "生抽",
+        "醋"
+      ]
+    }
+  ]
+}

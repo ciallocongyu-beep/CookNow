@@ -1,0 +1,62 @@
+{
+  "id": "r55",
+  "name": "糖拌番茄",
+  "art": 55,
+  "kind": "蛋蔬",
+  "minutes": 15,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "免开火"
+  ],
+  "taste": "酸甜",
+  "intro": "切块后分层撒糖，冰过再吃。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "糖拌西红柿",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E7%B3%96%E6%8B%8C%E8%A5%BF%E7%BA%A2%E6%9F%BF/%E7%B3%96%E6%8B%8C%E8%A5%BF%E7%BA%A2%E6%9F%BF.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "972a72a0affc9754026e14ba92217754cebe890c",
+    "path": "dishes/vegetable_dish/糖拌西红柿/糖拌西红柿.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "番茄",
+      "quantity": "2个约200克"
+    },
+    {
+      "name": "白糖",
+      "quantity": "20克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "去皮",
+      "text": "洗净番茄，在外皮划米字，开水浇烫约30秒至皮卷起，稍凉后剥皮。",
+      "uses": [
+        "番茄"
+      ],
+      "seconds": 30
+    },
+    {
+      "title": "码盘",
+      "text": "去掉硬蒂，沿纹切块，铺一层番茄撒一层白糖。",
+      "uses": [
+        "番茄",
+        "白糖"
+      ]
+    },
+    {
+      "title": "冷藏",
+      "text": "放入冰箱冷藏10分钟。",
+      "uses": [
+        "番茄"
+      ],
+      "seconds": 600
+    }
+  ],
+  "alsoNeeds": "冰箱"
+}

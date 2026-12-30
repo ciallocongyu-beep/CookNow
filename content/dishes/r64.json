@@ -1,0 +1,103 @@
+{
+  "id": "r64",
+  "name": "白灼菜心",
+  "art": 64,
+  "kind": "蛋蔬",
+  "minutes": 15,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "咸香",
+  "intro": "先烫硬梗再烫整棵菜。糖盐按操作段填写。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "白灼菜心",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E7%99%BD%E7%81%BC%E8%8F%9C%E5%BF%83/%E7%99%BD%E7%81%BC%E8%8F%9C%E5%BF%83.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "c45e61ea554cfb8e4b520a58fa722b435166d056",
+    "path": "dishes/vegetable_dish/白灼菜心/白灼菜心.md"
+  },
+  "revision": 2,
+  "alsoNeeds": "小锅",
+  "ingredients": [
+    {
+      "name": "菜心",
+      "quantity": "250克"
+    },
+    {
+      "name": "生抽",
+      "quantity": "5克"
+    },
+    {
+      "name": "蚝油",
+      "quantity": "5克"
+    },
+    {
+      "name": "盐",
+      "quantity": "5克"
+    },
+    {
+      "name": "白糖",
+      "quantity": "3克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "4～5瓣"
+    },
+    {
+      "name": "辣椒",
+      "quantity": "1～2根"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10克"
+    },
+    {
+      "name": "姜",
+      "quantity": "少许"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配",
+      "text": "菜心去老根。蒜和小米辣切碎，姜切丝。",
+      "uses": [
+        "菜心",
+        "蒜",
+        "姜"
+      ]
+    },
+    {
+      "title": "调汁",
+      "text": "把生抽、蚝油、白糖与100克水调匀。",
+      "uses": [
+        "生抽",
+        "蚝油",
+        "白糖",
+        "食用油"
+      ]
+    },
+    {
+      "title": "烫菜",
+      "text": "500毫升水加盐和油烧开，先浸菜梗1分钟，再把整棵烫约1分钟到熟。",
+      "uses": [
+        "盐",
+        "食用油"
+      ]
+    },
+    {
+      "title": "浇汁",
+      "text": "另取小锅小火煮料汁，放蒜、姜和辣椒，烧开略收浓后浇在菜心上。",
+      "uses": [
+        "菜心",
+        "蒜",
+        "辣椒",
+        "姜"
+      ]
+    }
+  ]
+}

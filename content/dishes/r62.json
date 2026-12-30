@@ -1,0 +1,85 @@
+{
+  "id": "r62",
+  "name": "蒜蓉空心菜",
+  "art": 62,
+  "kind": "蛋蔬",
+  "minutes": 15,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "菜叶软下来后再调味，避免久炒。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "蒜蓉空心菜",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E8%92%9C%E8%93%89%E7%A9%BA%E5%BF%83%E8%8F%9C/%E8%92%9C%E8%93%89%E7%A9%BA%E5%BF%83%E8%8F%9C.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "620782bc52c65e24614f23c076bc40ac3bf56073",
+    "path": "dishes/vegetable_dish/蒜蓉空心菜/蒜蓉空心菜.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "空心菜",
+      "quantity": "250克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "半头"
+    },
+    {
+      "name": "食用油",
+      "quantity": "45毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "2克"
+    },
+    {
+      "name": "白糖",
+      "quantity": "3克"
+    },
+    {
+      "name": "生抽",
+      "quantity": "8毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "摘洗",
+      "text": "去老梗坏叶，洗后切两三段。蒜剁碎。",
+      "uses": [
+        "蒜"
+      ]
+    },
+    {
+      "title": "炒蒜",
+      "text": "先用部分油润锅，倒余油，小火把蒜末煸10～15秒。",
+      "uses": [
+        "蒜",
+        "食用油"
+      ]
+    },
+    {
+      "title": "炒菜",
+      "text": "转大火，下空心菜不停翻动。菜叶变软后再炒15～20秒。",
+      "uses": [
+        "空心菜"
+      ]
+    },
+    {
+      "title": "调味",
+      "text": "加盐、白糖和生抽，继续翻约10秒。",
+      "uses": [
+        "盐",
+        "白糖",
+        "生抽"
+      ],
+      "seconds": 10
+    }
+  ]
+}

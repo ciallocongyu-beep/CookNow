@@ -1,0 +1,68 @@
+{
+  "id": "r124",
+  "name": "麻油拌面",
+  "art": 124,
+  "kind": "主食",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "咸香",
+  "intro": "选风干快熟面，不用调料包，也不加可选的盐和生抽。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "麻油拌面",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E9%BA%BB%E6%B2%B9%E6%8B%8C%E9%9D%A2.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "d202394686396f7eb159b66c541f59b3ddf1ca88",
+    "path": "dishes/staple/麻油拌面.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "方便面",
+      "quantity": "1块"
+    },
+    {
+      "name": "香油",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "老抽",
+      "quantity": "10克"
+    },
+    {
+      "name": "胡椒粉",
+      "quantity": "10克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "下面",
+      "text": "烧开1升水，放快熟面，煮约3分钟或按包装时间。",
+      "uses": [
+        "方便面"
+      ]
+    },
+    {
+      "title": "拨散",
+      "text": "面条松开后搅匀，煮熟沥水装碗。",
+      "uses": [
+        "方便面"
+      ]
+    },
+    {
+      "title": "调味",
+      "text": "用麻油、老抽和胡椒粉拌匀。原配方胡椒味偏重。",
+      "uses": [
+        "香油",
+        "老抽",
+        "胡椒粉"
+      ]
+    }
+  ]
+}

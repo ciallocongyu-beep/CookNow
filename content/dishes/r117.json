@@ -1,0 +1,82 @@
+{
+  "id": "r117",
+  "name": "勾芡香菇汤",
+  "art": 117,
+  "kind": "汤羹",
+  "minutes": 25,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "咸香",
+  "intro": "原文明确可省略煎制，选直接煮汤的做法。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "勾芡香菇汤",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/soup/%E5%8B%BE%E8%8A%A1%E9%A6%99%E8%8F%87%E6%B1%A4/%E5%8B%BE%E8%8A%A1%E9%A6%99%E8%8F%87%E6%B1%A4.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "aea4d80ccd64320590d872c0aecf79d9fe9af689",
+    "path": "dishes/soup/勾芡香菇汤/勾芡香菇汤.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "香菇",
+      "quantity": "2朵"
+    },
+    {
+      "name": "葱",
+      "quantity": "半根"
+    },
+    {
+      "name": "鸡精",
+      "quantity": "3克"
+    },
+    {
+      "name": "盐",
+      "quantity": "浸泡2克，调味3克"
+    },
+    {
+      "name": "淀粉",
+      "quantity": "10克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "浸泡",
+      "text": "鲜香菇切约半到一厘米厚的片，用加2克盐的水泡15分钟后沥干。",
+      "uses": [
+        "香菇",
+        "盐"
+      ],
+      "seconds": 900
+    },
+    {
+      "title": "调芡",
+      "text": "淀粉与50毫升水调至没有颗粒。",
+      "uses": [
+        "淀粉"
+      ]
+    },
+    {
+      "title": "煮汤",
+      "text": "香菇加入300毫升开水，中火煮3～5分钟至熟透。",
+      "uses": [
+        "香菇"
+      ]
+    },
+    {
+      "title": "收尾",
+      "text": "倒入水淀粉搅匀，再加调味盐和鸡精，撒葱花。",
+      "uses": [
+        "葱",
+        "鸡精",
+        "盐",
+        "淀粉"
+      ]
+    }
+  ]
+}

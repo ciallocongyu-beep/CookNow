@@ -1,0 +1,72 @@
+{
+  "id": "r05",
+  "name": "青椒炒蛋",
+  "art": 5,
+  "kind": "蛋蔬",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "清淡",
+  "intro": "分开炒好两样主料，再回锅合炒。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "青椒炒蛋",
+    "author": "面朝阳光",
+    "url": "https://home.meishichina.com/recipe-22886.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "青椒",
+      "quantity": "适量"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "适量"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配",
+      "text": "青椒改成小丁，鸡蛋搅散。",
+      "uses": [
+        "青椒",
+        "鸡蛋"
+      ]
+    },
+    {
+      "title": "炒蛋",
+      "text": "锅里加油，把蛋液滑炒至熟后盛出。",
+      "uses": [
+        "食用油"
+      ]
+    },
+    {
+      "title": "炒椒",
+      "text": "另用少许油翻炒青椒丁。",
+      "uses": [
+        "青椒",
+        "食用油"
+      ]
+    },
+    {
+      "title": "合炒",
+      "text": "蛋块回锅和椒丁混匀，用盐调味。",
+      "uses": [
+        "盐"
+      ]
+    }
+  ]
+}

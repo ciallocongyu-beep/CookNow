@@ -1,0 +1,52 @@
+{
+  "id": "r128",
+  "name": "柠檬水",
+  "art": 128,
+  "kind": "甜品饮品",
+  "minutes": null,
+  "timeLabel": "三五分钟",
+  "level": 1,
+  "tools": [
+    "免开火"
+  ],
+  "taste": "酸甜",
+  "intro": "用摇杯做一杯不加冰的柠檬水。",
+  "portion": "约500毫升",
+  "source": {
+    "site": "HowToCook",
+    "title": "柠檬水",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/drink/%E6%9F%A0%E6%AA%AC%E6%B0%B4/%E6%9F%A0%E6%AA%AC%E6%B0%B4.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "412d8a13c8e420c79ea41fec8d8dc6f4248d2633",
+    "path": "dishes/drink/柠檬水/柠檬水.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "柠檬",
+      "quantity": "40～45克"
+    },
+    {
+      "name": "果蜜",
+      "quantity": "40～45克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "捶柠檬",
+      "text": "把洗好的柠檬放入摇杯，轻捶约10下出汁。",
+      "uses": [
+        "柠檬"
+      ]
+    },
+    {
+      "title": "调匀",
+      "text": "加入果蜜，补饮用水至一杯约500毫升，盖紧摇匀。",
+      "uses": [
+        "果蜜"
+      ]
+    }
+  ],
+  "alsoNeeds": "摇杯"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "r102",
+  "name": "黄油煎虾",
+  "art": 102,
+  "kind": "水产",
+  "minutes": 60,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "咸香",
+  "intro": "按原文以体积量取糖、盐和胡椒，虾变色后才加黄油。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "黄油煎虾",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/aquatic/%E9%BB%84%E6%B2%B9%E7%85%8E%E8%99%BE/%E9%BB%84%E6%B2%B9%E7%85%8E%E8%99%BE.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "164cd9d74913b478ac3373a6241641badd3f395d",
+    "path": "dishes/aquatic/黄油煎虾/黄油煎虾.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "鲜虾",
+      "quantity": "300克"
+    },
+    {
+      "name": "黄油",
+      "quantity": "7克"
+    },
+    {
+      "name": "黑胡椒",
+      "quantity": "约15毫升"
+    },
+    {
+      "name": "食用油",
+      "quantity": "45毫升"
+    },
+    {
+      "name": "生抽",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "米酒",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "白糖",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "2.5毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备料",
+      "text": "虾去头和虾线，开背后沥干。",
+      "uses": [
+        "鲜虾"
+      ]
+    },
+    {
+      "title": "调汁",
+      "text": "小碗中混合生抽、米酒、白糖和盐。",
+      "uses": [
+        "生抽",
+        "米酒",
+        "白糖",
+        "盐"
+      ]
+    },
+    {
+      "title": "炒虾",
+      "text": "中大火热锅加油，虾入锅后磨上黑胡椒翻炒。",
+      "uses": [
+        "鲜虾",
+        "黑胡椒",
+        "食用油"
+      ]
+    },
+    {
+      "title": "收汁",
+      "text": "虾变色后加黄油，融化再下调汁，充分炒熟后大火收汁约15秒。",
+      "uses": [
+        "鲜虾",
+        "黄油",
+        "食用油"
+      ],
+      "seconds": 15
+    }
+  ]
+}

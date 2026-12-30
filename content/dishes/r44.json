@@ -1,0 +1,76 @@
+{
+  "id": "r44",
+  "name": "紫菜蛋花汤",
+  "art": 44,
+  "kind": "汤羹",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清淡",
+  "intro": "三碗水做汤底，第二次沸腾时冲出细蛋花。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "紫菜蛋花汤",
+    "author": "美乐猪",
+    "url": "https://home.meishichina.com/recipe-335639.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "紫菜",
+      "quantity": "半张"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "1个"
+    },
+    {
+      "name": "葱",
+      "quantity": "1棵"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    },
+    {
+      "name": "鸡精",
+      "quantity": "少许"
+    },
+    {
+      "name": "玉米油",
+      "quantity": "少许"
+    }
+  ],
+  "steps": [
+    {
+      "title": "准备",
+      "text": "冲净紫菜，鸡蛋搅散，葱切成末。",
+      "uses": [
+        "紫菜",
+        "鸡蛋",
+        "葱"
+      ]
+    },
+    {
+      "title": "煮汤",
+      "text": "三碗清水大火煮开，下紫菜，再次滚沸时绕圈细淋蛋液。",
+      "uses": [
+        "紫菜"
+      ]
+    },
+    {
+      "title": "调味",
+      "text": "放入盐和鸡精，确认蛋花熟透，淋玉米油并撒葱花。",
+      "uses": [
+        "葱",
+        "盐",
+        "鸡精",
+        "玉米油"
+      ]
+    }
+  ]
+}

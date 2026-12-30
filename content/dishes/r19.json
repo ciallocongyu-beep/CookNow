@@ -1,0 +1,99 @@
+{
+  "id": "r19",
+  "name": "洋葱炒肉",
+  "art": 19,
+  "kind": "荤菜",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "豆瓣炒出香味，再放肉片和洋葱。原文备料提到葱，炝锅写的是姜蒜。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "洋葱炒肉",
+    "author": "shyly小厨娘",
+    "url": "https://home.meishichina.com/recipe-197592.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "洋葱",
+      "quantity": "1个"
+    },
+    {
+      "name": "猪肉",
+      "quantity": "2两"
+    },
+    {
+      "name": "葱",
+      "quantity": "未注明"
+    },
+    {
+      "name": "蒜",
+      "quantity": "未注明"
+    },
+    {
+      "name": "姜",
+      "quantity": "未注明"
+    },
+    {
+      "name": "豆瓣酱",
+      "quantity": "少量"
+    },
+    {
+      "name": "淀粉",
+      "quantity": "未注明"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    },
+    {
+      "name": "盐",
+      "quantity": "未注明"
+    },
+    {
+      "name": "鸡精",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配",
+      "text": "将洋葱切丝，备好葱、姜和蒜，猪肉片拌淀粉。",
+      "uses": [
+        "洋葱",
+        "猪肉",
+        "葱",
+        "蒜",
+        "姜",
+        "淀粉"
+      ]
+    },
+    {
+      "title": "炝锅",
+      "text": "小火热油炒香姜蒜和少量豆瓣酱，再加入肉片。",
+      "uses": [
+        "蒜",
+        "姜",
+        "豆瓣酱",
+        "食用油"
+      ]
+    },
+    {
+      "title": "合炒",
+      "text": "加洋葱翻炒约2分钟，确认肉片熟透，加盐和鸡精调味。",
+      "uses": [
+        "洋葱",
+        "葱",
+        "盐",
+        "鸡精"
+      ],
+      "seconds": 120
+    }
+  ]
+}

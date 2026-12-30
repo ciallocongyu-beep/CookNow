@@ -1,0 +1,123 @@
+{
+  "id": "r78",
+  "name": "上汤娃娃菜",
+  "art": 78,
+  "kind": "荤菜",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "咸香",
+  "intro": "按操作段选用金针菇、皮蛋和午餐肉，不额外勾芡。",
+  "portion": "2～4人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "上汤娃娃菜",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E4%B8%8A%E6%B1%A4%E5%A8%83%E5%A8%83%E8%8F%9C/%E4%B8%8A%E6%B1%A4%E5%A8%83%E5%A8%83%E8%8F%9C.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "0fc840dc4c02fd39c21ef307e63b9d8078dff57e",
+    "path": "dishes/vegetable_dish/上汤娃娃菜/上汤娃娃菜.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "娃娃菜",
+      "quantity": "700克"
+    },
+    {
+      "name": "金针菇",
+      "quantity": "10克"
+    },
+    {
+      "name": "皮蛋",
+      "quantity": "1个"
+    },
+    {
+      "name": "午餐肉",
+      "quantity": "未注明"
+    },
+    {
+      "name": "葱",
+      "quantity": "3克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "10克"
+    },
+    {
+      "name": "姜",
+      "quantity": "10克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    },
+    {
+      "name": "蚝油",
+      "quantity": "未注明"
+    },
+    {
+      "name": "白糖",
+      "quantity": "未注明"
+    },
+    {
+      "name": "盐",
+      "quantity": "未注明"
+    },
+    {
+      "name": "味精",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配",
+      "text": "娃娃菜纵切分段，金针菇洗净撕开，皮蛋与午餐肉切丁。葱切段，姜蒜切片。",
+      "uses": [
+        "娃娃菜",
+        "金针菇",
+        "皮蛋",
+        "午餐肉",
+        "葱",
+        "蒜",
+        "姜"
+      ]
+    },
+    {
+      "title": "焯菜",
+      "text": "用热水把娃娃菜焯约10秒后捞出。",
+      "uses": [
+        "娃娃菜"
+      ],
+      "seconds": 10
+    },
+    {
+      "title": "煮汤",
+      "text": "油锅小火炒香葱姜蒜，加约300克水，放入菜、金针菇和午餐肉，水量以能没过菜为准。",
+      "uses": [
+        "金针菇",
+        "午餐肉",
+        "葱",
+        "蒜",
+        "姜",
+        "食用油"
+      ]
+    },
+    {
+      "title": "调味",
+      "text": "放蚝油、糖、盐和味精。煮开后再煮约3分钟至熟，装盘放皮蛋，浇汤。",
+      "uses": [
+        "皮蛋",
+        "食用油",
+        "蚝油",
+        "白糖",
+        "盐",
+        "味精"
+      ],
+      "seconds": 180
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "r88",
+  "name": "青椒土豆炒肉",
+  "art": 88,
+  "kind": "荤菜",
+  "minutes": 60,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "盐按原文两次操作各约2克合计，低于清单的7克。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "青椒土豆炒肉",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E9%9D%92%E6%A4%92%E5%9C%9F%E8%B1%86%E7%82%92%E8%82%89/%E9%9D%92%E6%A4%92%E5%9C%9F%E8%B1%86%E7%82%92%E8%82%89.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "68295bb40e403bbf8a317919a8d554dfcf4a4ade",
+    "path": "dishes/meat_dish/青椒土豆炒肉/青椒土豆炒肉.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "青椒",
+      "quantity": "2个"
+    },
+    {
+      "name": "土豆",
+      "quantity": "2个"
+    },
+    {
+      "name": "五花肉",
+      "quantity": "200克"
+    },
+    {
+      "name": "葱",
+      "quantity": "1根"
+    },
+    {
+      "name": "姜",
+      "quantity": "5克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "3瓣"
+    },
+    {
+      "name": "盐",
+      "quantity": "约4克"
+    },
+    {
+      "name": "酱油",
+      "quantity": "约8毫升"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10～15毫升"
+    },
+    {
+      "name": "土豆淀粉",
+      "quantity": "5克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配",
+      "text": "青椒切块，土豆切2毫米片，肉切4毫米片，葱姜蒜切碎。淀粉用15克水调开。",
+      "uses": [
+        "青椒",
+        "土豆",
+        "葱",
+        "姜",
+        "蒜",
+        "土豆淀粉"
+      ]
+    },
+    {
+      "title": "炒肉",
+      "text": "热油炒肉片至变色，拌入约3毫升酱油及2克盐。",
+      "uses": [
+        "五花肉",
+        "盐",
+        "酱油",
+        "食用油"
+      ]
+    },
+    {
+      "title": "炒土豆",
+      "text": "爆香葱姜蒜，下土豆片，再加约5毫升酱油和2克盐，炒至断生微黄。",
+      "uses": [
+        "土豆",
+        "葱",
+        "姜",
+        "蒜",
+        "盐",
+        "酱油",
+        "食用油"
+      ]
+    },
+    {
+      "title": "下椒",
+      "text": "青椒大火炒约1分钟，淋水淀粉，调低火力至熟透挂汁。",
+      "uses": [
+        "青椒",
+        "土豆淀粉"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "r06",
+  "name": "烤土豆",
+  "art": 6,
+  "kind": "蛋蔬",
+  "minutes": 45,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "烤箱"
+  ],
+  "taste": "咸香",
+  "intro": "用孜然和黑胡椒调味的烤土豆块。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "烤土豆",
+    "author": "柳絮1982",
+    "url": "https://home.meishichina.com/recipe-474825.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "土豆",
+      "quantity": "2个"
+    },
+    {
+      "name": "食用油",
+      "quantity": "适量"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    },
+    {
+      "name": "孜然",
+      "quantity": "适量"
+    },
+    {
+      "name": "黑胡椒",
+      "quantity": "适量"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切块",
+      "text": "土豆去皮，滚刀切块。",
+      "uses": [
+        "土豆"
+      ]
+    },
+    {
+      "title": "拌料",
+      "text": "加油、盐、孜然和黑胡椒，将土豆块拌匀后放进烤盘。",
+      "uses": [
+        "土豆",
+        "食用油",
+        "盐",
+        "孜然",
+        "黑胡椒"
+      ]
+    },
+    {
+      "title": "烤制",
+      "text": "按原文用200℃烤约30分钟，以中心熟软为准。",
+      "uses": [
+        "土豆"
+      ],
+      "seconds": 1800
+    }
+  ]
+}

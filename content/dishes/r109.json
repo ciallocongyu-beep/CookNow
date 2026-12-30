@@ -1,0 +1,85 @@
+{
+  "id": "r109",
+  "name": "鸡蛋三明治",
+  "art": 109,
+  "kind": "早餐",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "咸香",
+  "intro": "熟蛋拌成抹酱，叠入煎好的培根。",
+  "portion": "1份",
+  "source": {
+    "site": "HowToCook",
+    "title": "鸡蛋三明治",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/breakfast/%E9%B8%A1%E8%9B%8B%E4%B8%89%E6%98%8E%E6%B2%BB.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "0f425955a2593ab87584bb98751434d3bec1fd44",
+    "path": "dishes/breakfast/鸡蛋三明治.md"
+  },
+  "revision": 2,
+  "alsoNeeds": "煮锅",
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "quantity": "1个"
+    },
+    {
+      "name": "吐司",
+      "quantity": "2片"
+    },
+    {
+      "name": "培根",
+      "quantity": "2片"
+    },
+    {
+      "name": "黄油",
+      "quantity": "10克"
+    },
+    {
+      "name": "蛋黄酱",
+      "quantity": "20克"
+    },
+    {
+      "name": "盐",
+      "quantity": "1克"
+    },
+    {
+      "name": "黑胡椒",
+      "quantity": "2克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "拌馅",
+      "text": "吐司去边，鸡蛋煮熟剥壳压碎。放蛋黄酱、盐和黑胡椒拌好。",
+      "uses": [
+        "鸡蛋",
+        "吐司",
+        "蛋黄酱",
+        "盐",
+        "黑胡椒"
+      ]
+    },
+    {
+      "title": "煎培根",
+      "text": "平底锅用黄油把培根煎熟。",
+      "uses": [
+        "培根",
+        "黄油"
+      ]
+    },
+    {
+      "title": "组合",
+      "text": "两片吐司夹入蛋馅和培根，对角切开。",
+      "uses": [
+        "吐司",
+        "培根"
+      ]
+    }
+  ]
+}

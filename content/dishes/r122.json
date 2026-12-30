@@ -1,0 +1,55 @@
+{
+  "id": "r122",
+  "name": "电饭煲蒸米饭",
+  "art": 122,
+  "kind": "主食",
+  "minutes": null,
+  "timeLabel": "按程序",
+  "level": 1,
+  "tools": [
+    "电饭煲"
+  ],
+  "taste": "清淡",
+  "intro": "原文提示米的产地会影响用水量，以本机米种和水位刻度为准。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "电饭煲蒸米饭",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E7%B1%B3%E9%A5%AD/%E7%94%B5%E9%A5%AD%E7%85%B2%E8%92%B8%E7%B1%B3%E9%A5%AD.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "19722f4be732dcf0718673b1db6d6636bb645157",
+    "path": "dishes/staple/米饭/电饭煲蒸米饭.md",
+    "note": "时间以电饭煲实际程序为准，转保温后另焖10～15分钟。"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "大米",
+      "quantity": "100～200毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "加水",
+      "text": "淘米后放进内胆加水。原例北方米水面高出米面约2厘米，江南米约2.6厘米，锅的大小会影响比例。",
+      "uses": [
+        "大米"
+      ]
+    },
+    {
+      "title": "煮饭",
+      "text": "启动煮饭程序，原例约30分钟，等自动转保温。",
+      "uses": [
+        "大米"
+      ]
+    },
+    {
+      "title": "焖饭",
+      "text": "保温后再焖10～15分钟，检查无硬芯再盛饭。",
+      "uses": [
+        "大米"
+      ]
+    }
+  ]
+}

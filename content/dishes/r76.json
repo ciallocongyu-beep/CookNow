@@ -1,0 +1,91 @@
+{
+  "id": "r76",
+  "name": "油醋爆蛋",
+  "art": 76,
+  "kind": "蛋蔬",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "香辣",
+  "intro": "整蛋入锅再分块，不加原文可选的糖和蚝油。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "油醋爆蛋",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E6%B2%B9%E9%86%8B%E7%88%86%E8%9B%8B.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "a85df3c49f7467a8faa1ad9cc0581e1d2e139b6e",
+    "path": "dishes/vegetable_dish/油醋爆蛋.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "quantity": "4个"
+    },
+    {
+      "name": "辣椒",
+      "quantity": "10克"
+    },
+    {
+      "name": "葱",
+      "quantity": "10克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "5克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "35～50毫升"
+    },
+    {
+      "name": "香醋",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "生抽",
+      "quantity": "10～15毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备料",
+      "text": "鸡蛋磕到碗中，葱切段，蒜和小米辣切末。",
+      "uses": [
+        "鸡蛋",
+        "葱",
+        "蒜"
+      ]
+    },
+    {
+      "title": "调汁",
+      "text": "将香醋和生抽加水调匀。",
+      "uses": [
+        "香醋",
+        "生抽"
+      ]
+    },
+    {
+      "title": "煎蛋",
+      "text": "热油下蛋，凝固后铲成大块。",
+      "uses": [
+        "食用油"
+      ]
+    },
+    {
+      "title": "收汁",
+      "text": "加入蒜末、辣椒末和料汁，大火收浓，鸡蛋全熟后放葱段。",
+      "uses": [
+        "鸡蛋",
+        "辣椒",
+        "葱",
+        "蒜"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "r18",
+  "name": "黑椒鸡胸肉",
+  "art": 18,
+  "kind": "荤菜",
+  "minutes": null,
+  "timeLabel": "腌20分钟起",
+  "level": 1,
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "咸香",
+  "intro": "厚约一厘米的鸡胸肉片，先腌味再煎。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "黑椒煎鸡胸肉",
+    "author": "悦悦玉食",
+    "url": "https://home.meishichina.com/recipe-464620.html",
+    "note": "鸡胸肉要预留20分钟冷藏腌制时间，之后还要煎熟。这里按步骤安排时间。"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "鸡胸肉",
+      "quantity": "1块"
+    },
+    {
+      "name": "料酒",
+      "quantity": "适量"
+    },
+    {
+      "name": "黑胡椒",
+      "quantity": "适量"
+    },
+    {
+      "name": "生抽",
+      "quantity": "适量"
+    },
+    {
+      "name": "食用油",
+      "quantity": "少许"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切肉",
+      "text": "除去筋膜，斜切约1厘米厚。",
+      "uses": [
+        "鸡胸肉"
+      ]
+    },
+    {
+      "title": "腌制",
+      "text": "用料酒、黑胡椒和生抽抓匀，冷藏腌20分钟。",
+      "uses": [
+        "料酒",
+        "黑胡椒",
+        "生抽"
+      ],
+      "seconds": 1200
+    },
+    {
+      "title": "煎制",
+      "text": "不粘锅加少许油，把肉片煎至两面上色、中心熟透。",
+      "uses": [
+        "食用油",
+        "鸡胸肉"
+      ]
+    }
+  ]
+}

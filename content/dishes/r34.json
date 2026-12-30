@@ -1,0 +1,71 @@
+{
+  "id": "r34",
+  "name": "蛋炒饭",
+  "art": 34,
+  "kind": "主食",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "趁蛋液还没有完全凝固，先把饭粒拌进去。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "蛋炒饭",
+    "author": "敏zhu",
+    "url": "https://home.meishichina.com/recipe-572575.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "米饭",
+      "quantity": "1碗"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "1个"
+    },
+    {
+      "name": "葱",
+      "quantity": "少许"
+    },
+    {
+      "name": "盐",
+      "quantity": "少许"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "准备",
+      "text": "把熟米饭拨松，葱切碎。",
+      "uses": [
+        "米饭",
+        "葱"
+      ]
+    },
+    {
+      "title": "裹蛋",
+      "text": "温油下鸡蛋，维持小火，在蛋液定形前倒进米饭迅速拌匀。",
+      "uses": [
+        "米饭",
+        "鸡蛋",
+        "食用油"
+      ]
+    },
+    {
+      "title": "炒散",
+      "text": "中小火持续翻炒，等饭粒松散、蛋完全凝固且饭热透，加盐和葱。",
+      "uses": [
+        "葱",
+        "盐"
+      ]
+    }
+  ]
+}

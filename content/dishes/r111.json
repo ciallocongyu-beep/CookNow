@@ -1,0 +1,54 @@
+{
+  "id": "r111",
+  "name": "小米粥",
+  "art": 111,
+  "kind": "早餐",
+  "minutes": 35,
+  "timeLabel": "30～35分钟",
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清淡",
+  "intro": "这份配比用2千克水，等水沸腾再下米。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "小米粥",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/soup/%E5%B0%8F%E7%B1%B3%E7%B2%A5.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "47f06d2eb3e9e5455ba2952ad5a21fe601070347",
+    "path": "dishes/soup/小米粥.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "小米",
+      "quantity": "100克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "淘米",
+      "text": "小米轻淘一遍，倒掉浮灰和水。",
+      "uses": [
+        "小米"
+      ]
+    },
+    {
+      "title": "大火煮",
+      "text": "将2000克水烧沸，倒入小米，大火煮6～10分钟，中途搅动防粘。",
+      "uses": [
+        "小米"
+      ]
+    },
+    {
+      "title": "慢熬",
+      "text": "锅盖留缝，改中小火再熬15～20分钟，间或搅动。",
+      "uses": [
+        "小米"
+      ]
+    }
+  ]
+}

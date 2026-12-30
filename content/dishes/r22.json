@@ -1,0 +1,79 @@
+{
+  "id": "r22",
+  "name": "西兰花炒虾仁",
+  "art": 22,
+  "kind": "水产",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "清淡",
+  "intro": "盐分两次用，一部分焯菜，一部分调味。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "西兰花炒虾仁",
+    "author": "髅小彬",
+    "url": "https://home.meishichina.com/recipe-509569.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "西兰花",
+      "quantity": "1朵"
+    },
+    {
+      "name": "虾仁",
+      "quantity": "7个"
+    },
+    {
+      "name": "盐",
+      "quantity": "1匙"
+    },
+    {
+      "name": "食用油",
+      "quantity": "1勺"
+    },
+    {
+      "name": "蚝油",
+      "quantity": "1勺"
+    },
+    {
+      "name": "蒜",
+      "quantity": "1瓣"
+    }
+  ],
+  "steps": [
+    {
+      "title": "焯花球",
+      "text": "西兰花分小朵，水中加入半匙盐，焯2分钟捞出。",
+      "uses": [
+        "西兰花",
+        "盐"
+      ],
+      "seconds": 120
+    },
+    {
+      "title": "炒虾仁",
+      "text": "锅中加油，虾仁炒至变色。",
+      "uses": [
+        "虾仁",
+        "食用油"
+      ]
+    },
+    {
+      "title": "合炒",
+      "text": "加西兰花、蚝油和剩下的盐，再放蒜片炒香，确认虾仁完全熟透。",
+      "uses": [
+        "西兰花",
+        "虾仁",
+        "盐",
+        "食用油",
+        "蚝油",
+        "蒜"
+      ]
+    }
+  ]
+}

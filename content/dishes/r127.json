@@ -1,0 +1,80 @@
+{
+  "id": "r127",
+  "name": "雪花酥",
+  "art": 127,
+  "kind": "甜品饮品",
+  "minutes": 30,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "清甜",
+  "intro": "用不粘锅操作。奶粉分为两半，一半拌糖，一半裹表面。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "雪花酥",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/dessert/%E9%9B%AA%E8%8A%B1%E9%85%A5/%E9%9B%AA%E8%8A%B1%E9%85%A5.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "5042dd62ae20fd084c976e880dacd80bec4d0ca0",
+    "path": "dishes/dessert/雪花酥/雪花酥.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "黄油",
+      "quantity": "20克"
+    },
+    {
+      "name": "棉花糖",
+      "quantity": "75克"
+    },
+    {
+      "name": "奶粉",
+      "quantity": "40克"
+    },
+    {
+      "name": "混合坚果",
+      "quantity": "60克"
+    },
+    {
+      "name": "饼干",
+      "quantity": "75克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "融糖",
+      "text": "大块饼干先切小。小火融化无盐黄油，加棉花糖搅至融成一体。",
+      "uses": [
+        "黄油",
+        "棉花糖",
+        "饼干"
+      ]
+    },
+    {
+      "title": "加奶粉",
+      "text": "拌入20克全脂奶粉，一均匀就关火。",
+      "uses": [
+        "奶粉"
+      ]
+    },
+    {
+      "title": "整形",
+      "text": "趁热用刮刀拌入坚果和饼干，稍凉后揉匀，装模压实擀平。",
+      "uses": [
+        "饼干",
+        "混合坚果"
+      ]
+    },
+    {
+      "title": "切块",
+      "text": "彻底冷却后脱模，切块，表面裹上余下奶粉。",
+      "uses": [
+        "奶粉"
+      ]
+    }
+  ]
+}

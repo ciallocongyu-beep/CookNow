@@ -1,0 +1,118 @@
+{
+  "id": "r97",
+  "name": "香菇滑鸡",
+  "art": 97,
+  "kind": "荤菜",
+  "minutes": 60,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "按正文分两次用生抽，15加30毫升，原料表只列30毫升。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "香菇滑鸡",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E9%A6%99%E8%8F%87%E6%BB%91%E9%B8%A1/%E9%A6%99%E8%8F%87%E6%BB%91%E9%B8%A1.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "c633b84bcc8c81d4d83b226cc9865f6f3f12942f",
+    "path": "dishes/meat_dish/香菇滑鸡/香菇滑鸡.md",
+    "note": "生抽在调味和焖煮时分别用15毫升和30毫升，合计45毫升。原文材料表只列30毫升，这里按操作段。白糖沿用原文体积单位。"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "鸡腿",
+      "quantity": "2个"
+    },
+    {
+      "name": "干香菇",
+      "quantity": "5朵"
+    },
+    {
+      "name": "姜",
+      "quantity": "2片"
+    },
+    {
+      "name": "葱",
+      "quantity": "2棵"
+    },
+    {
+      "name": "蒜",
+      "quantity": "2瓣"
+    },
+    {
+      "name": "料酒",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "生抽",
+      "quantity": "45毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "1.5克"
+    },
+    {
+      "name": "老抽",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "白糖",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "香油",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "泡菇",
+      "text": "干香菇用150毫升温水泡发，切四块，留泡菇水。鸡腿去骨切块。",
+      "uses": [
+        "鸡腿",
+        "干香菇"
+      ]
+    },
+    {
+      "title": "调味",
+      "text": "鸡块焯1分钟去沫，拌入料酒、15毫升生抽、盐和老抽。",
+      "uses": [
+        "料酒",
+        "生抽",
+        "盐",
+        "老抽"
+      ],
+      "seconds": 60
+    },
+    {
+      "title": "煸炒",
+      "text": "锅里放油，鸡块煸黄盛起。余油炒香葱姜蒜，下香菇大火拌炒约20秒。",
+      "uses": [
+        "姜",
+        "葱",
+        "蒜",
+        "食用油"
+      ]
+    },
+    {
+      "title": "收汁",
+      "text": "放回鸡肉，加泡菇水、白糖、30毫升生抽。中火敞盖煮约2分钟，确保鸡肉熟透后淋香油，撒葱花。",
+      "uses": [
+        "葱",
+        "生抽",
+        "白糖",
+        "香油",
+        "食用油"
+      ]
+    }
+  ]
+}

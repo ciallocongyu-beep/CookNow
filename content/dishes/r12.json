@@ -1,0 +1,82 @@
+{
+  "id": "r12",
+  "name": "鸡蛋饼",
+  "art": 12,
+  "kind": "蛋蔬",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "咸香",
+  "intro": "先摊面糊，再把整颗蛋摊到饼面上。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "鸡蛋饼",
+    "author": "琴韵优雅",
+    "url": "https://home.meishichina.com/recipe-556246.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "面粉",
+      "quantity": "300克"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "4个"
+    },
+    {
+      "name": "葱",
+      "quantity": "3棵"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    },
+    {
+      "name": "五香粉",
+      "quantity": "适量"
+    },
+    {
+      "name": "玉米油",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "和面",
+      "text": "面粉先调成浓糊，分次加水至能顺畅流下且看不到小块。",
+      "uses": [
+        "面粉"
+      ]
+    },
+    {
+      "title": "调味",
+      "text": "切葱花，与盐、五香粉一起拌进糊里。",
+      "uses": [
+        "葱",
+        "盐",
+        "五香粉"
+      ]
+    },
+    {
+      "title": "摊饼",
+      "text": "平底锅热后刷玉米油，转锅把面糊铺薄，每张摊上1个鸡蛋。",
+      "uses": [
+        "鸡蛋",
+        "玉米油"
+      ]
+    },
+    {
+      "title": "翻面",
+      "text": "等蛋面定形再翻，煎到鼓起、焦黄且内层熟透。",
+      "uses": [
+        "面粉",
+        "鸡蛋"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "r101",
+  "name": "蒜香黄油虾",
+  "art": 101,
+  "kind": "水产",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "咸香",
+  "intro": "处理时保留虾尾，采用不加白葡萄酒的选项。",
+  "portion": "1～2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "蒜香黄油虾",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/aquatic/%E8%92%9C%E9%A6%99%E9%BB%84%E6%B2%B9%E8%99%BE/%E8%92%9C%E9%A6%99%E9%BB%84%E6%B2%B9%E8%99%BE.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "5cbf0061d5934f6cfaeeecbce3bb8ba3182b3dbc",
+    "path": "dishes/aquatic/蒜香黄油虾/蒜香黄油虾.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "鲜虾",
+      "quantity": "8～10只"
+    },
+    {
+      "name": "黄油",
+      "quantity": "30克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "4瓣"
+    },
+    {
+      "name": "柠檬",
+      "quantity": "四分之一个"
+    },
+    {
+      "name": "橄榄油",
+      "quantity": "10毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备料",
+      "text": "大虾去头壳和虾线，留尾，吸干水。蒜切末。",
+      "uses": [
+        "鲜虾",
+        "蒜"
+      ]
+    },
+    {
+      "title": "煎虾",
+      "text": "平底锅中火加橄榄油，两面各煎约1～1.5分钟，变色先盛出。",
+      "uses": [
+        "橄榄油"
+      ]
+    },
+    {
+      "title": "煮酱",
+      "text": "原锅融化无盐黄油，下蒜末小火炒香约30秒。",
+      "uses": [
+        "黄油",
+        "蒜"
+      ],
+      "seconds": 30
+    },
+    {
+      "title": "合炒",
+      "text": "虾回锅拌炒约1分钟至完全熟透，挤柠檬汁拌匀。",
+      "uses": [
+        "鲜虾",
+        "柠檬"
+      ]
+    }
+  ]
+}

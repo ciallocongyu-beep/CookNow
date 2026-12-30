@@ -1,0 +1,118 @@
+{
+  "id": "r91",
+  "name": "台式卤肉饭",
+  "art": 91,
+  "kind": "主食",
+  "minutes": 90,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "采用无卤蛋版。原文备蒜末，炒香段重复写红葱头，未单列蒜末入锅时点。",
+  "portion": "2～3人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "台式卤肉饭",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E5%8F%B0%E5%BC%8F%E5%8D%A4%E8%82%89%E9%A5%AD/%E5%8F%B0%E5%BC%8F%E5%8D%A4%E8%82%89%E9%A5%AD.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "7433154301834227ab2f80f55a1d5a2411475e3f",
+    "path": "dishes/meat_dish/台式卤肉饭/台式卤肉饭.md",
+    "note": "米酒分两次用，煸肉10毫升、卤肉25毫升，共35毫升。省略可选的鸡蛋和五香粉。原文备了蒜末，但没有写清下锅时机。"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "红葱头",
+      "quantity": "25克"
+    },
+    {
+      "name": "五花肉",
+      "quantity": "500克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "生抽",
+      "quantity": "75毫升"
+    },
+    {
+      "name": "米酒",
+      "quantity": "35毫升"
+    },
+    {
+      "name": "蒜",
+      "quantity": "25克"
+    },
+    {
+      "name": "香叶",
+      "quantity": "2片"
+    },
+    {
+      "name": "八角",
+      "quantity": "1颗"
+    },
+    {
+      "name": "冰糖",
+      "quantity": "20克"
+    },
+    {
+      "name": "白胡椒",
+      "quantity": "6克"
+    },
+    {
+      "name": "米饭",
+      "quantity": "按食量"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配",
+      "text": "带皮五花肉切细条，蒜和红葱头切碎。",
+      "uses": [
+        "红葱头",
+        "五花肉",
+        "蒜"
+      ]
+    },
+    {
+      "title": "煸香",
+      "text": "热油炒肉，肉发白时淋10毫升米酒。煸到不再出油，放红葱头炒香。",
+      "uses": [
+        "红葱头",
+        "食用油",
+        "米酒"
+      ]
+    },
+    {
+      "title": "上色",
+      "text": "肉推到一边，将冰糖炒化起泡，翻入肉条裹糖色，再放生抽。",
+      "uses": [
+        "生抽",
+        "冰糖"
+      ]
+    },
+    {
+      "title": "卤肉",
+      "text": "加剩余米酒和水没过肉，下白胡椒、八角和香叶。煮开后小火卤1小时，每15分钟翻看避免糊锅。",
+      "uses": [
+        "米酒",
+        "香叶",
+        "八角",
+        "白胡椒"
+      ],
+      "seconds": 3600
+    },
+    {
+      "title": "浇饭",
+      "text": "肉软熟后大火收至汁浓，浇在米饭上。",
+      "uses": [
+        "米饭"
+      ]
+    }
+  ]
+}

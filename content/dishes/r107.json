@@ -1,0 +1,77 @@
+{
+  "id": "r107",
+  "name": "燕麦鸡蛋饼",
+  "art": 107,
+  "kind": "早餐",
+  "minutes": null,
+  "timeLabel": "十几分钟",
+  "level": 1,
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "清淡",
+  "intro": "这里只列拌糊所需牛奶，原文一盒中剩下的牛奶用作饮品。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "燕麦鸡蛋饼",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/breakfast/%E7%87%95%E9%BA%A6%E9%B8%A1%E8%9B%8B%E9%A5%BC.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "c83906d94f0a55d0a836251a4eeb43000467baec",
+    "path": "dishes/breakfast/燕麦鸡蛋饼.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "quantity": "2个"
+    },
+    {
+      "name": "燕麦",
+      "quantity": "50克"
+    },
+    {
+      "name": "牛奶",
+      "quantity": "50～100克"
+    },
+    {
+      "name": "黄油",
+      "quantity": "薄薄一层"
+    }
+  ],
+  "steps": [
+    {
+      "title": "拌燕麦",
+      "text": "牛奶拌入干燕麦片，调到浓稠。",
+      "uses": [
+        "燕麦",
+        "牛奶"
+      ]
+    },
+    {
+      "title": "加蛋",
+      "text": "鸡蛋打成均匀的蛋液，倒入燕麦糊继续拌匀。",
+      "uses": [
+        "鸡蛋",
+        "燕麦"
+      ]
+    },
+    {
+      "title": "煎饼",
+      "text": "平底锅铺薄薄一层黄油，倒糊摊平。小火煎2～3分钟。",
+      "uses": [
+        "黄油"
+      ]
+    },
+    {
+      "title": "翻面",
+      "text": "另一面再煎约2分钟，蛋饼熟透后装盘。",
+      "uses": [
+        "燕麦",
+        "鸡蛋"
+      ],
+      "seconds": 120
+    }
+  ]
+}

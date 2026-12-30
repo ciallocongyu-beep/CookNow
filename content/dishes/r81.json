@@ -1,0 +1,74 @@
+{
+  "id": "r81",
+  "name": "奥尔良风味烤鸡腿",
+  "art": 81,
+  "kind": "荤菜",
+  "minutes": null,
+  "timeLabel": "腌2～4小时",
+  "level": 3,
+  "tools": [
+    "烤箱"
+  ],
+  "taste": "咸香",
+  "intro": "鸡腿需冷藏腌2～4小时，烤箱要能分控上下火。省去原文另配的蘸汁。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "奥尔良风味烤鸡腿",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E5%A5%A5%E5%B0%94%E8%89%AF%E9%A3%8E%E5%91%B3%E7%83%A4%E9%B8%A1%E8%85%BF/%E5%A5%A5%E5%B0%94%E8%89%AF%E9%A3%8E%E5%91%B3%E7%83%A4%E9%B8%A1%E8%85%BF.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "131eff2c44c8a6a2202540aadfaeb525f0454aaf",
+    "path": "dishes/meat_dish/奥尔良风味烤鸡腿/奥尔良风味烤鸡腿.md",
+    "note": "原文给出的冷藏腌制时间为2～4小时，之后还要分两段烤。两段计时都不能替代熟度检查。"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "鸡腿",
+      "quantity": "2只约400克"
+    },
+    {
+      "name": "奥尔良腌料",
+      "quantity": "15～20克"
+    },
+    {
+      "name": "盐",
+      "quantity": "5克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "腌制",
+      "text": "鸡全腿肉厚处划口，腌料、盐加至少30毫升水混匀，抹在鸡腿上，冷藏2～4小时。",
+      "uses": [
+        "鸡腿",
+        "盐",
+        "奥尔良腌料"
+      ]
+    },
+    {
+      "title": "第一段",
+      "text": "弃掉生腌汁，烤盘垫铝箔，鸡皮朝下放中上层，上下火230℃烤20分钟。",
+      "uses": [
+        "鸡腿"
+      ],
+      "seconds": 1200
+    },
+    {
+      "title": "第二段",
+      "text": "小心倒去盘内积油，鸡腿翻面。上火150℃、下火230℃再烤20分钟。",
+      "uses": [
+        "鸡腿"
+      ],
+      "seconds": 1200
+    },
+    {
+      "title": "检查",
+      "text": "测量最厚处，未达74℃须继续烤熟。原文最后的低温段不作为熟度依据。",
+      "uses": [
+        "鸡腿"
+      ]
+    }
+  ]
+}

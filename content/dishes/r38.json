@@ -1,0 +1,76 @@
+{
+  "id": "r38",
+  "name": "土豆丝饼",
+  "art": 38,
+  "kind": "主食",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "咸香",
+  "intro": "用鸡蛋把土豆丝粘成饼，原做法不用另加面粉。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "土豆丝饼",
+    "author": "斯佳丽WH",
+    "url": "https://home.meishichina.com/recipe-345662.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "土豆",
+      "quantity": "1个"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "2个"
+    },
+    {
+      "name": "食用油",
+      "quantity": "适量"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    },
+    {
+      "name": "胡椒粉",
+      "quantity": "未注明"
+    },
+    {
+      "name": "葱",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "调蛋糊",
+      "text": "切细土豆丝，拌入鸡蛋、盐和胡椒粉。",
+      "uses": [
+        "土豆",
+        "鸡蛋",
+        "盐",
+        "胡椒粉"
+      ]
+    },
+    {
+      "title": "摊饼",
+      "text": "锅热加油，倒入拌好的土豆丝，摊开煎至定形。",
+      "uses": [
+        "土豆",
+        "食用油"
+      ]
+    },
+    {
+      "title": "翻面",
+      "text": "换面再煎，待饼金黄、内部全熟，撒葱末。",
+      "uses": [
+        "食用油",
+        "葱"
+      ]
+    }
+  ]
+}

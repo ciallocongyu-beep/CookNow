@@ -1,0 +1,54 @@
+{
+  "id": "r56",
+  "name": "清蒸南瓜",
+  "art": 56,
+  "kind": "蛋蔬",
+  "minutes": 20,
+  "timeLabel": "15～20分钟",
+  "level": 1,
+  "tools": [
+    "蒸锅"
+  ],
+  "taste": "清淡",
+  "intro": "只用南瓜和蒸锅里的水。",
+  "portion": "1～2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "清蒸南瓜",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E6%B8%85%E8%92%B8%E5%8D%97%E7%93%9C.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "a969be9c575ad16ee6f0330e20b98dca3b0428f8",
+    "path": "dishes/vegetable_dish/清蒸南瓜.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "南瓜",
+      "quantity": "300克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备瓜",
+      "text": "洗去表皮污物，挖掉籽和瓤，切约2厘米厚的片。",
+      "uses": [
+        "南瓜"
+      ]
+    },
+    {
+      "title": "铺盘",
+      "text": "把南瓜均匀铺在盘里，锅里加1升水煮沸后上锅。",
+      "uses": [
+        "南瓜"
+      ]
+    },
+    {
+      "title": "蒸熟",
+      "text": "加盖大火蒸15～20分钟，筷子能穿透时取出。",
+      "uses": [
+        "南瓜"
+      ]
+    }
+  ]
+}

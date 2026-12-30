@@ -1,0 +1,4002 @@
+{
+ "r01": [
+  {
+   "bv": "BV1pKCgB3E8m",
+   "title": "西红柿炒蛋 · 小白入门级、看这一篇就够了！",
+   "author": "何时下厨",
+   "note": "另加糖和番茄膏",
+   "scope": "description",
+   "duration": 65,
+   "checked": "2026-12-30",
+   "samples": [
+    14,
+    34,
+    55
+   ],
+   "extras": [
+    "白糖",
+    "番茄膏"
+   ]
+  },
+  {
+   "bv": "BV1SW4y1f7Tc",
+   "title": "30年酒店大厨教你做西红柿炒鸡蛋，这烹饪技术太棒了，先收藏了",
+   "author": "超子美食",
+   "note": "大厨版分开炒",
+   "scope": "topic",
+   "duration": 175,
+   "checked": "2026-12-30",
+   "samples": [
+    38,
+    92,
+    150
+   ]
+  }
+ ],
+ "r02": [
+  {
+   "bv": "BV13Z4y1U7YH",
+   "title": "这道土豆丝炒鸡蛋，你们知道叫什么名字吗？很下饭，送给疫情期间家里食材不多…",
+   "author": "董先生的厨房",
+   "note": "土豆切丝配蛋",
+   "scope": "topic",
+   "duration": 55,
+   "checked": "2026-12-30",
+   "samples": [
+    12,
+    29,
+    47
+   ]
+  },
+  {
+   "bv": "BV1zFL4zwEQX",
+   "title": "厨师长教你土豆丝炒鸡蛋的家常做法，步骤详细，鲜香脆嫩下酒又下饭",
+   "author": "留意美食",
+   "note": "土豆丝下锅技巧",
+   "scope": "topic",
+   "duration": 482,
+   "checked": "2026-12-30",
+   "samples": [
+    106,
+    255,
+    413
+   ]
+  }
+ ],
+ "r03": [
+  {
+   "bv": "BV1JR4y1P7Kt",
+   "title": "“蒜香孜然小土豆”满口香，嘎嘎简单！",
+   "author": "东北厨子大鹏",
+   "note": "孜然小土豆版",
+   "scope": "topic",
+   "duration": 324,
+   "checked": "2026-12-30",
+   "samples": [
+    71,
+    171,
+    277
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV13P4y1j7V9",
+   "title": "蒜香孜然土豆怎么做？大厨分享一招，好吃简单，一口一个吃不停",
+   "author": "美食小汐",
+   "note": "另放孜然和辣椒",
+   "scope": "topic",
+   "duration": 154,
+   "checked": "2026-12-30",
+   "samples": [
+    33,
+    81,
+    132
+   ],
+   "variant": true
+  }
+ ],
+ "r04": [
+  {
+   "bv": "BV1ub411z775",
+   "title": "这才是青椒土豆丝的正确做法，清脆爽口下酒又下饭，做法很简单",
+   "author": "魏大永",
+   "note": "清脆土豆丝",
+   "scope": "topic",
+   "duration": 139,
+   "checked": "2026-12-30",
+   "samples": [
+    30,
+    73,
+    119
+   ]
+  },
+  {
+   "bv": "BV1TK411s7Dc",
+   "title": "青椒70岁老太教儿子做青椒土豆丝，3个土豆配2个青椒，孙子吃的很开心丝",
+   "author": "娜姐爱美食",
+   "note": "家常切丝快炒",
+   "scope": "topic",
+   "duration": 95,
+   "checked": "2026-12-30",
+   "samples": [
+    20,
+    50,
+    81
+   ]
+  }
+ ],
+ "r05": [
+  {
+   "bv": "BV1JX4y1f7RK",
+   "title": "大饭店里青椒炒鸡蛋的做法，原来就多了一个诀窍，美味下饭太香了",
+   "author": "荣叔美食",
+   "note": "切椒炒蛋",
+   "scope": "topic",
+   "duration": 151,
+   "checked": "2026-12-30",
+   "samples": [
+    33,
+    80,
+    129
+   ]
+  },
+  {
+   "bv": "BV168VhzgEQH",
+   "title": "青椒炒蛋 · 粤式大排档风味、5分钟快手菜！",
+   "author": "何时下厨",
+   "note": "粤式大排档风味",
+   "scope": "topic",
+   "duration": 67,
+   "checked": "2026-12-30",
+   "samples": [
+    14,
+    35,
+    57
+   ]
+  }
+ ],
+ "r06": [
+  {
+   "bv": "BV1rf4y127vf",
+   "title": "厨师长分享烧烤店：“烤土豆”的做法，详细讲解切，串，烤的技巧",
+   "author": "烹友圈",
+   "note": "烧烤店做法",
+   "scope": "topic",
+   "duration": 128,
+   "checked": "2026-12-30",
+   "samples": [
+    28,
+    67,
+    109
+   ]
+  },
+  {
+   "bv": "BV1HS4y1m72p",
+   "title": "一天制作一道美食系列｜蒜香黄油烤土豆拼盘",
+   "author": "winnie仔食光",
+   "note": "黄油蒜香版",
+   "scope": "topic",
+   "duration": 72,
+   "checked": "2026-12-30",
+   "samples": [
+    15,
+    38,
+    61
+   ]
+  }
+ ],
+ "r07": [
+  {
+   "bv": "BV1K3411J7cj",
+   "title": "蒜蓉西兰花，炒之前多加一个步骤，做出来脆嫩入味，营养不流失",
+   "author": "超子美食",
+   "note": "先处理再炒",
+   "scope": "topic",
+   "duration": 182,
+   "checked": "2026-12-30",
+   "samples": [
+    40,
+    96,
+    156
+   ]
+  },
+  {
+   "bv": "BV1fy4y1W7z5",
+   "title": "【小高姐】蒜蓉西兰花",
+   "author": "小高姐的魔法调料",
+   "note": "蒜蓉调味",
+   "scope": "topic",
+   "duration": 202,
+   "checked": "2026-12-30",
+   "samples": [
+    44,
+    107,
+    174
+   ]
+  }
+ ],
+ "r08": [
+  {
+   "bv": "BV1dbpx6ZEfL",
+   "title": "胡萝卜炒鸡蛋，超级简单的一道家常菜",
+   "author": "燕子的小厨房日常",
+   "note": "胡萝卜丝配蛋",
+   "scope": "topic",
+   "duration": 43,
+   "checked": "2026-12-30",
+   "samples": [
+    9,
+    22,
+    36
+   ]
+  },
+  {
+   "bv": "BV1Ku4E6PE9U",
+   "title": "又给孩子做了他很喜欢又超好吃的胡萝卜炒鸡蛋！",
+   "author": "小鱼美食11",
+   "note": "快手家常炒法",
+   "scope": "topic",
+   "duration": 28,
+   "checked": "2026-12-30",
+   "samples": [
+    6,
+    14,
+    24
+   ]
+  }
+ ],
+ "r09": [
+  {
+   "bv": "BV1zC411H7nm",
+   "title": "嫌做饭麻烦的时候，就来个喷香喷香的洋葱炒蛋吧，好吃做法又简单",
+   "author": "红姐美食馆",
+   "note": "洋葱配蛋",
+   "scope": "topic",
+   "duration": 106,
+   "checked": "2026-12-30",
+   "samples": [
+    23,
+    56,
+    90
+   ]
+  },
+  {
+   "bv": "BV1QG411E7f8",
+   "title": "厨师长教你：“洋葱炒鸡蛋”的家常做法，小白入门菜，简单又下饭",
+   "author": "美食作家王刚R",
+   "note": "厨师长示范",
+   "scope": "topic",
+   "duration": 161,
+   "checked": "2026-12-30",
+   "samples": [
+    35,
+    84,
+    137
+   ]
+  }
+ ],
+ "r10": [
+  {
+   "bv": "BV1fi4y1j7P8",
+   "title": "蒸蛋羹：人人可以成功，最简单的方法，不过筛，不盖保鲜膜，也能平滑如镜的秘密",
+   "author": "厨师来了R",
+   "note": "蛋液调制与蒸制",
+   "scope": "topic",
+   "duration": 162,
+   "checked": "2026-12-30",
+   "samples": [
+    35,
+    85,
+    138
+   ]
+  },
+  {
+   "bv": "BV1UK411n7Xt",
+   "title": "水蒸蛋，如何蒸出滑嫩无比又香喷喷的鸡蛋羹，多放一点东西有惊喜，广式蒸水蛋…",
+   "author": "阿李厨房",
+   "note": "水蒸蛋火候",
+   "scope": "topic",
+   "duration": 242,
+   "checked": "2026-12-30",
+   "samples": [
+    53,
+    127,
+    206
+   ]
+  }
+ ],
+ "r11": [
+  {
+   "bv": "BV1aE421c7fi",
+   "title": "拍黄瓜 · 清凉的开胃菜、爽脆可口无负担！",
+   "author": "何时下厨",
+   "note": "爽脆凉拌汁",
+   "scope": "topic",
+   "duration": 63,
+   "checked": "2026-12-30",
+   "samples": [
+    13,
+    33,
+    54
+   ]
+  },
+  {
+   "bv": "BV1wt4y1T7wL",
+   "title": "拍黄瓜，切记不要直接用刀拍，大厨教你饭店的小技巧，真实用",
+   "author": "老洋做美食",
+   "note": "处理黄瓜与调味",
+   "scope": "topic",
+   "duration": 157,
+   "checked": "2026-12-30",
+   "samples": [
+    34,
+    83,
+    134
+   ]
+  }
+ ],
+ "r12": [
+  {
+   "bv": "BV1x5411b7iP",
+   "title": "简单快速鸡蛋饼，手不沾面就能做，柔软筋道，5分钟做好家人早餐",
+   "author": "娟子美食",
+   "note": "葱花蛋饼",
+   "scope": "topic",
+   "duration": 129,
+   "checked": "2026-12-30",
+   "samples": [
+    28,
+    68,
+    110
+   ]
+  },
+  {
+   "bv": "BV1vJ411N7qa",
+   "title": "鸡蛋煎饼怎么做好吃？教你一个家常做法，鲜嫩又营养，简单易做",
+   "author": "十二叔美食",
+   "note": "调糊和平底锅摊饼",
+   "scope": "topic",
+   "duration": 78,
+   "checked": "2026-12-30",
+   "samples": [
+    17,
+    41,
+    66
+   ]
+  }
+ ],
+ "r13": [
+  {
+   "bv": "BV16x411b71x",
+   "title": "家常醋溜白菜做法、开胃酸爽、简单易学。@小彪美食",
+   "author": "小彪美食",
+   "note": "家常醋香调味",
+   "scope": "topic",
+   "duration": 122,
+   "checked": "2026-12-30",
+   "samples": [
+    26,
+    64,
+    104
+   ]
+  },
+  {
+   "bv": "BV1Bt411z771",
+   "title": "厨师长教“醋溜白菜”的家常做法，鲜脆嫩还爽口，解腻又开胃",
+   "author": "涛厨V",
+   "note": "大火翻炒示范",
+   "scope": "topic",
+   "duration": 146,
+   "checked": "2026-12-30",
+   "samples": [
+    31,
+    76,
+    124
+   ]
+  }
+ ],
+ "r14": [
+  {
+   "bv": "BV1KP411g7D5",
+   "title": "素炒西葫芦这样做，清脆爽口，开胃下饭，好吃不油腻",
+   "author": "家宴美食厨房",
+   "note": "素炒家常版",
+   "scope": "topic",
+   "duration": 123,
+   "checked": "2026-12-30",
+   "samples": [
+    27,
+    65,
+    105
+   ]
+  },
+  {
+   "bv": "BV1nP4Hz5Eqp",
+   "title": "清炒西葫芦，脆嫩爽口，巨好吃‼️",
+   "author": "一世宜家",
+   "note": "切丝快炒版",
+   "scope": "topic",
+   "duration": 59,
+   "checked": "2026-12-30",
+   "samples": [
+    12,
+    31,
+    50
+   ]
+  }
+ ],
+ "r15": [
+  {
+   "bv": "BV18y4y1r721",
+   "title": "饭店的清炒菠菜为啥那么好吃？原来做法这么简单，一盘不够吃",
+   "author": "雷说美食",
+   "note": "饭店清炒版",
+   "scope": "topic",
+   "duration": 91,
+   "checked": "2026-12-30",
+   "samples": [
+    20,
+    48,
+    78
+   ]
+  },
+  {
+   "bv": "BV1CY41187Bt",
+   "title": "清炒菠菜！菠菜到底需不需要焯水？",
+   "author": "Qq枫",
+   "note": "讲解焯水与炒制",
+   "scope": "topic",
+   "duration": 77,
+   "checked": "2026-12-30",
+   "samples": [
+    16,
+    40,
+    66
+   ]
+  }
+ ],
+ "r16": [
+  {
+   "bv": "BV1Pw4m1k7pU",
+   "title": "如何做出酸甜平衡、轻松入味、香嫩多汁的可乐鸡翅【解构家常菜】",
+   "author": "杨光_建厨师",
+   "note": "调味和收汁",
+   "scope": "topic",
+   "duration": 480,
+   "checked": "2026-12-30",
+   "samples": [
+    105,
+    254,
+    411
+   ]
+  },
+  {
+   "bv": "BV1vE411h7VP",
+   "title": "厨师长教你：“可乐鸡翅”的家常做法，味道鲜嫩可口，先收藏起来",
+   "author": "美食作家王刚R",
+   "note": "厨师长示范",
+   "scope": "topic",
+   "duration": 240,
+   "checked": "2026-12-30",
+   "samples": [
+    52,
+    127,
+    205
+   ]
+  }
+ ],
+ "r17": [
+  {
+   "bv": "BV12Z3x6UEGm",
+   "title": "家常青椒炒肉丝简单做法，厨房小白一看就会",
+   "author": "小叶教做菜",
+   "note": "家常青椒肉丝",
+   "scope": "topic",
+   "duration": 70,
+   "checked": "2026-12-30",
+   "samples": [
+    15,
+    37,
+    60
+   ]
+  },
+  {
+   "bv": "BV1TSBSB2EAV",
+   "title": "青椒肉丝超详细教程！下饭神菜第一名！",
+   "author": "袁锐-萌新的圆",
+   "note": "切配和炒制详解",
+   "scope": "topic",
+   "duration": 255,
+   "checked": "2026-12-30",
+   "samples": [
+    56,
+    135,
+    218
+   ]
+  }
+ ],
+ "r18": [
+  {
+   "bv": "BV1U441197pn",
+   "title": "嫩煎黑椒鸡胸肉，我家孩子最喜欢，鲜嫩多汁，营养不流失【我是马小坏】",
+   "author": "马小坏美食",
+   "note": "鸡胸肉调味和煎制",
+   "scope": "topic",
+   "duration": 169,
+   "checked": "2026-12-30",
+   "samples": [
+    37,
+    89,
+    145
+   ]
+  },
+  {
+   "bv": "BV1bK4y1a7eL",
+   "title": "【嫩煎鸡胸】2种简单做法，黑椒酥香+柠檬蒜香，鸡胸肉水嫩酥香小技巧（附秘…",
+   "author": "优食志",
+   "note": "黑椒和柠檬蒜香两款",
+   "scope": "topic",
+   "duration": 335,
+   "checked": "2026-12-30",
+   "samples": [
+    73,
+    177,
+    287
+   ]
+  }
+ ],
+ "r19": [
+  {
+   "bv": "BV1je411X7rt",
+   "title": "洋葱炒肉看似简单，想要做得好吃也有技巧，大厨教你详细做法",
+   "author": "小酥肉的菜",
+   "note": "洋葱炒肉片",
+   "scope": "topic",
+   "duration": 61,
+   "checked": "2026-12-30",
+   "samples": [
+    13,
+    32,
+    52
+   ]
+  },
+  {
+   "bv": "BV1DaGg65EGd",
+   "title": "洋葱炒肉，猪肉焦香，洋葱脆甜，好吃停不下来！",
+   "author": "爱吃火边子牛肉",
+   "note": "焦香猪肉做法",
+   "scope": "topic",
+   "duration": 186,
+   "checked": "2026-12-30",
+   "samples": [
+    40,
+    98,
+    159
+   ]
+  }
+ ],
+ "r20": [
+  {
+   "bv": "BV1Ag411p71t",
+   "title": "看起来平平无奇的肉末土豆，没三碗米饭下不来！",
+   "author": "陈老师很挑食",
+   "note": "肉末土豆下饭菜",
+   "scope": "topic",
+   "duration": 1039,
+   "checked": "2026-12-30",
+   "samples": [
+    228,
+    550,
+    891
+   ]
+  },
+  {
+   "bv": "BV1Qq4y1N7pp",
+   "title": "肉末土豆饭｜一人食菜谱｜巨巨下饭的肉末土豆。",
+   "author": "一食纪",
+   "note": "另配米饭",
+   "scope": "topic",
+   "duration": 150,
+   "checked": "2026-12-30",
+   "samples": [
+    32,
+    78,
+    127
+   ],
+   "variant": true
+  }
+ ],
+ "r21": [
+  {
+   "bv": "BV1JX4y1E7ah",
+   "title": "如果吃腻了可乐鸡翅不放试试这个蒜香鸡翅吧，不仅好吃做法还非常简单。",
+   "author": "我是吃点再走吧",
+   "note": "炒锅蒜香鸡翅",
+   "scope": "topic",
+   "duration": 66,
+   "checked": "2026-12-30",
+   "samples": [
+    14,
+    34,
+    56
+   ]
+  },
+  {
+   "bv": "BV1RxvsBLEEP",
+   "title": "蒜香鸡翅超详细教程！蒜香浓郁巨酥脆巨好吃！",
+   "author": "袁锐-萌新的圆",
+   "note": "酥脆版鸡翅",
+   "scope": "topic",
+   "duration": 175,
+   "checked": "2026-12-30",
+   "samples": [
+    38,
+    92,
+    150
+   ]
+  }
+ ],
+ "r22": [
+  {
+   "bv": "BV1Ha411i7NV",
+   "title": "简单低脂家常菜【西兰花炒虾仁】！清爽鲜甜营养丰富！",
+   "author": "摇滚大厨",
+   "note": "西兰花和虾仁",
+   "scope": "topic",
+   "duration": 82,
+   "checked": "2026-12-30",
+   "samples": [
+    18,
+    43,
+    70
+   ]
+  },
+  {
+   "bv": "BV1aGmLBjEir",
+   "title": "西兰花炒虾仁",
+   "author": "可可美食日记",
+   "note": "另配胡萝卜",
+   "scope": "topic",
+   "duration": 38,
+   "checked": "2026-12-30",
+   "samples": [
+    8,
+    20,
+    32
+   ]
+  }
+ ],
+ "r23": [
+  {
+   "bv": "BV1xX4y1p7DR",
+   "title": "家常水煮虾\\白灼虾 最简单实在的做法+蘸料秘方分享",
+   "author": "夏晴云是天才",
+   "note": "水煮虾配蘸汁",
+   "scope": "topic",
+   "duration": 177,
+   "checked": "2026-12-30",
+   "samples": [
+    38,
+    93,
+    151
+   ]
+  },
+  {
+   "bv": "BV1Zd4y137yt",
+   "title": "教你把白灼虾煮的又嫩又多汁，还有灵魂蘸料。",
+   "author": "中国各地美食",
+   "note": "白灼虾与料汁",
+   "scope": "topic",
+   "duration": 39,
+   "checked": "2026-12-30",
+   "samples": [
+    8,
+    20,
+    33
+   ]
+  }
+ ],
+ "r24": [
+  {
+   "bv": "BV1xt411a79A",
+   "title": "这是“清蒸鲈鱼”最正确的做法！收藏起来、年夜饭给家人露一手吧",
+   "author": "美食强",
+   "note": "蒸鱼和调味",
+   "scope": "topic",
+   "duration": 129,
+   "checked": "2026-12-30",
+   "samples": [
+    28,
+    68,
+    110
+   ]
+  },
+  {
+   "bv": "BV1QX4y1z7NF",
+   "title": "清蒸鲈鱼别再直接蒸，记住这几个步骤就行，鱼肉鲜嫩不腥也不柴",
+   "author": "文西游戏",
+   "note": "处理鱼身与蒸制",
+   "scope": "topic",
+   "duration": 200,
+   "checked": "2026-12-30",
+   "samples": [
+    44,
+    106,
+    171
+   ]
+  }
+ ],
+ "r25": [
+  {
+   "bv": "BV1frwnepEE7",
+   "title": "如何用科学做出超级浓稠，鲜香入味的番茄炖牛腩【解构家常菜】",
+   "author": "杨光_建厨师",
+   "note": "番茄汤底和炖煮",
+   "scope": "topic",
+   "duration": 465,
+   "checked": "2026-12-30",
+   "samples": [
+    102,
+    246,
+    398
+   ]
+  },
+  {
+   "bv": "BV1vD4y197fM",
+   "title": "番茄牛腩煲的家常做法，酸甜开胃，汤汁拌饭都能吃三碗",
+   "author": "美食一线陈仔",
+   "note": "番茄牛腩煲",
+   "scope": "topic",
+   "duration": 186,
+   "checked": "2026-12-30",
+   "samples": [
+    40,
+    98,
+    159
+   ]
+  }
+ ],
+ "r26": [
+  {
+   "bv": "BV1Kw4m1X7d1",
+   "title": "红烧肉炖土豆，这才是家庭的制作方法，学炖肉秘诀，20分钟就出锅",
+   "author": "老东北美食",
+   "note": "红烧肉炖土豆版",
+   "scope": "topic",
+   "duration": 362,
+   "checked": "2026-12-30",
+   "samples": [
+    79,
+    191,
+    310
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV19dhczQEno",
+   "title": "红烧肉炖土豆，做法简单味道鲜美，巨下饭，大人小孩都爱吃",
+   "author": "美食分享制作",
+   "note": "红烧肉配土豆块",
+   "scope": "topic",
+   "duration": 124,
+   "checked": "2026-12-30",
+   "samples": [
+    27,
+    65,
+    106
+   ],
+   "variant": true
+  }
+ ],
+ "r27": [
+  {
+   "bv": "BV12u411Z72s",
+   "title": "厨师长教你：“滑蛋牛肉”的家常做法，简单实用，健康美味",
+   "author": "美食作家王刚R",
+   "note": "厨师长示范",
+   "scope": "topic",
+   "duration": 169,
+   "checked": "2026-12-30",
+   "samples": [
+    37,
+    89,
+    145
+   ]
+  },
+  {
+   "bv": "BV11N411e7ZY",
+   "title": "5分钟学会滑蛋牛肉，方便又美味，主打一个嫩~",
+   "author": "老饭骨",
+   "note": "老饭骨滑蛋牛肉",
+   "scope": "topic",
+   "duration": 306,
+   "checked": "2026-12-30",
+   "samples": [
+    67,
+    162,
+    262
+   ]
+  }
+ ],
+ "r28": [
+  {
+   "bv": "BV1B741117WN",
+   "title": "【当和】家常烧豆腐，简单易做味道好，特别下饭",
+   "author": "当和美食",
+   "note": "家常烧豆腐",
+   "scope": "topic",
+   "duration": 101,
+   "checked": "2026-12-30",
+   "samples": [
+    22,
+    53,
+    86
+   ]
+  },
+  {
+   "bv": "BV1CSo8YgEYM",
+   "title": "这才是家常豆腐好吃做法",
+   "author": "合哥美食",
+   "note": "煎黄后烧制",
+   "scope": "topic",
+   "duration": 368,
+   "checked": "2026-12-30",
+   "samples": [
+    80,
+    195,
+    315
+   ]
+  }
+ ],
+ "r29": [
+  {
+   "bv": "BV1Ty4hebEYC",
+   "title": "比麻婆豆腐还下饭的西红柿烧豆腐，鲜香入味，这才是靠谱的家常菜",
+   "author": "超子美食",
+   "note": "鲜番茄烧豆腐",
+   "scope": "topic",
+   "duration": 142,
+   "checked": "2026-12-30",
+   "samples": [
+    31,
+    75,
+    121
+   ]
+  },
+  {
+   "bv": "BV1QZ42147sD",
+   "title": "茄汁豆腐🍅香香脆脆的豆腐搭配上开胃的番茄",
+   "author": "6月June_Lam",
+   "note": "茄汁裹豆腐块",
+   "scope": "topic",
+   "duration": 92,
+   "checked": "2026-12-30",
+   "samples": [
+    20,
+    48,
+    78
+   ],
+   "variant": true
+  }
+ ],
+ "r30": [
+  {
+   "bv": "BV1cQyjBZE5s",
+   "title": "今天分享家常菜香煎豆腐,香香辣辣。软糯又入味实在是太下饭啦!",
+   "author": "爱美食的欧涵麻麻",
+   "note": "香辣调味",
+   "scope": "topic",
+   "duration": 56,
+   "checked": "2026-12-30",
+   "samples": [
+    12,
+    29,
+    48
+   ]
+  },
+  {
+   "bv": "BV1CeHXzxETS",
+   "title": "超级下饭的香煎豆腐，色香味俱全，做法简单易学",
+   "author": "人生百味厨房",
+   "note": "煎豆腐加料汁",
+   "scope": "topic",
+   "duration": 24,
+   "checked": "2026-12-30",
+   "samples": [
+    5,
+    12,
+    20
+   ]
+  }
+ ],
+ "r31": [
+  {
+   "bv": "BV1454y1474R",
+   "title": "好吃的家常菜，菠菜烧豆腐，香的很呐",
+   "author": "当和美食",
+   "note": "菠菜和豆腐同烧",
+   "scope": "topic",
+   "duration": 71,
+   "checked": "2026-12-30",
+   "samples": [
+    15,
+    37,
+    60
+   ]
+  },
+  {
+   "bv": "BV1FZgmzLEZw",
+   "title": "菠菜烧豆腐",
+   "author": "超食记",
+   "note": "从准备豆腐讲起",
+   "scope": "topic",
+   "duration": 459,
+   "checked": "2026-12-30",
+   "samples": [
+    100,
+    243,
+    393
+   ]
+  },
+  {
+   "bv": "BV1Ju6gBbEEC",
+   "title": "菠菜烧豆腐",
+   "author": "厨师傅驾到",
+   "note": "家常烧制版",
+   "scope": "topic",
+   "duration": 101,
+   "checked": "2026-12-30",
+   "samples": [
+    21,
+    52,
+    85
+   ]
+  }
+ ],
+ "r32": [
+  {
+   "bv": "BV1sHbzzkEkT",
+   "title": "超级无敌下饭的家常肉末豆腐，做法简单，咸鲜味美",
+   "author": "飞妈食记",
+   "note": "肉末配豆腐",
+   "scope": "topic",
+   "duration": 30,
+   "checked": "2026-12-30",
+   "samples": [
+    6,
+    15,
+    25
+   ]
+  },
+  {
+   "bv": "BV1T5411W7oV",
+   "title": "厨师长教你：“豆腐煎肉末”的家常做法，味道很赞，先收藏了",
+   "author": "美食作家王刚R",
+   "note": "豆腐煎肉末版",
+   "scope": "topic",
+   "duration": 258,
+   "checked": "2026-12-30",
+   "samples": [
+    56,
+    136,
+    221
+   ]
+  }
+ ],
+ "r33": [
+  {
+   "bv": "BV1oE411G724",
+   "title": "厨房小白也能做好的一道菜，小白菜炖豆腐，快来学学吧~",
+   "author": "品品三道茶",
+   "note": "小白菜炖豆腐",
+   "scope": "topic",
+   "duration": 319,
+   "checked": "2026-12-30",
+   "samples": [
+    70,
+    169,
+    273
+   ]
+  },
+  {
+   "bv": "BV1Vk4y1e7Jq",
+   "title": "懒人豆腐炖小白菜，颜色好味道香，不改刀才入味，五分钟就出锅",
+   "author": "食在老徐",
+   "note": "懒人炖煮法",
+   "scope": "topic",
+   "duration": 153,
+   "checked": "2026-12-30",
+   "samples": [
+    33,
+    81,
+    131
+   ]
+  }
+ ],
+ "r34": [
+  {
+   "bv": "BV1sgMy6XEKN",
+   "title": "蛋炒饭（入门级教程）",
+   "author": "跟着伯通吃好饭",
+   "note": "基础炒饭步骤",
+   "scope": "topic",
+   "duration": 259,
+   "checked": "2026-12-30",
+   "samples": [
+    56,
+    137,
+    222
+   ]
+  },
+  {
+   "bv": "BV1fK4y1b7gB",
+   "title": "如何炒出一份路边摊水准的蛋炒饭？网红黄金蛋炒饭靠谱吗？【街头美食在家做】",
+   "author": "我的样子平平无奇",
+   "note": "路边摊风味",
+   "scope": "topic",
+   "duration": 431,
+   "checked": "2026-12-30",
+   "samples": [
+    94,
+    228,
+    369
+   ]
+  }
+ ],
+ "r35": [
+  {
+   "bv": "BV1oo4y1s7LV",
+   "title": "一个电饭锅搞定！香喷喷的腊肠香菇焖饭！",
+   "author": "吃草莓的uu",
+   "note": "香菇腊肠同焖",
+   "scope": "topic",
+   "duration": 54,
+   "checked": "2026-12-30",
+   "samples": [
+    11,
+    28,
+    46
+   ]
+  },
+  {
+   "bv": "BV1FA411j7aY",
+   "title": "懒人必备的腊肠香菇焖饭，口感软糯鲜香，营养美味，出锅满屋飘香",
+   "author": "相遇味蕾",
+   "note": "香菇腊肠配杂蔬",
+   "scope": "topic",
+   "duration": 105,
+   "checked": "2026-12-30",
+   "samples": [
+    23,
+    55,
+    90
+   ]
+  }
+ ],
+ "r36": [
+  {
+   "bv": "BV1HW411y7ts",
+   "title": "就凭这个【葱油面】配方，普通挂面也能好吃得闪闪发光",
+   "author": "马蹄厨房",
+   "note": "葱油和酱汁",
+   "scope": "topic",
+   "duration": 274,
+   "checked": "2026-12-30",
+   "samples": [
+    60,
+    145,
+    235
+   ]
+  },
+  {
+   "bv": "BV1vf4y1175G",
+   "title": "葱油拌面在家就能轻松搞定，做法简单又美味，吃一碗真不够！",
+   "author": "老饭骨",
+   "note": "家常拌面示范",
+   "scope": "topic",
+   "duration": 420,
+   "checked": "2026-12-30",
+   "samples": [
+    92,
+    222,
+    360
+   ]
+  }
+ ],
+ "r37": [
+  {
+   "bv": "BV1Jm4y1v7dH",
+   "title": "番茄鸡蛋面",
+   "author": "蛋挞菠萝牛角包",
+   "note": "番茄鸡蛋煮面",
+   "scope": "topic",
+   "duration": 33,
+   "checked": "2026-12-30",
+   "samples": [
+    7,
+    17,
+    28
+   ]
+  },
+  {
+   "bv": "BV11W4y1X7xz",
+   "title": "我家一周吃8次的番茄鸡蛋面！做法简单！营养美味！全家人抢着吃",
+   "author": "小糖日常美食",
+   "note": "汤面做法",
+   "scope": "topic",
+   "duration": 89,
+   "checked": "2026-12-30",
+   "samples": [
+    19,
+    47,
+    76
+   ]
+  }
+ ],
+ "r38": [
+  {
+   "bv": "BV1vfbmzJEY9",
+   "title": "【干煸土豆丝饼 外酥里糯 零失误教程】",
+   "author": "村驴",
+   "note": "干煸土豆丝饼",
+   "scope": "topic",
+   "duration": 157,
+   "checked": "2026-12-30",
+   "samples": [
+    34,
+    83,
+    134
+   ]
+  },
+  {
+   "bv": "BV15GPWeoE6X",
+   "title": "土豆好吃新做法，煎土豆丝饼",
+   "author": "回5忆美食说",
+   "note": "平底锅煎制",
+   "scope": "topic",
+   "duration": 98,
+   "checked": "2026-12-30",
+   "samples": [
+    21,
+    51,
+    84
+   ]
+  }
+ ],
+ "r39": [
+  {
+   "bv": "BV1sg411A7jU",
+   "title": "天气转凉，暖心暖胃滴南瓜粥喝起来~",
+   "author": "美食巨惠",
+   "note": "大米南瓜粥",
+   "scope": "topic",
+   "duration": 73,
+   "checked": "2026-12-30",
+   "samples": [
+    16,
+    38,
+    62
+   ]
+  },
+  {
+   "bv": "BV1Y64y1K7wj",
+   "title": "南瓜粥好看好喝有技巧，教你正确做法，颜色金黄，口感细腻，真香",
+   "author": "小慢美食",
+   "note": "南瓜切片熬粥",
+   "scope": "topic",
+   "duration": 103,
+   "checked": "2026-12-30",
+   "samples": [
+    22,
+    54,
+    88
+   ]
+  }
+ ],
+ "r40": [
+  {
+   "bv": "BV1Un4ueeEn3",
+   "title": "如何做出绵密软糯、爽滑Q弹、鲜香落胃的白粥、砂锅粥？【解构家常菜】",
+   "author": "杨光_建厨师",
+   "note": "从白粥讲到配粥",
+   "scope": "topic",
+   "duration": 400,
+   "checked": "2026-12-30",
+   "samples": [
+    88,
+    212,
+    343
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1mD4y1h7i7",
+   "title": "早餐和茶餐厅【万能白粥底】做法 + 【碎牛粥】食谱",
+   "author": "香港Jerry",
+   "note": "茶餐厅白粥底",
+   "scope": "topic",
+   "duration": 523,
+   "checked": "2026-12-30",
+   "samples": [
+    115,
+    277,
+    448
+   ],
+   "variant": true
+  }
+ ],
+ "r41": [
+  {
+   "bv": "BV1vv4118721",
+   "title": "皮酥层丰富，咬一口葱香浓郁，学会这些技巧，葱油饼吃着真是香",
+   "author": "品诺美食开课啦",
+   "note": "卷葱花分层",
+   "scope": "topic",
+   "duration": 295,
+   "checked": "2026-12-30",
+   "samples": [
+    65,
+    156,
+    253
+   ]
+  },
+  {
+   "bv": "BV1s84y17717",
+   "title": "葱油饼的家常做法，柔软又多层，放凉也不硬，做法简单明了",
+   "author": "汤汤小厨记",
+   "note": "揉面和擀饼",
+   "scope": "topic",
+   "duration": 264,
+   "checked": "2026-12-30",
+   "samples": [
+    58,
+    139,
+    226
+   ]
+  }
+ ],
+ "r42": [
+  {
+   "bv": "BV1YCN1zEESD",
+   "title": "腊味蛋炒饭 · 被问N次的腊肠炒饭秘方！！",
+   "author": "何时下厨",
+   "note": "腊肠配蛋炒饭",
+   "scope": "topic",
+   "duration": 79,
+   "checked": "2026-12-30",
+   "samples": [
+    17,
+    41,
+    67
+   ]
+  },
+  {
+   "bv": "BV1z4HY6JEDR",
+   "title": "鸡蛋腊肠炒饭",
+   "author": "生活就是好好吃饭",
+   "note": "另加鸡蛋",
+   "scope": "topic",
+   "duration": 115,
+   "checked": "2026-12-30",
+   "samples": [
+    25,
+    60,
+    98
+   ]
+  }
+ ],
+ "r43": [
+  {
+   "bv": "BV1pS4y1F7bp",
+   "title": "【番茄肉酱意面】详解如何做出有模有样的番茄肉酱意面",
+   "author": "克里斯的食谱",
+   "note": "肉酱意面详解",
+   "scope": "topic",
+   "duration": 104,
+   "checked": "2026-12-30",
+   "samples": [
+    22,
+    55,
+    89
+   ]
+  },
+  {
+   "bv": "BV1bJwKzDE3b",
+   "title": "【经典番茄肉酱意面！99.9%还原西餐厅味道】",
+   "author": "村驴",
+   "note": "意面肉酱做法",
+   "scope": "topic",
+   "duration": 285,
+   "checked": "2026-12-30",
+   "samples": [
+    62,
+    151,
+    244
+   ]
+  }
+ ],
+ "r44": [
+  {
+   "bv": "BV1FY411P7bB",
+   "title": "紫菜蛋花汤切记不要直接下锅，大厨教你饭店的做法，到底有啥不同",
+   "author": "家宴美食厨房",
+   "note": "蛋花入锅技巧",
+   "scope": "topic",
+   "duration": 99,
+   "checked": "2026-12-30",
+   "samples": [
+    21,
+    52,
+    84
+   ]
+  },
+  {
+   "bv": "BV1ct4y1H7sh",
+   "title": "这才是紫菜蛋花汤的正确做法，汤鲜味美蛋花漂亮，技巧全告诉你",
+   "author": "超子美食",
+   "note": "紫菜汤家常做法",
+   "scope": "topic",
+   "duration": 144,
+   "checked": "2026-12-30",
+   "samples": [
+    31,
+    76,
+    123
+   ]
+  }
+ ],
+ "r45": [
+  {
+   "bv": "BV1UA411q7kF",
+   "title": "妹子家常菜黄瓜鸡蛋汤，汤汁清甜超级好喝",
+   "author": "萍萍美食",
+   "note": "黄瓜片和蛋花",
+   "scope": "topic",
+   "duration": 127,
+   "checked": "2026-12-30",
+   "samples": [
+    27,
+    67,
+    108
+   ]
+  },
+  {
+   "bv": "BV1rVVnz3EGv",
+   "title": "黄瓜鸡蛋汤，我认为最简单好喝的做法！",
+   "author": "奔跑的椰子呀",
+   "note": "简单家常汤",
+   "scope": "topic",
+   "duration": 58,
+   "checked": "2026-12-30",
+   "samples": [
+    12,
+    30,
+    49
+   ]
+  },
+  {
+   "bv": "BV1zi4y1w7C8",
+   "title": "黄瓜鸡蛋汤好喝有技巧，只需掌握这个技巧，蛋花漂亮汤鲜美，大人小孩都爱喝",
+   "author": "西北享哥",
+   "note": "蛋花做法",
+   "scope": "topic",
+   "duration": 146,
+   "checked": "2026-12-30",
+   "samples": [
+    32,
+    77,
+    125
+   ]
+  }
+ ],
+ "r46": [
+  {
+   "bv": "BV1JA4y1f7zk",
+   "title": "厨师长教你：“玉米排骨汤”的家常做法，排骨鲜嫩多汁不腥不柴",
+   "author": "小柒的美食",
+   "note": "玉米与排骨炖煮",
+   "scope": "topic",
+   "duration": 227,
+   "checked": "2026-12-30",
+   "samples": [
+    49,
+    120,
+    194
+   ]
+  },
+  {
+   "bv": "BV1Mi4y1x7sf",
+   "title": "胡萝卜玉米排骨汤的做法",
+   "author": "老东北美食",
+   "note": "另配胡萝卜",
+   "scope": "topic",
+   "duration": 330,
+   "checked": "2026-12-30",
+   "samples": [
+    72,
+    174,
+    283
+   ]
+  }
+ ],
+ "r47": [
+  {
+   "bv": "BV1tG4y1T7iw",
+   "title": "白萝卜炖排骨，1小时20分钟，肉香很浓，白萝卜跟胡椒很配哦",
+   "author": "账号已注销",
+   "note": "白萝卜和排骨",
+   "scope": "topic",
+   "duration": 104,
+   "checked": "2026-12-30",
+   "samples": [
+    22,
+    55,
+    89
+   ]
+  },
+  {
+   "bv": "BV1ztWszCEHA",
+   "title": "宿舍小锅做暖呼呼的萝卜排骨汤",
+   "author": "菠菠菠子",
+   "note": "宿舍小锅版",
+   "scope": "topic",
+   "duration": 58,
+   "checked": "2026-12-30",
+   "samples": [
+    12,
+    30,
+    49
+   ]
+  }
+ ],
+ "r48": [
+  {
+   "bv": "BV15a411r71s",
+   "title": "菠菜鸡蛋汤，简单家常做法，汤鲜味美，还营养",
+   "author": "高厨教做菜",
+   "note": "家常菠菜蛋花汤",
+   "scope": "topic",
+   "duration": 85,
+   "checked": "2026-12-30",
+   "samples": [
+    18,
+    45,
+    72
+   ]
+  },
+  {
+   "bv": "BV13bW26VEcE",
+   "title": "鲜美好喝的菠菜鸡蛋汤",
+   "author": "白纽美食",
+   "note": "快速下锅示范",
+   "scope": "topic",
+   "duration": 22,
+   "checked": "2026-12-30",
+   "samples": [
+    4,
+    11,
+    18
+   ]
+  }
+ ],
+ "r49": [
+  {
+   "bv": "BV1Cs411G7bw",
+   "title": "厨师长教你：“香菇白菜汤”的家常做法，味道鲜美",
+   "author": "美食作家王刚R",
+   "note": "改用白菜和煎蛋",
+   "scope": "topic",
+   "duration": 169,
+   "checked": "2026-12-30",
+   "samples": [
+    37,
+    89,
+    145
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1WC4y1s7s2",
+   "title": "小厨教你做“香菇白菜汤”，味道鲜美，做法简单，全家老少都爱喝【白菜香菇汤】",
+   "author": "楼小白吃面",
+   "note": "另用白菜和鸡蛋",
+   "scope": "topic",
+   "duration": 185,
+   "checked": "2026-12-30",
+   "samples": [
+    40,
+    98,
+    158
+   ],
+   "variant": true
+  }
+ ],
+ "r50": [
+  {
+   "bv": "BV1Y54y1y7j6",
+   "title": "入秋后多做这道番茄豆腐鸡蛋羹，做法简单易上手，营养美味又健康",
+   "author": "朵妈私房菜",
+   "note": "番茄豆腐鸡蛋羹",
+   "scope": "topic",
+   "duration": 231,
+   "checked": "2026-12-30",
+   "samples": [
+    50,
+    122,
+    198
+   ]
+  },
+  {
+   "bv": "BV1iU4y117nU",
+   "title": "一人食日记·西红柿豆腐鸡蛋汤｜清爽解腻，好喝不胖！",
+   "author": "小余美食记",
+   "note": "豆腐蛋花汤版",
+   "scope": "topic",
+   "duration": 62,
+   "checked": "2026-12-30",
+   "samples": [
+    13,
+    32,
+    53
+   ],
+   "variant": true
+  }
+ ],
+ "r51": [
+  {
+   "bv": "BV1an4y1R7m6",
+   "title": "小时候最爱吃的蒜泥茄子，做法简单又好吃，蒜香浓郁又解腻",
+   "author": "厨师秀",
+   "note": "蒜泥茄子做法",
+   "scope": "topic",
+   "duration": 95,
+   "checked": "2026-12-30",
+   "samples": [
+    20,
+    50,
+    81
+   ]
+  },
+  {
+   "bv": "BV16T421U7bX",
+   "title": "蒜泥茄子怎么做，大厨教你一招，爽口开胃，蒜香浓郁",
+   "author": "小厨大亮",
+   "note": "蒸茄子拌蒜泥",
+   "scope": "topic",
+   "duration": 110,
+   "checked": "2026-12-30",
+   "samples": [
+    24,
+    58,
+    94
+   ]
+  }
+ ],
+ "r52": [
+  {
+   "bv": "BV1aT411771k",
+   "title": "西红柿烧茄子，很好吃的一道家常菜，做法简单易操作，超级下饭",
+   "author": "洋弟爱美食",
+   "note": "番茄烧茄子",
+   "scope": "topic",
+   "duration": 81,
+   "checked": "2026-12-30",
+   "samples": [
+    17,
+    42,
+    69
+   ]
+  },
+  {
+   "bv": "BV1MS42197Q4",
+   "title": "不用炸茄子的西红柿烧茄子做法！让家常必备下饭菜更简单！",
+   "author": "范大厨来了",
+   "note": "不用油炸",
+   "scope": "topic",
+   "duration": 141,
+   "checked": "2026-12-30",
+   "samples": [
+    31,
+    74,
+    120
+   ]
+  }
+ ],
+ "r53": [
+  {
+   "bv": "BV16Z4y1r7MT",
+   "title": "我做的“酸辣土豆丝”很好吃！步骤清晰详细、做法易学接地气",
+   "author": "美食强",
+   "note": "酸辣土豆丝",
+   "scope": "topic",
+   "duration": 142,
+   "checked": "2026-12-30",
+   "samples": [
+    31,
+    75,
+    121
+   ]
+  },
+  {
+   "bv": "BV17NtA6yEta",
+   "title": "酸辣土豆丝保姆级教程",
+   "author": "大庆是个厨",
+   "note": "切配和炒制详解",
+   "scope": "topic",
+   "duration": 311,
+   "checked": "2026-12-30",
+   "samples": [
+    68,
+    164,
+    266
+   ]
+  }
+ ],
+ "r54": [
+  {
+   "bv": "BV1he411p7rh",
+   "title": "饭店的凉拌黄瓜花生米为什么那么好吃？原来做法这么简单",
+   "author": "雷说美食",
+   "note": "花生米拌黄瓜版",
+   "scope": "topic",
+   "duration": 107,
+   "checked": "2026-12-30",
+   "samples": [
+    23,
+    56,
+    91
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1DP411S77w",
+   "title": "凉拌黄瓜不要直接拌，老厨教你一招，放上花生米，更加爽脆开胃",
+   "author": "老东北美食",
+   "note": "花生米处理与拌制",
+   "scope": "topic",
+   "duration": 404,
+   "checked": "2026-12-30",
+   "samples": [
+    88,
+    214,
+    346
+   ],
+   "variant": true
+  }
+ ],
+ "r55": [
+  {
+   "bv": "BV1564y1t7mX",
+   "title": "做糖拌西红柿还只放糖就错了，学会这个方法，西红柿口感翻10倍",
+   "author": "山野美食",
+   "note": "番茄切配与调味",
+   "scope": "topic",
+   "duration": 274,
+   "checked": "2026-12-30",
+   "samples": [
+    60,
+    145,
+    235
+   ]
+  },
+  {
+   "bv": "BV1St4y1N76N",
+   "title": "糖拌西红柿有这么多讲究？您确定你做对了吗",
+   "author": "何亮何大厨",
+   "note": "糖拌番茄做法",
+   "scope": "topic",
+   "duration": 114,
+   "checked": "2026-12-30",
+   "samples": [
+    25,
+    60,
+    97
+   ]
+  }
+ ],
+ "r56": [
+  {
+   "bv": "BV17BM3zvEyK",
+   "title": "清蒸南瓜，软糯香甜",
+   "author": "水中月的美食日记",
+   "note": "南瓜切片蒸",
+   "scope": "topic",
+   "duration": 75,
+   "checked": "2026-12-30",
+   "samples": [
+    16,
+    39,
+    64
+   ]
+  },
+  {
+   "bv": "BV1ipWnzhE5e",
+   "title": "贝贝南瓜蒸煮技巧分享：冷水下锅，大火蒸15分钟，口感绵密香甜，适合宝宝辅…",
+   "author": "种草小掌柜",
+   "note": "贝贝南瓜蒸法",
+   "scope": "topic",
+   "duration": 87,
+   "checked": "2026-12-30",
+   "samples": [
+    19,
+    46,
+    74
+   ]
+  }
+ ],
+ "r57": [
+  {
+   "bv": "BV1fb411x7Re",
+   "title": "菠菜炒鸡蛋正确做法，学会这样做，蛋嫩菜脆，一大盘吃不够",
+   "author": "大叔家常菜",
+   "note": "蛋块与菠菜合炒",
+   "scope": "topic",
+   "duration": 80,
+   "checked": "2026-12-30",
+   "samples": [
+    17,
+    42,
+    68
+   ]
+  },
+  {
+   "bv": "BV1EzRjYXEpA",
+   "title": "菠菜炒鸡蛋这样做超好吃，清爽不油腻",
+   "author": "陈姥姥的厨房",
+   "note": "从打蛋到出锅",
+   "scope": "topic",
+   "duration": 163,
+   "checked": "2026-12-30",
+   "samples": [
+    35,
+    86,
+    139
+   ]
+  }
+ ],
+ "r58": [
+  {
+   "bv": "BV1UCEGzjE7d",
+   "title": "饭店级家常菜！西葫芦炒鸡蛋鲜香不腥不翻车，3分钟搞定下饭神菜",
+   "author": "老东北美食",
+   "note": "另加番茄",
+   "scope": "topic",
+   "duration": 263,
+   "checked": "2026-12-30",
+   "samples": [
+    57,
+    139,
+    225
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1LzYN6ZEjq",
+   "title": "西葫芦炒鸡蛋",
+   "author": "可爱面面宝宝",
+   "note": "家常炒制版",
+   "scope": "topic",
+   "duration": 57,
+   "checked": "2026-12-30",
+   "samples": [
+    12,
+    30,
+    48
+   ]
+  }
+ ],
+ "r59": [
+  {
+   "bv": "BV16m4y1K7EN",
+   "title": "韭菜炒鸡蛋，切记不要直接下锅炒，教你一招，韭菜鲜香翠绿不出水",
+   "author": "天天做美味",
+   "note": "韭菜切段炒蛋",
+   "scope": "topic",
+   "duration": 182,
+   "checked": "2026-12-30",
+   "samples": [
+    40,
+    96,
+    156
+   ]
+  },
+  {
+   "bv": "BV1ep4y1N7K3",
+   "title": "韭菜炒鸡蛋怎样少出水",
+   "author": "倔强的南溪",
+   "note": "讲解怎样少出水",
+   "scope": "topic",
+   "duration": 108,
+   "checked": "2026-12-30",
+   "samples": [
+    23,
+    57,
+    92
+   ]
+  }
+ ],
+ "r60": [
+  {
+   "bv": "BV17f4y1k7T7",
+   "title": "大厨教你，手撕包菜的家常做法，爽脆可口好下饭",
+   "author": "游厨冯马迁",
+   "note": "手撕包菜做法",
+   "scope": "topic",
+   "duration": 181,
+   "checked": "2026-12-30",
+   "samples": [
+    39,
+    95,
+    155
+   ]
+  },
+  {
+   "bv": "BV1hh41197hh",
+   "title": "手撕包菜最靠谱的做法，干香脆爽不出水，家常小灶做出酒店的味道",
+   "author": "超子美食",
+   "note": "大火炒出干香",
+   "scope": "topic",
+   "duration": 144,
+   "checked": "2026-12-30",
+   "samples": [
+    31,
+    76,
+    123
+   ]
+  }
+ ],
+ "r61": [
+  {
+   "bv": "BV1QW1DzZE5G",
+   "title": "清炒芹菜保姆级教程",
+   "author": "侯大厨不炒菜",
+   "note": "清炒芹菜配彩蔬",
+   "scope": "topic",
+   "duration": 63,
+   "checked": "2026-12-30",
+   "samples": [
+    13,
+    33,
+    54
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1ohNuzDEv5",
+   "title": "今日份家常：一盘清炒芹菜，简单又健康。",
+   "author": "航航一家人",
+   "note": "清炒芹菜家常版",
+   "scope": "topic",
+   "duration": 160,
+   "checked": "2026-12-30",
+   "samples": [
+    35,
+    84,
+    137
+   ],
+   "variant": true
+  }
+ ],
+ "r62": [
+  {
+   "bv": "BV1cAG76EEhb",
+   "title": "蒜蓉空心菜保姆级教学",
+   "author": "侯大厨不炒菜",
+   "note": "蒜蓉快炒教学",
+   "scope": "topic",
+   "duration": 57,
+   "checked": "2026-12-30",
+   "samples": [
+    12,
+    30,
+    48
+   ]
+  },
+  {
+   "bv": "BV131HmePEGN",
+   "title": "蒜香浓郁，清脆爽口的蒜蓉空心菜。",
+   "author": "王哥盐帮菜",
+   "note": "蒜香空心菜",
+   "scope": "topic",
+   "duration": 55,
+   "checked": "2026-12-30",
+   "samples": [
+    12,
+    29,
+    47
+   ]
+  }
+ ],
+ "r63": [
+  {
+   "bv": "BV1bS4y1r7jR",
+   "title": "厨师长教你：“蚝油生菜”的家常做法，爽脆鲜嫩，简单易做",
+   "author": "美食作家王刚R",
+   "note": "厨师长示范",
+   "scope": "topic",
+   "duration": 147,
+   "checked": "2026-12-30",
+   "samples": [
+    32,
+    77,
+    126
+   ]
+  },
+  {
+   "bv": "BV1qb4y1h7ep",
+   "title": "生菜怎么做口感脆嫩不变色？蚝油生菜制作简单，比肉菜还要受欢迎",
+   "author": "老东北美食",
+   "note": "焯水和调汁",
+   "scope": "topic",
+   "duration": 279,
+   "checked": "2026-12-30",
+   "samples": [
+    61,
+    147,
+    239
+   ]
+  }
+ ],
+ "r64": [
+  {
+   "bv": "BV1QGaZ6wE9u",
+   "title": "只放三克油的村驴白灼菜心保姆级教程！！",
+   "author": "三克油减脂实验室",
+   "note": "菜心配料汁",
+   "scope": "topic",
+   "duration": 65,
+   "checked": "2026-12-30",
+   "samples": [
+    14,
+    34,
+    55
+   ]
+  },
+  {
+   "bv": "BV1bV4y1Y7Ek",
+   "title": "白灼菜心怎样做才好吃？广东大厨分享做法，清脆爽口不发黄，美味",
+   "author": "合哥美食",
+   "note": "广东白灼做法",
+   "scope": "topic",
+   "duration": 422,
+   "checked": "2026-12-30",
+   "samples": [
+    92,
+    223,
+    362
+   ]
+  }
+ ],
+ "r65": [
+  {
+   "bv": "BV16W411y7iq",
+   "title": "厨师长教虎皮青椒的正宗做法，做虎皮不用油不用炸，步骤通俗易懂",
+   "author": "涛厨V",
+   "note": "青椒煸出虎皮",
+   "scope": "topic",
+   "duration": 144,
+   "checked": "2026-12-30",
+   "samples": [
+    31,
+    76,
+    123
+   ]
+  },
+  {
+   "bv": "BV11F41187tw",
+   "title": "大厨教你虎皮青椒的正确做法，好吃不油腻，香辣过瘾下酒又下饭",
+   "author": "天天相见厨房",
+   "note": "少油煸炒",
+   "scope": "topic",
+   "duration": 239,
+   "checked": "2026-12-30",
+   "samples": [
+    52,
+    126,
+    205
+   ]
+  }
+ ],
+ "r66": [
+  {
+   "bv": "BV1SA411Q7QE",
+   "title": "厨师长教你：“脆皮豆腐”的家常做法，休闲小食，一学就会",
+   "author": "美食作家王刚R",
+   "note": "外酥里嫩版",
+   "scope": "topic",
+   "duration": 172,
+   "checked": "2026-12-30",
+   "samples": [
+    37,
+    91,
+    147
+   ]
+  },
+  {
+   "bv": "BV1mK421v7Fh",
+   "title": "救命！这个脆皮豆腐绝了！（脆皮豆腐）",
+   "author": "小酒吃点啥-",
+   "note": "裹汁脆皮豆腐",
+   "scope": "topic",
+   "duration": 104,
+   "checked": "2026-12-30",
+   "samples": [
+    22,
+    55,
+    89
+   ]
+  },
+  {
+   "bv": "BV12j411m74Z",
+   "title": "#减脂期 随便吃的浇汁脆皮豆腐，外酥里嫩酱汁浓郁，一口下去超级满足#减脂…",
+   "author": "叫我石头就行",
+   "note": "浇汁做法",
+   "scope": "topic",
+   "duration": 23,
+   "checked": "2026-12-30",
+   "samples": [
+    5,
+    12,
+    19
+   ]
+  }
+ ],
+ "r67": [
+  {
+   "bv": "BV11P41127bc",
+   "title": "小葱拌豆腐，为什么饭店做的更好吃？最后一步很关键，老做法更香",
+   "author": "老东北美食",
+   "note": "小葱拌豆腐版",
+   "scope": "topic",
+   "duration": 420,
+   "checked": "2026-12-30",
+   "samples": [
+    92,
+    222,
+    360
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1Rw4m197t9",
+   "title": "小葱拌豆腐，切记不要直接拌，多加这两步，鲜香嫩滑，没有豆腥味",
+   "author": "超子美食",
+   "note": "豆腐拌葱花",
+   "scope": "topic",
+   "duration": 112,
+   "checked": "2026-12-30",
+   "samples": [
+    24,
+    59,
+    96
+   ],
+   "variant": true
+  }
+ ],
+ "r68": [
+  {
+   "bv": "BV1sG411m7nS",
+   "title": "包菜鸡蛋炒粉丝，学会30年5星大厨这个方法，炒出来比肉还香！10分钟轻松…",
+   "author": "范大厨来了",
+   "note": "鸡蛋粉丝炒包菜",
+   "scope": "topic",
+   "duration": 54,
+   "checked": "2026-12-30",
+   "samples": [
+    11,
+    28,
+    46
+   ]
+  },
+  {
+   "bv": "BV1UKSwYnEUY",
+   "title": "给肉都不换，包菜粉丝炒鸡蛋！做法简单超好吃，味道鲜美贼下饭！",
+   "author": "孩儿他姥姥a",
+   "note": "包菜粉丝炒蛋",
+   "scope": "topic",
+   "duration": 41,
+   "checked": "2026-12-30",
+   "samples": [
+    9,
+    21,
+    35
+   ]
+  }
+ ],
+ "r69": [
+  {
+   "bv": "BV1vW4y1Y7uW",
+   "title": "红烧冬瓜这做法，口感嫩滑，我家一周吃7次，孩子能多吃两碗米饭",
+   "author": "bili_55485315170",
+   "note": "冬瓜切块红烧",
+   "scope": "topic",
+   "duration": 368,
+   "checked": "2026-12-30",
+   "samples": [
+    80,
+    195,
+    315
+   ]
+  },
+  {
+   "bv": "BV1bS4y1k7bk",
+   "title": "红烧冬瓜的家常做法，鲜香入味，一周吃8次都不腻，比吃肉还香",
+   "author": "阿灿美食记",
+   "note": "冬瓜烧制与收汁",
+   "scope": "topic",
+   "duration": 215,
+   "checked": "2026-12-30",
+   "samples": [
+    47,
+    113,
+    184
+   ]
+  }
+ ],
+ "r70": [
+  {
+   "bv": "BV11K411K7a4",
+   "title": "家常清炒花菜做法，口感清脆入味，适合当季",
+   "author": "古月美食",
+   "note": "家常清炒花菜",
+   "scope": "topic",
+   "duration": 153,
+   "checked": "2026-12-30",
+   "samples": [
+    33,
+    81,
+    131
+   ]
+  },
+  {
+   "bv": "BV1SqYk6XEe4",
+   "title": "素炒花菜",
+   "author": "厨房阿甘教做菜",
+   "note": "素炒花菜做法",
+   "scope": "topic",
+   "duration": 100,
+   "checked": "2026-12-30",
+   "samples": [
+    22,
+    53,
+    85
+   ]
+  }
+ ],
+ "r71": [
+  {
+   "bv": "BV1d3YDeVEwL",
+   "title": "嫩玉米快下来了，老褚教你做松仁玉米",
+   "author": "褚厨来了",
+   "note": "鲜玉米配松仁",
+   "scope": "topic",
+   "duration": 109,
+   "checked": "2026-12-30",
+   "samples": [
+    23,
+    57,
+    93
+   ]
+  },
+  {
+   "bv": "BV1qMJ9zLEMM",
+   "title": "松仁玉米的家常做法",
+   "author": "维小饭",
+   "note": "快速家常版",
+   "scope": "topic",
+   "duration": 57,
+   "checked": "2026-12-30",
+   "samples": [
+    12,
+    30,
+    48
+   ]
+  },
+  {
+   "bv": "BV1iE411y7aC",
+   "title": "松仁玉米，用鲜甜细嫩的甜玉米粒，搭配富含油脂的炸松子仁，真香",
+   "author": "小栽君",
+   "note": "另加彩蔬",
+   "scope": "topic",
+   "duration": 406,
+   "checked": "2026-12-30",
+   "samples": [
+    89,
+    215,
+    348
+   ]
+  }
+ ],
+ "r72": [
+  {
+   "bv": "BV1sg411j75K",
+   "title": "这才是辣椒炒茄子的正确做法，简单家常接地气，出锅多吃2碗饭",
+   "author": "大叔小厨房",
+   "note": "另加辣椒",
+   "scope": "topic",
+   "duration": 181,
+   "checked": "2026-12-30",
+   "samples": [
+    39,
+    95,
+    155
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1cQ4y1V75m",
+   "title": "家常小炒茄子，软糯入味，简单好吃又下饭。青椒炒茄子，小炒茄子，简单又好吃…",
+   "author": "大雷蕾的美食日记",
+   "note": "青椒炒茄子版",
+   "scope": "topic",
+   "duration": 84,
+   "checked": "2026-12-30",
+   "samples": [
+    18,
+    44,
+    72
+   ],
+   "variant": true
+  }
+ ],
+ "r73": [
+  {
+   "bv": "BV135411w7C2",
+   "title": "土豆炖茄子，到底先放茄子还是先放土豆？这样做比饭店做的还好吃",
+   "author": "超子美食",
+   "note": "土豆和茄子下锅顺序",
+   "scope": "topic",
+   "duration": 265,
+   "checked": "2026-12-30",
+   "samples": [
+    58,
+    140,
+    228
+   ]
+  },
+  {
+   "bv": "BV1BP4y127if",
+   "title": "东北家常菜土豆炖茄子，这几个炖菜技巧很重要，做对了拌饭更解馋",
+   "author": "老东北美食",
+   "note": "东北炖菜技巧",
+   "scope": "topic",
+   "duration": 440,
+   "checked": "2026-12-30",
+   "samples": [
+    96,
+    233,
+    377
+   ]
+  }
+ ],
+ "r74": [
+  {
+   "bv": "BV175411G7ML",
+   "title": "传承老饭骨二伯的乾隆白菜，做法简单，味道一绝，吃着比肉还香",
+   "author": "老饭骨品牌",
+   "note": "芝麻酱调汁",
+   "scope": "topic",
+   "duration": 153,
+   "checked": "2026-12-30",
+   "samples": [
+    33,
+    80,
+    130
+   ]
+  },
+  {
+   "bv": "BV18o2aB4E9C",
+   "title": "2分钟学会乾隆白菜，清脆爽口，酸甜开胃！",
+   "author": "聚德楼饭庄",
+   "note": "拌白菜和芝麻",
+   "scope": "topic",
+   "duration": 152,
+   "checked": "2026-12-30",
+   "samples": [
+    33,
+    80,
+    130
+   ]
+  }
+ ],
+ "r75": [
+  {
+   "bv": "BV17v4y1L7KA",
+   "title": "凉拌金针菇的做法，开胃解腻，好吃又下饭 (1)",
+   "author": "碧水家振vw47",
+   "note": "金针菇和黄瓜",
+   "scope": "topic",
+   "duration": 118,
+   "checked": "2026-12-30",
+   "samples": [
+    25,
+    62,
+    101
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1jHK8zGEnM",
+   "title": "减脂期嘴馋的姐妹可以试试这个凉拌金针菇，做法简单还解馋",
+   "author": "白里个白Z",
+   "note": "另配黄瓜丝",
+   "scope": "topic",
+   "duration": 32,
+   "checked": "2026-12-30",
+   "samples": [
+    7,
+    16,
+    27
+   ],
+   "variant": true
+  }
+ ],
+ "r76": [
+  {
+   "bv": "BV1u8GdzWEJ9",
+   "title": "油爆醋炒蛋 · 鸡蛋的神仙做法！超下饭！",
+   "author": "何时下厨",
+   "note": "煎蛋后加醋汁",
+   "scope": "topic",
+   "duration": 57,
+   "checked": "2026-12-30",
+   "samples": [
+    12,
+    30,
+    48
+   ]
+  },
+  {
+   "bv": "BV18uNoz3EmG",
+   "title": "自制美食｜一口沦陷的下饭神器 油爆醋炒蛋🍳",
+   "author": "小鹿多吃点",
+   "note": "油爆醋炒蛋版",
+   "scope": "topic",
+   "duration": 46,
+   "checked": "2026-12-30",
+   "samples": [
+    10,
+    24,
+    39
+   ]
+  }
+ ],
+ "r77": [
+  {
+   "bv": "BV1deKBzNE3C",
+   "title": "水油焖生菜，不用煮不用炒，几分钟可以搞定，简单又好吃",
+   "author": "小满妈妈ff",
+   "note": "焖生菜做法",
+   "scope": "topic",
+   "duration": 63,
+   "checked": "2026-12-30",
+   "samples": [
+    13,
+    33,
+    54
+   ]
+  },
+  {
+   "bv": "BV1ozcEzaEPL",
+   "title": "【零失败教程】3分钟水油焖生菜，无油烟比爆炒还嫩",
+   "author": "学味一锅香",
+   "note": "快速水油焖菜",
+   "scope": "topic",
+   "duration": 20,
+   "checked": "2026-12-30",
+   "samples": [
+    4,
+    10,
+    17
+   ]
+  }
+ ],
+ "r78": [
+  {
+   "bv": "BV1vE411k7k4",
+   "title": "上海妈妈教你“上汤娃娃菜”家常做法，鲜美入味，食材丰富！",
+   "author": "上海妈妈私房菜",
+   "note": "炒料再煮娃娃菜",
+   "scope": "topic",
+   "duration": 76,
+   "checked": "2026-12-30",
+   "samples": [
+    16,
+    40,
+    65
+   ]
+  },
+  {
+   "bv": "BV1Wv411g7nM",
+   "title": "无需高汤也鲜美的上汤娃娃菜，大厨分享小窍门，简单实用，方法妙",
+   "author": "豫厨郭振兴",
+   "note": "不用高汤的做法",
+   "scope": "topic",
+   "duration": 130,
+   "checked": "2026-12-30",
+   "samples": [
+    28,
+    68,
+    111
+   ]
+  }
+ ],
+ "r79": [
+  {
+   "bv": "BV13s411P7H3",
+   "title": "大厨做的“炝炒藕丁”不单单是炝炒，还有两个步骤是必不少的",
+   "author": "三德子美食",
+   "note": "炝炒藕丁版",
+   "scope": "topic",
+   "duration": 151,
+   "checked": "2026-12-30",
+   "samples": [
+    33,
+    80,
+    129
+   ]
+  },
+  {
+   "bv": "BV1z6mKBKE5W",
+   "title": "米饭杀手！酸辣藕丁脆爽开胃，连吃 3 碗",
+   "author": "周幺姑家常菜",
+   "note": "酸辣藕丁版",
+   "scope": "topic",
+   "duration": 75,
+   "checked": "2026-12-30",
+   "samples": [
+    16,
+    39,
+    64
+   ]
+  }
+ ],
+ "r80": [
+  {
+   "bv": "BV1hP4y1V7ya",
+   "title": "这才是“红烧鸡翅”的正宗做法，大厨详细讲解，还没看完我就饿了",
+   "author": "超子美食",
+   "note": "红烧鸡翅做法",
+   "scope": "topic",
+   "duration": 172,
+   "checked": "2026-12-30",
+   "samples": [
+    37,
+    91,
+    147
+   ]
+  },
+  {
+   "bv": "BV1KN411w7Fk",
+   "title": "鸡你太美！红烧鸡翅全流程攻略！鸡不醉人人自醉——82年的西凤搞里头！",
+   "author": "钱秘书",
+   "note": "鸡翅全流程详解",
+   "scope": "topic",
+   "duration": 717,
+   "checked": "2026-12-30",
+   "samples": [
+    157,
+    380,
+    615
+   ]
+  }
+ ],
+ "r81": [
+  {
+   "bv": "BV1yQ4y1y7jR",
+   "title": "用烤箱做烤鸡腿，奥尔良烤鸡腿在家就能做，烤鸡边腿的详细做法",
+   "author": "K爸爱做饭",
+   "note": "烤箱腌烤",
+   "scope": "topic",
+   "duration": 157,
+   "checked": "2026-12-30",
+   "samples": [
+    34,
+    83,
+    134
+   ]
+  },
+  {
+   "bv": "BV1Bq4y1D7GK",
+   "title": "大厨教你奥尔良烤鸡腿的详细做法，做法简单在家轻松做，比外面买的更好吃",
+   "author": "BEve95",
+   "note": "奥尔良腌料与烤制",
+   "scope": "topic",
+   "duration": 186,
+   "checked": "2026-12-30",
+   "samples": [
+    40,
+    98,
+    159
+   ]
+  }
+ ],
+ "r82": [
+  {
+   "bv": "BV1jKoaBZEuF",
+   "title": "牛肉做法里孜然牛肉应该算的上下酒又下饭的",
+   "author": "黄掌勺",
+   "note": "炒锅孜然牛肉",
+   "scope": "topic",
+   "duration": 63,
+   "checked": "2026-12-30",
+   "samples": [
+    13,
+    33,
+    54
+   ]
+  },
+  {
+   "bv": "BV1Jg1RBPEuP",
+   "title": "巨好吃的孜然牛肉，空气炸锅就可以做",
+   "author": "泡泡侠X",
+   "note": "空气炸锅版",
+   "scope": "topic",
+   "duration": 77,
+   "checked": "2026-12-30",
+   "samples": [
+    16,
+    40,
+    66
+   ],
+   "variant": true
+  }
+ ],
+ "r83": [
+  {
+   "bv": "BV1u4411b77Z",
+   "title": "湘菜大厨免费分享老姜炒鸡家庭做法",
+   "author": "黄掌勺",
+   "note": "湘菜老姜炒鸡",
+   "scope": "topic",
+   "duration": 57,
+   "checked": "2026-12-30",
+   "samples": [
+    12,
+    30,
+    48
+   ]
+  },
+  {
+   "bv": "BV15W4y1x7bp",
+   "title": "厨师教你老姜炒鸡的家常菜做法，讲解详细，鲜嫩不柴下酒又下饭",
+   "author": "老杨做菜",
+   "note": "老姜配辣椒",
+   "scope": "topic",
+   "duration": 142,
+   "checked": "2026-12-30",
+   "samples": [
+    31,
+    75,
+    121
+   ]
+  }
+ ],
+ "r84": [
+  {
+   "bv": "BV1VP4y1v7ss",
+   "title": "这才是糖醋排骨简单又好吃的做法，教你糖和醋的黄金比例，太解馋了",
+   "author": "a家常的味道",
+   "note": "糖醋汁与收汁",
+   "scope": "topic",
+   "duration": 349,
+   "checked": "2026-12-30",
+   "samples": [
+    76,
+    184,
+    299
+   ]
+  },
+  {
+   "bv": "BV1zZtZe4ERt",
+   "title": "隋卞一做 · 糖醋排骨！特厨做法！",
+   "author": "特厨做饭_",
+   "note": "特厨示范",
+   "scope": "topic",
+   "duration": 237,
+   "checked": "2026-12-30",
+   "samples": [
+    52,
+    125,
+    203
+   ]
+  }
+ ],
+ "r85": [
+  {
+   "bv": "BV1Wsem6cExe",
+   "title": "土豆炖排骨保姆级教程",
+   "author": "大庆是个厨",
+   "note": "土豆排骨炖法",
+   "scope": "topic",
+   "duration": 324,
+   "checked": "2026-12-30",
+   "samples": [
+    71,
+    171,
+    277
+   ]
+  },
+  {
+   "bv": "BV1cx411k7xZ",
+   "title": "简单美味的土豆炖排骨，香到骨子里！",
+   "author": "迷迭香美食",
+   "note": "焖炖排骨配土豆",
+   "scope": "topic",
+   "duration": 167,
+   "checked": "2026-12-30",
+   "samples": [
+    36,
+    88,
+    143
+   ]
+  }
+ ],
+ "r86": [
+  {
+   "bv": "BV1nxe16QEZm",
+   "title": "今天吃香煎五花肉，用家庭常用的几种调料就可以腌制出特别美味的五花肉。",
+   "author": "别动我家锅",
+   "note": "家庭煎五花肉",
+   "scope": "topic",
+   "duration": 60,
+   "checked": "2026-12-30",
+   "samples": [
+    13,
+    31,
+    51
+   ]
+  },
+  {
+   "bv": "BV1hyKo6cEv1",
+   "title": "全程一滴油不加，清水慢煎五花肉，逼出多余油脂，外皮焦脆，里面鲜嫩多汁 ，…",
+   "author": "凤禾13",
+   "note": "清水慢煎逼油",
+   "scope": "topic",
+   "duration": 73,
+   "checked": "2026-12-30",
+   "samples": [
+    16,
+    38,
+    62
+   ]
+  }
+ ],
+ "r87": [
+  {
+   "bv": "BV1ixd1BtEVy",
+   "title": "不会浆肉？出汤？饭店级别辣椒炒肉保姆级教程｜从选材到浆肉，全厨房知识点拆…",
+   "author": "DIR史提芬周",
+   "note": "选肉与上浆",
+   "scope": "topic",
+   "duration": 589,
+   "checked": "2026-12-30",
+   "samples": [
+    129,
+    312,
+    505
+   ]
+  },
+  {
+   "bv": "BV18J411q7fY",
+   "title": "五花肉的简单家常做法辣椒炒肉 简单又美味",
+   "author": "铁锅炖兄弟",
+   "note": "五花肉炒辣椒",
+   "scope": "topic",
+   "duration": 141,
+   "checked": "2026-12-30",
+   "samples": [
+    31,
+    74,
+    120
+   ]
+  }
+ ],
+ "r88": [
+  {
+   "bv": "BV17SHC65EQM",
+   "title": "【青椒土豆炒肉】土豆真的很万能",
+   "author": "笋干肉丝浇头面",
+   "note": "土豆切丁版",
+   "scope": "topic",
+   "duration": 120,
+   "checked": "2026-12-30",
+   "samples": [
+    26,
+    63,
+    102
+   ]
+  },
+  {
+   "bv": "BV1Mnd2BDEoJ",
+   "title": "【下饭神菜青椒土豆片炒肉！如何做到锅气十足】",
+   "author": "村驴",
+   "note": "土豆切片版",
+   "scope": "topic",
+   "duration": 150,
+   "checked": "2026-12-30",
+   "samples": [
+    33,
+    79,
+    128
+   ]
+  }
+ ],
+ "r89": [
+  {
+   "bv": "BV1qYftYcEXu",
+   "title": "厨师长教你香干炒肉丝的家常做法，步骤详细，鲜香滑嫩下酒又下饭",
+   "author": "留意美食",
+   "note": "青椒香干肉丝",
+   "scope": "topic",
+   "duration": 331,
+   "checked": "2026-12-30",
+   "samples": [
+    72,
+    175,
+    283
+   ]
+  },
+  {
+   "bv": "BV1gf421Q7TF",
+   "title": "辣椒肉丝炒香干这做法，至少三碗饭，实用又简单",
+   "author": "自由骆驼的厨房",
+   "note": "另配红椒",
+   "scope": "topic",
+   "duration": 198,
+   "checked": "2026-12-30",
+   "samples": [
+    43,
+    104,
+    169
+   ]
+  }
+ ],
+ "r90": [
+  {
+   "bv": "BV1z4411V767",
+   "title": "【火哥的菜 黄瓜肉片】传统小炒黄瓜肉片，老师傅几个小技巧，吃起又脆又嫩",
+   "author": "火筵家常",
+   "note": "黄瓜肉片小炒",
+   "scope": "topic",
+   "duration": 300,
+   "checked": "2026-12-30",
+   "samples": [
+    66,
+    159,
+    257
+   ]
+  },
+  {
+   "bv": "BV1uX4y1r7Pw",
+   "title": "饭店的黄瓜炒肉为什么那么好吃？原来技巧在视频，看大厨如何做的",
+   "author": "家宴美食厨房",
+   "note": "黄瓜与肉片炒制",
+   "scope": "topic",
+   "duration": 157,
+   "checked": "2026-12-30",
+   "samples": [
+    34,
+    83,
+    134
+   ]
+  }
+ ],
+ "r91": [
+  {
+   "bv": "BV1NeBrBREoe",
+   "title": "陈妍希Ⅰ从小吃到大的『台式卤肉饭』教程来啦！",
+   "author": "下班了来歇会",
+   "note": "台式卤肉做法",
+   "scope": "topic",
+   "duration": 175,
+   "checked": "2026-12-30",
+   "samples": [
+    38,
+    92,
+    150
+   ]
+  },
+  {
+   "bv": "BV1nyx16cEVB",
+   "title": "看着都流口水的台式卤肉饭，软烂鲜香，家常材料就可以做，快来试试吧",
+   "author": "小安烟火美食记",
+   "note": "卤肉配米饭",
+   "scope": "topic",
+   "duration": 70,
+   "checked": "2026-12-30",
+   "samples": [
+    15,
+    37,
+    60
+   ]
+  }
+ ],
+ "r92": [
+  {
+   "bv": "BV1df4y1g74b",
+   "title": "这个咖喱肥牛饭我可以连吃五天",
+   "author": "菠菜七七",
+   "note": "咖喱肥牛盖饭",
+   "scope": "topic",
+   "duration": 35,
+   "checked": "2026-12-30",
+   "samples": [
+    7,
+    18,
+    30
+   ]
+  },
+  {
+   "bv": "BV1FE411x7oi",
+   "title": "【咖喱肥牛屁屁饭】每吃一份儿咖喱饭，就有一只柴柴失去它的屁屁！",
+   "author": "菓子KASHI",
+   "note": "咖喱配造型米饭",
+   "scope": "topic",
+   "duration": 225,
+   "checked": "2026-12-30",
+   "samples": [
+    49,
+    119,
+    193
+   ]
+  }
+ ],
+ "r93": [
+  {
+   "bv": "BV1zZ421M7Ez",
+   "title": "【果冻般口感的不腻红烧肉】保姆教程，包教包会",
+   "author": "村驴",
+   "note": "炒糖色与炖肉",
+   "scope": "topic",
+   "duration": 140,
+   "checked": "2026-12-30",
+   "samples": [
+    30,
+    74,
+    120
+   ]
+  },
+  {
+   "bv": "BV1wm421L7sc",
+   "title": "大厨教你红烧肉的家常做法，记住关键几步，色泽红润，香而不腻！",
+   "author": "超子美食",
+   "note": "家常红烧五花肉",
+   "scope": "topic",
+   "duration": 178,
+   "checked": "2026-12-30",
+   "samples": [
+    39,
+    94,
+    152
+   ]
+  }
+ ],
+ "r94": [
+  {
+   "bv": "BV1P2C1YHEgJ",
+   "title": "白菜猪肉炖粉条要想好吃，一定要记住这几个诀窍！香味十足，上桌连汤汁都不剩",
+   "author": "董小厨家常菜",
+   "note": "白菜肉片炖粉条",
+   "scope": "topic",
+   "duration": 216,
+   "checked": "2026-12-30",
+   "samples": [
+    47,
+    114,
+    185
+   ]
+  },
+  {
+   "bv": "BV1AC4y1n7WR",
+   "title": "白菜猪肉炖粉条！真的太好吃了",
+   "author": "汪姐家常美食",
+   "note": "家常炖煮版",
+   "scope": "topic",
+   "duration": 82,
+   "checked": "2026-12-30",
+   "samples": [
+    18,
+    43,
+    70
+   ]
+  }
+ ],
+ "r95": [
+  {
+   "bv": "BV1Z6k7YoEwq",
+   "title": "10分钟快手菜！清脆爽口的荷兰豆炒腊肠！！家里腊肠吃不完的一定要试试这个…",
+   "author": "陈猪猪的日常",
+   "note": "荷兰豆配腊肠",
+   "scope": "topic",
+   "duration": 55,
+   "checked": "2026-12-30",
+   "samples": [
+    12,
+    29,
+    47
+   ]
+  },
+  {
+   "bv": "BV1eN4y1B7dH",
+   "title": "脆爽的荷兰豆搭配麻辣味的腊肠，简单又快手的荷兰豆炒腊肠太好吃了！",
+   "author": "南嘉JL",
+   "note": "麻辣腊肠版",
+   "scope": "topic",
+   "duration": 69,
+   "checked": "2026-12-30",
+   "samples": [
+    15,
+    36,
+    59
+   ]
+  }
+ ],
+ "r96": [
+  {
+   "bv": "BV1CY411A7Fz",
+   "title": "蒜苔炒肉丝的做法，蒜苔脆嫩，肉丝嫩滑，在家做出饭店味",
+   "author": "当和美食",
+   "note": "蒜苔肉丝快炒",
+   "scope": "topic",
+   "duration": 101,
+   "checked": "2026-12-30",
+   "samples": [
+    22,
+    53,
+    86
+   ]
+  },
+  {
+   "bv": "BV1Ak4y1e7NH",
+   "title": "蒜苔炒肉丝怎么做滑嫩不发柴？上浆很关键，郭大厨教你地道家常味",
+   "author": "豫厨郭振兴",
+   "note": "肉丝上浆技巧",
+   "scope": "topic",
+   "duration": 106,
+   "checked": "2026-12-30",
+   "samples": [
+    23,
+    56,
+    90
+   ]
+  }
+ ],
+ "r97": [
+  {
+   "bv": "BV12e411x7A3",
+   "title": "“香菇滑鸡”的家常做法，嫩滑多汁有窍门，做法简单易上手",
+   "author": "我是陈进华",
+   "note": "蒸制滑鸡版",
+   "scope": "topic",
+   "duration": 128,
+   "checked": "2026-12-30",
+   "samples": [
+    28,
+    67,
+    109
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1n341117u6",
+   "title": "香菇滑鸡的秘诀",
+   "author": "张曦福",
+   "note": "香菇鸡块做法",
+   "scope": "topic",
+   "duration": 245,
+   "checked": "2026-12-30",
+   "samples": [
+    53,
+    129,
+    209
+   ]
+  }
+ ],
+ "r98": [
+  {
+   "bv": "BV1JD421V7tV",
+   "title": "减脂期一定要试试这个葱烧鸡腿，焦香入味，营养又美味，做法简单方便，绝对是…",
+   "author": "二婶儿教做菜",
+   "note": "葱香鸡腿做法",
+   "scope": "topic",
+   "duration": 86,
+   "checked": "2026-12-30",
+   "samples": [
+    18,
+    45,
+    73
+   ]
+  },
+  {
+   "bv": "BV1tGah67EXC",
+   "title": "大人小孩都爱吃！超简单零失败的葱烧鸡腿详细教程",
+   "author": "胖辉不爱喝酒",
+   "note": "鸡腿排煎烧",
+   "scope": "topic",
+   "duration": 238,
+   "checked": "2026-12-30",
+   "samples": [
+    52,
+    126,
+    204
+   ]
+  }
+ ],
+ "r99": [
+  {
+   "bv": "BV16dwheXER4",
+   "title": "教程丨厨者王波•认真做菜 传统油焖大虾（家庭版）简单的辅料！一个碗汁全搞…",
+   "author": "厨者王波",
+   "note": "传统油焖大虾",
+   "scope": "topic",
+   "duration": 279,
+   "checked": "2026-12-30",
+   "samples": [
+    61,
+    147,
+    239
+   ]
+  },
+  {
+   "bv": "BV16ZfYYJETT",
+   "title": "年夜饭压轴菜油焖大虾，教会你家常做法，好吃到舔手指，壳都不剩",
+   "author": "老东北美食",
+   "note": "家常油焖方法",
+   "scope": "topic",
+   "duration": 354,
+   "checked": "2026-12-30",
+   "samples": [
+    77,
+    187,
+    303
+   ]
+  }
+ ],
+ "r100": [
+  {
+   "bv": "BV1zKm3YsEyP",
+   "title": "原来饭店的蒜蓉蒸虾这么简单啊！",
+   "author": "传承湘菜范智伟",
+   "note": "蒜蓉蒸虾",
+   "scope": "topic",
+   "duration": 65,
+   "checked": "2026-12-30",
+   "samples": [
+    14,
+    34,
+    55
+   ]
+  },
+  {
+   "bv": "BV1Dz411b7LD",
+   "title": "蒜蓉蒸虾改刀摆盘很关键，大厨详细教学，这样蒸出来味道鲜香入味",
+   "author": "美食圈哥",
+   "note": "开背摆盘配粉丝",
+   "scope": "topic",
+   "duration": 132,
+   "checked": "2026-12-30",
+   "samples": [
+    29,
+    69,
+    113
+   ],
+   "variant": true
+  }
+ ],
+ "r101": [
+  {
+   "bv": "BV1nXSszmEhg",
+   "title": "在家就能复刻西餐厅口味！超简单的蒜香黄油虾！好吃到舔手指啊",
+   "author": "豆芽仔干饭日记",
+   "note": "蒜香黄油调味",
+   "scope": "topic",
+   "duration": 45,
+   "checked": "2026-12-30",
+   "samples": [
+    9,
+    23,
+    38
+   ]
+  },
+  {
+   "bv": "BV1ME6NYqEHG",
+   "title": "蒜香黄油虾！一口一个，好吃到嗦手指",
+   "author": "kikibonbon",
+   "note": "黄油蒜香煎虾",
+   "scope": "topic",
+   "duration": 48,
+   "checked": "2026-12-30",
+   "samples": [
+    10,
+    25,
+    41
+   ]
+  }
+ ],
+ "r102": [
+  {
+   "bv": "BV11S421X7G9",
+   "title": "【今天吃什么】黄油干煎大虾",
+   "author": "莓莓的美食日常",
+   "note": "黄油干煎大虾",
+   "scope": "topic",
+   "duration": 39,
+   "checked": "2026-12-30",
+   "samples": [
+    8,
+    20,
+    33
+   ]
+  },
+  {
+   "bv": "BV1L4PFeFExh",
+   "title": "黄油胡椒虾 · 轻松上手、美味满分！",
+   "author": "何时下厨",
+   "note": "黄油胡椒虾",
+   "scope": "topic",
+   "duration": 81,
+   "checked": "2026-12-30",
+   "samples": [
+    17,
+    42,
+    69
+   ]
+  }
+ ],
+ "r103": [
+  {
+   "bv": "BV1nyN9zDE1H",
+   "title": "每天分享一道家常菜（红烧鲫鱼）",
+   "author": "独立美食博主",
+   "note": "红烧鲫鱼快览",
+   "scope": "topic",
+   "duration": 36,
+   "checked": "2026-12-30",
+   "samples": [
+    7,
+    19,
+    30
+   ]
+  },
+  {
+   "bv": "BV1Yt4y1M7Qi",
+   "title": "这么一道普通的家常菜红烧鲫鱼，出自76岁国宝级国宴大厨之手有啥不同",
+   "author": "老隐记",
+   "note": "家常红烧鲫鱼详解",
+   "scope": "topic",
+   "duration": 623,
+   "checked": "2026-12-30",
+   "samples": [
+    137,
+    330,
+    534
+   ]
+  }
+ ],
+ "r104": [
+  {
+   "bv": "BV1ua411s72x",
+   "title": "红烧鳊鱼加上豆腐 绝啦！！",
+   "author": "房纠纠",
+   "note": "红烧鳊鱼加豆腐",
+   "scope": "topic",
+   "duration": 49,
+   "checked": "2026-12-30",
+   "samples": [
+    10,
+    25,
+    42
+   ]
+  },
+  {
+   "bv": "BV1QuAee1EVw",
+   "title": "今日食谱，武昌鱼炖豆腐",
+   "author": "阿龙的菜比话多",
+   "note": "武昌鱼炖豆腐",
+   "scope": "topic",
+   "duration": 107,
+   "checked": "2026-12-30",
+   "samples": [
+    23,
+    56,
+    91
+   ]
+  }
+ ],
+ "r105": [
+  {
+   "bv": "BV171eMzWEGh",
+   "title": "水煮玉米不能直接加水煮，大厨教我不外传绝招，软糯香甜巨好吃",
+   "author": "魔力娟美食",
+   "note": "留皮煮玉米",
+   "scope": "topic",
+   "duration": 713,
+   "checked": "2026-12-30",
+   "samples": [
+    156,
+    377,
+    611
+   ]
+  },
+  {
+   "bv": "BV1SeMQ6JEY5",
+   "title": "水煮玉米，只用清水就错了，奶奶教我一招，个个都软糯香甜超好吃",
+   "author": "小鱼爱美食2",
+   "note": "煮制与调味",
+   "scope": "topic",
+   "duration": 354,
+   "checked": "2026-12-30",
+   "samples": [
+    77,
+    187,
+    303
+   ]
+  }
+ ],
+ "r106": [
+  {
+   "bv": "BV1f9Y66PEHJ",
+   "title": "牛奶燕麦粥的简单做法｜2种食材，10分钟浸泡，早餐营养又美味🥣",
+   "author": "拉傑什裡",
+   "note": "牛奶燕麦煮法",
+   "scope": "topic",
+   "duration": 160,
+   "checked": "2026-12-30",
+   "samples": [
+    35,
+    84,
+    137
+   ]
+  },
+  {
+   "bv": "BV1FD4y1q7ch",
+   "title": "早餐自己在家煮的牛奶燕麦粥，软糯香浓，好喝又健康，减脂早餐首选",
+   "author": "桔子北琪",
+   "note": "另配水果",
+   "scope": "topic",
+   "duration": 76,
+   "checked": "2026-12-30",
+   "samples": [
+    16,
+    40,
+    65
+   ],
+   "variant": true
+  }
+ ],
+ "r107": [
+  {
+   "bv": "BV1CXDAB3Er8",
+   "title": "每天早起两分钟就能做的燕麦鸡蛋饼",
+   "author": "艳姐家常菜分享",
+   "note": "摊燕麦蛋饼",
+   "scope": "topic",
+   "duration": 190,
+   "checked": "2026-12-30",
+   "samples": [
+    41,
+    100,
+    163
+   ]
+  },
+  {
+   "bv": "BV1zzfyB6EEA",
+   "title": "早餐好吃方便的燕麦片鸡蛋饼",
+   "author": "七哥教做菜",
+   "note": "燕麦片和蛋液调糊",
+   "scope": "topic",
+   "duration": 122,
+   "checked": "2026-12-30",
+   "samples": [
+    26,
+    64,
+    104
+   ]
+  }
+ ],
+ "r108": [
+  {
+   "bv": "BV1n7411m7yF",
+   "title": "〈零失败〉完美美式炒蛋",
+   "author": "molalacook",
+   "note": "锅中推炒蛋液",
+   "scope": "topic",
+   "duration": 163,
+   "checked": "2026-12-30",
+   "samples": [
+    35,
+    85,
+    138
+   ]
+  },
+  {
+   "bv": "BV1kx411k7eg",
+   "title": "【中文字幕】如何做出完美美式炒蛋？│Jamie Oliver (yout…",
+   "author": "凌茵",
+   "note": "美式炒蛋中文字幕",
+   "scope": "topic",
+   "duration": 64,
+   "checked": "2026-12-30",
+   "samples": [
+    14,
+    33,
+    54
+   ]
+  },
+  {
+   "bv": "BV1UE411S7uz",
+   "title": "三分钟学做高逼格brunch不是梦！零失败美式炒蛋手把手教学。完美嫩滑快…",
+   "author": "叶小强强强",
+   "note": "另配吐司",
+   "scope": "topic",
+   "duration": 93,
+   "checked": "2026-12-30",
+   "samples": [
+    20,
+    49,
+    79
+   ],
+   "variant": true
+  }
+ ],
+ "r109": [
+  {
+   "bv": "BV1t24y1C7VD",
+   "title": "鸡蛋三明治的做法，日本便利店三明治不动的C位。",
+   "author": "镰仓胖厨娘RakuKitchen",
+   "note": "熟蛋捣碎拌馅",
+   "scope": "topic",
+   "duration": 268,
+   "checked": "2026-12-30",
+   "samples": [
+    58,
+    142,
+    229
+   ]
+  },
+  {
+   "bv": "BV1ux411s7Y8",
+   "title": "【Umi's Cooking】教你做早餐 鸡蛋三明治~",
+   "author": "啊芷爱吃呀",
+   "note": "鸡蛋沙拉夹吐司",
+   "scope": "topic",
+   "duration": 227,
+   "checked": "2026-12-30",
+   "samples": [
+    50,
+    120,
+    195
+   ]
+  }
+ ],
+ "r110": [
+  {
+   "bv": "BV1YF411o7Ay",
+   "title": "桂圆红枣血糯米粥",
+   "author": "全季厨房美食",
+   "note": "改用血糯米",
+   "scope": "topic",
+   "duration": 84,
+   "checked": "2026-12-30",
+   "samples": [
+    18,
+    44,
+    72
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1DK41157hg",
+   "title": "一碗红枣桂圆枸杞粥的诞生",
+   "author": "mingisty",
+   "note": "另加枸杞",
+   "scope": "topic",
+   "duration": 32,
+   "checked": "2026-12-30",
+   "samples": [
+    7,
+    16,
+    27
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1aE411E7Y5",
+   "title": "一学就会的桂圆莲子红枣粥，营养美味，不好吃你来找我给你亲自做！",
+   "author": "老郭的向往生活",
+   "note": "另加莲子",
+   "scope": "topic",
+   "duration": 92,
+   "checked": "2026-12-30",
+   "samples": [
+    20,
+    48,
+    78
+   ],
+   "variant": true
+  }
+ ],
+ "r111": [
+  {
+   "bv": "BV1wE411k7FC",
+   "title": "喝了20多年小米粥，才知道正确的煮法，难怪之前熬不出米油还不香",
+   "author": "傻姐美食",
+   "note": "小米熬粥技巧",
+   "scope": "topic",
+   "duration": 191,
+   "checked": "2026-12-30",
+   "samples": [
+    42,
+    101,
+    163
+   ]
+  },
+  {
+   "bv": "BV1kfpjz4Enk",
+   "title": "这是我最喜欢吃的小米粥做法",
+   "author": "天天相见厨房",
+   "note": "另加南瓜和肉末",
+   "scope": "topic",
+   "duration": 352,
+   "checked": "2026-12-30",
+   "samples": [
+    77,
+    186,
+    302
+   ],
+   "variant": true
+  }
+ ],
+ "r112": [
+  {
+   "bv": "BV17i4y1f76f",
+   "title": "饭店的萝卜丝汤为啥那么好喝？技巧都在这里，学会了你也是大厨",
+   "author": "马小坏美食",
+   "note": "虾皮萝卜丝汤",
+   "scope": "topic",
+   "duration": 164,
+   "checked": "2026-12-30",
+   "samples": [
+    114,
+    121,
+    134
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1hLW76bEAr",
+   "title": "萝卜丝汤教程",
+   "author": "侯大厨不炒菜",
+   "note": "另加煎蛋和豆腐",
+   "scope": "topic",
+   "duration": 117,
+   "checked": "2026-12-30",
+   "samples": [
+    25,
+    62,
+    100
+   ],
+   "variant": true
+  }
+ ],
+ "r113": [
+  {
+   "bv": "BV1PQ4y1a7wN",
+   "title": "西红柿鸡蛋汤家常的做法！",
+   "author": "爱做饭的小李子",
+   "note": "家常蛋花汤",
+   "scope": "topic",
+   "duration": 62,
+   "checked": "2026-12-30",
+   "samples": [
+    13,
+    32,
+    53
+   ]
+  },
+  {
+   "bv": "BV1TnRNYTEDK",
+   "title": "西红柿鸡蛋汤",
+   "author": "家味美食",
+   "note": "番茄切丁煮汤",
+   "scope": "topic",
+   "duration": 67,
+   "checked": "2026-12-30",
+   "samples": [
+    14,
+    35,
+    57
+   ]
+  }
+ ],
+ "r114": [
+  {
+   "bv": "BV1Ja4y177vv",
+   "title": "1把金针菇，1颗鸡蛋，2分钟教你做营养汤，做法简单又健康",
+   "author": "大叔家常菜",
+   "note": "鸡蛋版，非菠菜汤底",
+   "scope": "topic",
+   "duration": 138,
+   "checked": "2026-12-30",
+   "samples": [
+    30,
+    73,
+    118
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1EY4y1w7qf",
+   "title": "番茄金针菇汤这样做太好喝了。",
+   "author": "阿毅家常菜",
+   "note": "改用番茄煮汤",
+   "scope": "topic",
+   "duration": 80,
+   "checked": "2026-12-30",
+   "samples": [
+    17,
+    42,
+    68
+   ],
+   "variant": true
+  }
+ ],
+ "r115": [
+  {
+   "bv": "BV1U14y1D7Aq",
+   "title": "在家炖排骨玉米山药汤，教你关键一步，营养丰富，汤鲜味美还无腥味",
+   "author": "阿灿美食记",
+   "note": "山药玉米和排骨",
+   "scope": "topic",
+   "duration": 293,
+   "checked": "2026-12-30",
+   "samples": [
+    64,
+    155,
+    251
+   ]
+  },
+  {
+   "bv": "BV1tZ421T7ZP",
+   "title": "山药玉米排骨汤这个做法，清淡不油腻营养更健康，味道鲜美就是香",
+   "author": "冀哥糖糖记录",
+   "note": "家常清炖做法",
+   "scope": "topic",
+   "duration": 86,
+   "checked": "2026-12-30",
+   "samples": [
+    18,
+    45,
+    73
+   ]
+  }
+ ],
+ "r116": [
+  {
+   "bv": "BV17VJd66E2J",
+   "title": "中餐厅同款黄瓜皮蛋汤",
+   "author": "徐老师的关门弟子",
+   "note": "中餐厅同款做法",
+   "scope": "topic",
+   "duration": 122,
+   "checked": "2026-12-30",
+   "samples": [
+    26,
+    64,
+    104
+   ]
+  },
+  {
+   "bv": "BV1fZLh6ZE83",
+   "title": "黄瓜皮蛋汤",
+   "author": "邪修美食",
+   "note": "皮蛋煎后煮汤",
+   "scope": "topic",
+   "duration": 36,
+   "checked": "2026-12-30",
+   "samples": [
+    7,
+    19,
+    30
+   ]
+  }
+ ],
+ "r117": [
+  {
+   "bv": "BV17P411t7dd",
+   "title": "家常菜香菇韭菜蛋花汤，酸爽开胃，香菇鲜嫩蛋花滑嫩",
+   "author": "小志的夏天w-",
+   "note": "香菇汤加韭菜蛋花",
+   "scope": "topic",
+   "duration": 143,
+   "checked": "2026-12-30",
+   "samples": [
+    31,
+    96,
+    122
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1oE411N7Yk",
+   "title": "香菇蛋花汤的做法",
+   "author": "小慢美食",
+   "note": "香菇片配蛋花",
+   "scope": "topic",
+   "duration": 174,
+   "checked": "2026-12-30",
+   "samples": [
+    38,
+    92,
+    149
+   ],
+   "variant": true
+  }
+ ],
+ "r118": [
+  {
+   "bv": "BV1j44y1875Z",
+   "title": "日本人教你怎么做日式咖喱饭",
+   "author": "THU龍老師",
+   "note": "日式咖喱饭",
+   "scope": "topic",
+   "duration": 340,
+   "checked": "2026-12-30",
+   "samples": [
+    74,
+    180,
+    291
+   ]
+  },
+  {
+   "bv": "BV1Ss411B7Ki",
+   "title": "秘制日式咖喱饭【绵羊料理】",
+   "author": "绵羊料理",
+   "note": "咖喱块和配菜",
+   "scope": "topic",
+   "duration": 232,
+   "checked": "2026-12-30",
+   "samples": [
+    51,
+    123,
+    199
+   ]
+  }
+ ],
+ "r119": [
+  {
+   "bv": "BV1UM4y1u7Wa",
+   "title": "完爆吉野家的日式肥牛饭！在家只要10分钟就能做好～",
+   "author": "阿啾的小厨房",
+   "note": "日式肥牛盖饭",
+   "scope": "topic",
+   "duration": 63,
+   "checked": "2026-12-30",
+   "samples": [
+    13,
+    33,
+    54
+   ]
+  },
+  {
+   "bv": "BV1Kh411Z7Jz",
+   "title": "超简单日式牛丼饭的做法！ 【吉野家牛丼】",
+   "author": "Yunaty日本語",
+   "note": "吉野家风味",
+   "scope": "topic",
+   "duration": 484,
+   "checked": "2026-12-30",
+   "samples": [
+    106,
+    255,
+    414
+   ]
+  }
+ ],
+ "r120": [
+  {
+   "bv": "BV1rTwBezEHq",
+   "title": "厨师长教你炒方便面的家常做法，步骤详细，鲜香筋道下酒又下饭",
+   "author": "留意美食",
+   "note": "炒方便面示范",
+   "scope": "topic",
+   "duration": 394,
+   "checked": "2026-12-30",
+   "samples": [
+    86,
+    208,
+    338
+   ]
+  },
+  {
+   "bv": "BV1Ps411H74m",
+   "title": "干的方便面直接下锅炒？两分钟学会一道色香味俱全的炒方便面",
+   "author": "我是空菜",
+   "note": "家常配菜版",
+   "scope": "topic",
+   "duration": 135,
+   "checked": "2026-12-30",
+   "samples": [
+    29,
+    71,
+    115
+   ]
+  }
+ ],
+ "r121": [
+  {
+   "bv": "BV1NnzNBQE1F",
+   "title": "厨师长老吃家认证，简简单单照烧鸡腿饭做法，偷吃同款菜单",
+   "author": "张森的下班料理",
+   "note": "煎鸡腿和调汁",
+   "scope": "topic",
+   "duration": 784,
+   "checked": "2026-12-30",
+   "samples": [
+    172,
+    415,
+    672
+   ]
+  },
+  {
+   "bv": "BV1eT4y1o7Yv",
+   "title": "【保姆级教程】如何做出超越吉野家的照烧鸡腿饭？",
+   "author": "简简厨房",
+   "note": "照烧鸡腿饭详解",
+   "scope": "topic",
+   "duration": 674,
+   "checked": "2026-12-30",
+   "samples": [
+    148,
+    357,
+    578
+   ]
+  }
+ ],
+ "r122": [
+  {
+   "bv": "BV1rE41127cq",
+   "title": "电饭煲蒸米饭，如何颗粒分明味道香？学会这几招，比饭店还好吃",
+   "author": "傻姐美食",
+   "note": "淘米与水量",
+   "scope": "topic",
+   "duration": 169,
+   "checked": "2026-12-30",
+   "samples": [
+    37,
+    89,
+    145
+   ]
+  },
+  {
+   "bv": "BV1k1TVzyEur",
+   "title": "如何用电饭煲蒸好饭",
+   "author": "不误的正业",
+   "note": "电饭煲蒸饭",
+   "scope": "topic",
+   "duration": 66,
+   "checked": "2026-12-30",
+   "samples": [
+    14,
+    34,
+    56
+   ]
+  }
+ ],
+ "r123": [
+  {
+   "bv": "BV1qo4Wz1EAb",
+   "title": "周六早餐，简单快速版老干妈拌面条！",
+   "author": "夏妈厨房Bili",
+   "note": "另搭配煎蛋",
+   "scope": "topic",
+   "duration": 106,
+   "checked": "2026-12-30",
+   "samples": [
+    23,
+    56,
+    90
+   ]
+  },
+  {
+   "bv": "BV1CK4y1g7EY",
+   "title": "拌多少都不够吃！夏天一定要试试老干妈拌面，胃口大开真的绝了～",
+   "author": "瑶姐的小厨房",
+   "note": "老干妈拌面做法",
+   "scope": "topic",
+   "duration": 112,
+   "checked": "2026-12-30",
+   "samples": [
+    24,
+    59,
+    96
+   ]
+  }
+ ],
+ "r124": [
+  {
+   "bv": "BV1Ka4y1j7Gr",
+   "title": "懒人版芝麻油蚝油酱油拌面",
+   "author": "胖胖柚子脸",
+   "note": "芝麻油配蚝油酱油",
+   "scope": "topic",
+   "duration": 131,
+   "checked": "2026-12-30",
+   "samples": [
+    28,
+    69,
+    112
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1ir4y117rd",
+   "title": "【麻油乾拌麵】寒流來襲的簡單料理",
+   "author": "爱美食的小安安",
+   "note": "转到麻油拌面线片段",
+   "scope": "topic",
+   "duration": 235,
+   "checked": "2026-12-30",
+   "samples": [
+    163,
+    183,
+    211
+   ],
+   "start": 163,
+   "variant": true
+  }
+ ],
+ "r125": [
+  {
+   "bv": "BV1ymJG6tEjz",
+   "title": "烤面包片时间测评来咯",
+   "author": "老实蛋本蛋",
+   "note": "烤面包片时间对比",
+   "scope": "topic",
+   "duration": 42,
+   "checked": "2026-12-30",
+   "samples": [
+    9,
+    22,
+    36
+   ]
+  },
+  {
+   "bv": "BV1Zwu76TEA7",
+   "title": "比烤吐司机的还好吃？空气炸锅的惊喜妙用",
+   "author": "阿豪吃啥",
+   "note": "吐司片烘烤示范",
+   "scope": "topic",
+   "duration": 69,
+   "checked": "2026-12-30",
+   "samples": [
+    15,
+    36,
+    59
+   ]
+  }
+ ],
+ "r126": [
+  {
+   "bv": "BV12L4y147wW",
+   "title": "迷你烤箱【烤蛋挞】［小烤箱003］（˃̣̣̥᷄⌓˂̣̣̥᷅有一个蛋挞烤焦了）",
+   "author": "做东西好麻烦呀",
+   "note": "迷你烤箱版",
+   "scope": "topic",
+   "duration": 152,
+   "checked": "2026-12-30",
+   "samples": [
+    33,
+    80,
+    130
+   ]
+  },
+  {
+   "bv": "BV1MRsH6GEvu",
+   "title": "这才是烤蛋挞的正确做法！！还有这样储存蛋挞液简直是神来的！！",
+   "author": "房纠纠",
+   "note": "入炉和蛋挞液保存",
+   "scope": "topic",
+   "duration": 46,
+   "checked": "2026-12-30",
+   "samples": [
+    10,
+    24,
+    39
+   ]
+  }
+ ],
+ "r127": [
+  {
+   "bv": "BV1WVjE6NEQJ",
+   "title": "炒一锅，雪花酥!沉浸式超长系列完整版，",
+   "author": "可可家雪花酥",
+   "note": "炒糖和整形制作",
+   "scope": "topic",
+   "duration": 143,
+   "checked": "2026-12-30",
+   "samples": [
+    31,
+    75,
+    122
+   ]
+  },
+  {
+   "bv": "BV1sWsxzFEzz",
+   "title": "疯狂邪修做雪花酥！是哪个宝要的厚乳蔓越莓坚果！今天听你们的不配音！纯沉浸…",
+   "author": "涵涵雪花酥吃酥看简介",
+   "note": "蔓越莓坚果版",
+   "scope": "topic",
+   "duration": 120,
+   "checked": "2026-12-30",
+   "samples": [
+    26,
+    63,
+    102
+   ]
+  }
+ ],
+ "r128": [
+  {
+   "bv": "BV1VWwxzSE9r",
+   "title": "蜜雪冰城的柠檬水居然是！！！这样做的！",
+   "author": "蜜雪在逃打工人",
+   "note": "饮品店柠檬水",
+   "scope": "topic",
+   "duration": 116,
+   "checked": "2026-12-30",
+   "samples": [
+    25,
+    61,
+    99
+   ]
+  },
+  {
+   "bv": "BV1X3dmYKEKc",
+   "title": "夏天摆摊爆款！柠檬水万能公式，2块钱成本月入过万！",
+   "author": "上班族的便当",
+   "note": "柠檬水调制",
+   "scope": "topic",
+   "duration": 342,
+   "checked": "2026-12-30",
+   "samples": [
+    75,
+    181,
+    293
+   ]
+  }
+ ],
+ "r129": [
+  {
+   "bv": "BV1qU4y137H8",
+   "title": "不爱西米的杨枝甘露 · 如何实现茶饮自由",
+   "author": "大吉Dun",
+   "note": "无西米版，配料不同",
+   "scope": "topic",
+   "duration": 65,
+   "checked": "2026-12-30",
+   "samples": [
+    14,
+    34,
+    55
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1ga411M7cC",
+   "title": "简单好操作！家庭版杨枝甘露，轻松拿捏～",
+   "author": "杨吨吨喝点啥",
+   "note": "家庭版，未见奇亚籽",
+   "scope": "topic",
+   "duration": 49,
+   "checked": "2026-12-30",
+   "samples": [
+    10,
+    23,
+    42
+   ],
+   "variant": true
+  }
+ ]
+}

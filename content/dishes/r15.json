@@ -1,0 +1,67 @@
+{
+  "id": "r15",
+  "name": "清炒菠菜",
+  "art": 15,
+  "kind": "蛋蔬",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "清淡",
+  "intro": "菠菜先烫再炒，最后加盐。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "清炒菠菜",
+    "author": "@那时花开@",
+    "url": "https://home.meishichina.com/recipe-513265.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "菠菜",
+      "quantity": "1把"
+    },
+    {
+      "name": "蒜",
+      "quantity": "适量"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "焯菜",
+      "text": "菠菜洗净。水开后滴入几滴油，快速烫一下菠菜。",
+      "uses": [
+        "菠菜",
+        "食用油"
+      ]
+    },
+    {
+      "title": "过凉",
+      "text": "捞起过凉水，沥去水分。",
+      "uses": [
+        "菠菜"
+      ]
+    },
+    {
+      "title": "快炒",
+      "text": "热油炒香蒜粒，放入菠菜大火炒熟，加盐。",
+      "uses": [
+        "菠菜",
+        "蒜",
+        "盐",
+        "食用油"
+      ]
+    }
+  ]
+}

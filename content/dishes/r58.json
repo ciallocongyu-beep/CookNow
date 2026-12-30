@@ -1,0 +1,77 @@
+{
+  "id": "r58",
+  "name": "西葫芦炒鸡蛋",
+  "art": 58,
+  "kind": "蛋蔬",
+  "minutes": 15,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "清淡",
+  "intro": "按原料表选不加番茄的版本，炒蛋和炒瓜分两次用油。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "西葫芦炒鸡蛋",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E8%A5%BF%E8%91%AB%E8%8A%A6%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%A5%BF%E8%91%AB%E8%8A%A6%E7%82%92%E9%B8%A1%E8%9B%8B.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "b2153d1964d9ef9e30035b99ebf814d7ec9d1ef2",
+    "path": "dishes/vegetable_dish/西葫芦炒鸡蛋/西葫芦炒鸡蛋.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "西葫芦",
+      "quantity": "500克"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "3个"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10～20毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "6克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "准备",
+      "text": "西葫芦洗净切菱形块，蛋液搅匀。",
+      "uses": [
+        "西葫芦"
+      ]
+    },
+    {
+      "title": "炒蛋",
+      "text": "取一半油炒鸡蛋，凝固后分块盛出。",
+      "uses": [
+        "鸡蛋",
+        "食用油"
+      ]
+    },
+    {
+      "title": "炒瓜",
+      "text": "余油炒西葫芦，放盐后小火烧4～5分钟。",
+      "uses": [
+        "西葫芦",
+        "食用油",
+        "盐"
+      ]
+    },
+    {
+      "title": "合炒",
+      "text": "鸡蛋倒回，用中火翻匀约15秒至熟。",
+      "uses": [
+        "鸡蛋"
+      ],
+      "seconds": 15
+    }
+  ]
+}

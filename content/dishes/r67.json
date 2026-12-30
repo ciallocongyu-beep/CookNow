@@ -1,0 +1,76 @@
+{
+  "id": "r67",
+  "name": "凉拌豆腐",
+  "art": 67,
+  "kind": "豆腐",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清淡",
+  "intro": "用煮过的北豆腐，省去原文的可选醋、糖和辣椒油。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "凉拌豆腐",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E5%87%89%E6%8B%8C%E8%B1%86%E8%85%90.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "fcc6d5a55244c21e4bc54bca18f55c8a079d57db",
+    "path": "dishes/vegetable_dish/凉拌豆腐.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "豆腐",
+      "quantity": "250克"
+    },
+    {
+      "name": "葱",
+      "quantity": "10克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "2～3瓣"
+    },
+    {
+      "name": "生抽",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "香油",
+      "quantity": "5毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "改刀",
+      "text": "豆腐切约2厘米的方块。葱和蒜切碎。",
+      "uses": [
+        "豆腐",
+        "葱",
+        "蒜"
+      ]
+    },
+    {
+      "title": "煮豆腐",
+      "text": "煮开500毫升水，豆腐下锅煮1～2分钟，捞出沥水。",
+      "uses": [
+        "豆腐"
+      ]
+    },
+    {
+      "title": "拌匀",
+      "text": "生抽、香油和蒜末拌好后淋在豆腐上，撒葱轻轻翻匀。",
+      "uses": [
+        "豆腐",
+        "葱",
+        "蒜",
+        "生抽",
+        "香油"
+      ]
+    }
+  ]
+}

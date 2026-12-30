@@ -1,0 +1,97 @@
+{
+  "id": "r66",
+  "name": "脆皮豆腐",
+  "art": 66,
+  "kind": "豆腐",
+  "minutes": 30,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "咸香",
+  "intro": "老豆腐先沾粉再沾蛋，和酱汁同烧至浓稠。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "脆皮豆腐",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E8%84%86%E7%9A%AE%E8%B1%86%E8%85%90.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "18ca70d7ae187d6f2d05c6aca27fc69b44e5d411",
+    "path": "dishes/vegetable_dish/脆皮豆腐.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "豆腐",
+      "quantity": "1块"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "2个"
+    },
+    {
+      "name": "玉米淀粉",
+      "quantity": "50克"
+    },
+    {
+      "name": "生抽",
+      "quantity": "20克"
+    },
+    {
+      "name": "老抽",
+      "quantity": "5克"
+    },
+    {
+      "name": "蚝油",
+      "quantity": "10克"
+    },
+    {
+      "name": "白糖",
+      "quantity": "10克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "18毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "调汁",
+      "text": "用10克玉米淀粉、200毫升水和生抽、蚝油、老抽、白糖调成汁。",
+      "uses": [
+        "玉米淀粉",
+        "生抽",
+        "老抽",
+        "蚝油",
+        "白糖",
+        "食用油"
+      ]
+    },
+    {
+      "title": "挂糊",
+      "text": "老豆腐切厚片，先沾余下的淀粉，再裹打散的鸡蛋。",
+      "uses": [
+        "豆腐",
+        "鸡蛋"
+      ]
+    },
+    {
+      "title": "煎制",
+      "text": "热油，铺入豆腐片，小火煎至两面金黄。",
+      "uses": [
+        "豆腐",
+        "食用油"
+      ]
+    },
+    {
+      "title": "收汁",
+      "text": "加调好的汁，大火烧约3分钟至浓稠且熟透。",
+      "uses": [
+        "豆腐"
+      ],
+      "seconds": 180
+    }
+  ]
+}

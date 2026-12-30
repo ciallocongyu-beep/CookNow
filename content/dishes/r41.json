@@ -1,0 +1,71 @@
+{
+  "id": "r41",
+  "name": "葱油饼",
+  "art": 41,
+  "kind": "主食",
+  "minutes": null,
+  "timeLabel": "数小时",
+  "level": 3,
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "咸香",
+  "intro": "烫面醒好后抹油卷葱，再盘成饼。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "葱油饼",
+    "author": "碗里姜膳",
+    "url": "https://home.meishichina.com/recipe-348120.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "面粉",
+      "quantity": "适量"
+    },
+    {
+      "name": "葱",
+      "quantity": "适量"
+    },
+    {
+      "name": "食用油",
+      "quantity": "适量"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    }
+  ],
+  "steps": [
+    {
+      "title": "烫面",
+      "text": "开水调入面粉，放到不烫手后揉成团，静置醒面。",
+      "uses": [
+        "面粉"
+      ]
+    },
+    {
+      "title": "擀开",
+      "text": "撒干粉复揉，分成小团按扁，擀开后撒盐再轻擀。",
+      "uses": [
+        "盐"
+      ]
+    },
+    {
+      "title": "卷葱",
+      "text": "抹油、撒葱末，卷成长条再盘成圆形，擀成饼。",
+      "uses": [
+        "葱",
+        "食用油"
+      ]
+    },
+    {
+      "title": "烙熟",
+      "text": "锅中放油烙饼，翻面至两边金黄、内层熟透。",
+      "uses": [
+        "食用油"
+      ]
+    }
+  ]
+}

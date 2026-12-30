@@ -1,0 +1,73 @@
+{
+  "id": "r112",
+  "name": "白萝卜丝清汤",
+  "art": 112,
+  "kind": "汤羹",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清淡",
+  "intro": "用原文允许的芝麻香油代替猪油。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "白萝卜丝清汤",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/soup/%E7%99%BD%E8%90%9D%E5%8D%9C%E4%B8%9D%E6%B8%85%E6%B1%A4.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "e6bc551ec6cf35fc12ebeea971c25ada7ec1a331",
+    "path": "dishes/soup/白萝卜丝清汤.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "白萝卜",
+      "quantity": "200克"
+    },
+    {
+      "name": "盐",
+      "quantity": "3克"
+    },
+    {
+      "name": "白胡椒",
+      "quantity": "2克"
+    },
+    {
+      "name": "味精",
+      "quantity": "3克"
+    },
+    {
+      "name": "香油",
+      "quantity": "3克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "擦丝",
+      "text": "白萝卜去皮擦成细丝，和800毫升水同时下锅。",
+      "uses": [
+        "白萝卜"
+      ]
+    },
+    {
+      "title": "调味",
+      "text": "放盐、白胡椒和味精拌匀，大火煮开。",
+      "uses": [
+        "盐",
+        "白胡椒",
+        "味精"
+      ]
+    },
+    {
+      "title": "煮软",
+      "text": "转中小火煮约5分钟到萝卜半透明，临出锅拌入香油。",
+      "uses": [
+        "香油"
+      ],
+      "seconds": 300
+    }
+  ]
+}

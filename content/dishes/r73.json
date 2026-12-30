@@ -1,0 +1,99 @@
+{
+  "id": "r73",
+  "name": "茄子炖土豆",
+  "art": 73,
+  "kind": "荤菜",
+  "minutes": 45,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "原料表只写肉，此处以猪肉为例。先炒土豆再放茄子，蒜最后下。",
+  "portion": "2～3人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "茄子炖土豆",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E8%8C%84%E5%AD%90%E7%82%96%E5%9C%9F%E8%B1%86.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "a91ef7e59dc8a1fae10a05f53d0b410ef4991283",
+    "path": "dishes/vegetable_dish/茄子炖土豆.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "茄子",
+      "quantity": "1个"
+    },
+    {
+      "name": "土豆",
+      "quantity": "1个"
+    },
+    {
+      "name": "猪肉",
+      "quantity": "180克"
+    },
+    {
+      "name": "青椒",
+      "quantity": "50克"
+    },
+    {
+      "name": "酱油",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "5克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "3瓣"
+    },
+    {
+      "name": "食用油",
+      "quantity": "13毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备菜",
+      "text": "茄子、土豆和青椒切块，猪肉切丝，蒜拍碎。",
+      "uses": [
+        "茄子",
+        "土豆",
+        "猪肉",
+        "青椒",
+        "蒜"
+      ]
+    },
+    {
+      "title": "翻炒",
+      "text": "热油煸香青椒，依次加肉丝、土豆、茄子，每加一样炒30秒。",
+      "uses": [
+        "茄子",
+        "土豆",
+        "青椒",
+        "食用油"
+      ]
+    },
+    {
+      "title": "加水",
+      "text": "拌入盐和酱油再炒5分钟，加水至食材高度九成，加盖炖煮。",
+      "uses": [
+        "酱油",
+        "盐",
+        "食用油"
+      ],
+      "seconds": 300
+    },
+    {
+      "title": "收尾",
+      "text": "汤水只剩约一成、肉和蔬菜熟透后，加蒜拌匀。",
+      "uses": [
+        "蒜"
+      ]
+    }
+  ]
+}

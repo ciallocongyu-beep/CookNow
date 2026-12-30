@@ -1,0 +1,111 @@
+{
+  "id": "r104",
+  "name": "鳊鱼炖豆腐",
+  "art": 104,
+  "kind": "水产",
+  "minutes": 40,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "老豆腐沿锅边放入。省去原文可选的辣椒和香料。",
+  "portion": "2～3人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "鳊鱼炖豆腐",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/aquatic/%E9%B3%8A%E9%B1%BC%E7%82%96%E8%B1%86%E8%85%90/%E9%B3%8A%E9%B1%BC%E7%82%96%E8%B1%86%E8%85%90.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "26c7bced59a7a9d25492a62657d3627e63ec9ad4",
+    "path": "dishes/aquatic/鳊鱼炖豆腐/鳊鱼炖豆腐.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "鳊鱼",
+      "quantity": "550克"
+    },
+    {
+      "name": "豆腐",
+      "quantity": "400克"
+    },
+    {
+      "name": "姜",
+      "quantity": "5片"
+    },
+    {
+      "name": "葱",
+      "quantity": "半根"
+    },
+    {
+      "name": "蒜",
+      "quantity": "4瓣"
+    },
+    {
+      "name": "老抽",
+      "quantity": "2毫升"
+    },
+    {
+      "name": "冰糖",
+      "quantity": "5块"
+    },
+    {
+      "name": "料酒",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "生抽",
+      "quantity": "4毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "5～8克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "腌鱼",
+      "text": "鳊鱼划口，姜片和部分料酒腌5～10分钟。豆腐切块待用。",
+      "uses": [
+        "鳊鱼",
+        "豆腐",
+        "姜",
+        "料酒"
+      ]
+    },
+    {
+      "title": "煎香",
+      "text": "擦干鱼身，在油锅里煎好两面，推到一侧，空处炒香葱姜蒜。",
+      "uses": [
+        "姜",
+        "葱",
+        "蒜",
+        "食用油"
+      ]
+    },
+    {
+      "title": "调味",
+      "text": "加剩余料酒、生抽、老抽和冰糖，倒约400克热水至接近鱼身。",
+      "uses": [
+        "老抽",
+        "冰糖",
+        "料酒",
+        "生抽"
+      ]
+    },
+    {
+      "title": "炖豆腐",
+      "text": "大火烧开，放豆腐和盐，小火烧10～15分钟，鱼肉熟透后大火收汁。",
+      "uses": [
+        "豆腐",
+        "盐"
+      ]
+    }
+  ]
+}

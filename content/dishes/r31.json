@@ -1,0 +1,87 @@
+{
+  "id": "r31",
+  "name": "菠菜烧豆腐",
+  "art": 31,
+  "kind": "豆腐",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "咸香",
+  "intro": "先煎老豆腐再和菠菜同烧，汤汁接近收干时加糖。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "菠菜烧豆腐",
+    "author": "阳春白雪！",
+    "url": "https://home.meishichina.com/recipe-661017.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "豆腐",
+      "quantity": "200克"
+    },
+    {
+      "name": "菠菜",
+      "quantity": "250克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "1瓣"
+    },
+    {
+      "name": "盐",
+      "quantity": "2克"
+    },
+    {
+      "name": "白糖",
+      "quantity": "1克"
+    },
+    {
+      "name": "白胡椒",
+      "quantity": "1克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "焯菠菜",
+      "text": "菠菜下沸水焯30秒后捞起。",
+      "uses": [
+        "菠菜"
+      ],
+      "seconds": 30
+    },
+    {
+      "title": "煎豆腐",
+      "text": "平底锅加油，老豆腐煎黄两面，加入蒜片。",
+      "uses": [
+        "豆腐",
+        "蒜",
+        "食用油"
+      ]
+    },
+    {
+      "title": "同烧",
+      "text": "加入菠菜、热水、盐和白胡椒。",
+      "uses": [
+        "菠菜",
+        "盐",
+        "白胡椒"
+      ]
+    },
+    {
+      "title": "调味",
+      "text": "汤汁快收干时放白糖，拌匀关火。",
+      "uses": [
+        "白糖"
+      ]
+    }
+  ]
+}

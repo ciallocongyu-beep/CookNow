@@ -1,0 +1,103 @@
+{
+  "id": "r89",
+  "name": "香干肉丝",
+  "art": 89,
+  "kind": "荤菜",
+  "minutes": 30,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "肉丝先滑熟再盛起，淀粉分作上浆和勾芡两用。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "香干肉丝",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E9%A6%99%E5%B9%B2%E8%82%89%E4%B8%9D.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "fb415437be8012d647bad7c08bf3e361a247ab1d",
+    "path": "dishes/meat_dish/香干肉丝.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "猪里脊",
+      "quantity": "100克"
+    },
+    {
+      "name": "香干",
+      "quantity": "75克"
+    },
+    {
+      "name": "青椒",
+      "quantity": "5个"
+    },
+    {
+      "name": "盐",
+      "quantity": "3克"
+    },
+    {
+      "name": "生抽",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "淀粉",
+      "quantity": "5克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "5克"
+    },
+    {
+      "name": "鸡精",
+      "quantity": "2克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "15毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "上浆",
+      "text": "猪里脊切丝，加3毫升生抽和部分淀粉。香干切丝，青椒切块，蒜切片，余粉兑10毫升水。",
+      "uses": [
+        "猪里脊",
+        "香干",
+        "青椒",
+        "生抽",
+        "淀粉",
+        "蒜"
+      ]
+    },
+    {
+      "title": "滑肉",
+      "text": "油入锅后放肉丝，拨散炒熟盛出，留油。",
+      "uses": [
+        "食用油"
+      ]
+    },
+    {
+      "title": "炒香干",
+      "text": "蒜片和香干加余下生抽，炒2～3分钟，放青椒再炒1分钟。",
+      "uses": [
+        "香干",
+        "青椒",
+        "生抽",
+        "蒜"
+      ]
+    },
+    {
+      "title": "合炒",
+      "text": "肉丝回锅，加水淀粉、盐和鸡精翻炒2～3分钟。",
+      "uses": [
+        "盐",
+        "淀粉",
+        "鸡精"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "r85",
+  "name": "土豆炖排骨",
+  "art": 85,
+  "kind": "荤菜",
+  "minutes": 90,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "排骨先小火炖，土豆晚放，最后用筷子检查软硬。",
+  "portion": "2～3人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "土豆炖排骨",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E5%9C%9F%E8%B1%86%E7%82%96%E6%8E%92%E9%AA%A8/%E5%9C%9F%E8%B1%86%E7%82%96%E6%8E%92%E9%AA%A8.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "9e9b93587d5ea4c77c4e2004298fb8d86049f41e",
+    "path": "dishes/meat_dish/土豆炖排骨/土豆炖排骨.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "排骨",
+      "quantity": "750克"
+    },
+    {
+      "name": "土豆",
+      "quantity": "300克"
+    },
+    {
+      "name": "姜",
+      "quantity": "30克"
+    },
+    {
+      "name": "葱",
+      "quantity": "25克"
+    },
+    {
+      "name": "料酒",
+      "quantity": "25毫升"
+    },
+    {
+      "name": "白糖",
+      "quantity": "10克"
+    },
+    {
+      "name": "干辣椒",
+      "quantity": "5克"
+    },
+    {
+      "name": "八角",
+      "quantity": "1克"
+    },
+    {
+      "name": "花椒",
+      "quantity": "1克"
+    },
+    {
+      "name": "桂皮",
+      "quantity": "1克"
+    },
+    {
+      "name": "生抽",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "老抽",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "蚝油",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "黄豆酱",
+      "quantity": "5克"
+    },
+    {
+      "name": "盐",
+      "quantity": "3克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "20毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "焯水",
+      "text": "土豆切滚刀块泡水。排骨加冷水、15克葱结、15克姜和15毫升料酒，烧开焯2分钟，去沫并彻底吸干。",
+      "uses": [
+        "排骨",
+        "土豆",
+        "姜",
+        "葱",
+        "料酒"
+      ],
+      "seconds": 120
+    },
+    {
+      "title": "上色",
+      "text": "油中加白糖，中小火炒至红棕色，下排骨炒2～3分钟，裹上糖色。",
+      "uses": [
+        "排骨",
+        "白糖",
+        "食用油"
+      ]
+    },
+    {
+      "title": "加香料",
+      "text": "加入余姜、干辣椒、八角、花椒、桂皮炒约10秒。淋余下料酒及生抽、老抽、蚝油、黄豆酱拌炒。",
+      "uses": [
+        "姜",
+        "料酒",
+        "干辣椒",
+        "八角",
+        "花椒",
+        "桂皮",
+        "生抽",
+        "老抽",
+        "蚝油",
+        "黄豆酱",
+        "食用油"
+      ]
+    },
+    {
+      "title": "炖排骨",
+      "text": "加约700毫升开水没过排骨，煮开转小火焖40分钟。",
+      "uses": [
+        "排骨"
+      ],
+      "seconds": 2400
+    },
+    {
+      "title": "下土豆",
+      "text": "土豆沥水后放入，小火焖15～20分钟。软熟后加盐，大火收汁3～5分钟，撒余下的葱花。",
+      "uses": [
+        "土豆",
+        "葱",
+        "盐"
+      ]
+    }
+  ]
+}

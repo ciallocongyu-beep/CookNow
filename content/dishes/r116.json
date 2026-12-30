@@ -1,0 +1,81 @@
+{
+  "id": "r116",
+  "name": "黄瓜皮蛋汤",
+  "art": 116,
+  "kind": "汤羹",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "清淡",
+  "intro": "先把皮蛋和蒜一起煎香，省略可选鸡精。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "黄瓜皮蛋汤",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/soup/%E9%BB%84%E7%93%9C%E7%9A%AE%E8%9B%8B%E6%B1%A4.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "0f62ca07d36263020a719f73f1edc112bf34c1de",
+    "path": "dishes/soup/黄瓜皮蛋汤.md"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "黄瓜",
+      "quantity": "1根"
+    },
+    {
+      "name": "皮蛋",
+      "quantity": "2个"
+    },
+    {
+      "name": "蒜",
+      "quantity": "2瓣"
+    },
+    {
+      "name": "葱",
+      "quantity": "未注明"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10～15克"
+    },
+    {
+      "name": "盐",
+      "quantity": "2～3克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配",
+      "text": "黄瓜切薄片，皮蛋去壳后各切成六至八块。蒜拍松剖开，葱切末。",
+      "uses": [
+        "黄瓜",
+        "皮蛋",
+        "蒜",
+        "葱"
+      ]
+    },
+    {
+      "title": "煎蛋",
+      "text": "锅里加油，小火把皮蛋和蒜煎到略黄。",
+      "uses": [
+        "皮蛋",
+        "蒜",
+        "食用油"
+      ]
+    },
+    {
+      "title": "做汤",
+      "text": "倒入400～500毫升水，大火烧开。下黄瓜片，重新滚沸后关火，加盐盛碗撒葱。",
+      "uses": [
+        "黄瓜",
+        "葱",
+        "盐"
+      ]
+    }
+  ]
+}

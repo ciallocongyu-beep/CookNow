@@ -1,0 +1,71 @@
+{
+  "id": "r14",
+  "name": "清炒西葫芦",
+  "art": 14,
+  "kind": "蛋蔬",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "瓜片快炒，最后才加生抽。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "清炒西葫芦",
+    "author": "斌joanliu",
+    "url": "https://home.meishichina.com/recipe-630677.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "西葫芦",
+      "quantity": "1个"
+    },
+    {
+      "name": "蒜",
+      "quantity": "适量"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    },
+    {
+      "name": "生抽",
+      "quantity": "适量"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配",
+      "text": "西葫芦切片，蒜剁碎。",
+      "uses": [
+        "西葫芦",
+        "蒜"
+      ]
+    },
+    {
+      "title": "炒香",
+      "text": "热油煸香蒜末，下瓜片快炒。",
+      "uses": [
+        "蒜",
+        "食用油"
+      ]
+    },
+    {
+      "title": "调味",
+      "text": "炒约2分钟后用盐和生抽调味，炒熟出锅。",
+      "uses": [
+        "盐",
+        "生抽"
+      ],
+      "seconds": 120
+    }
+  ]
+}

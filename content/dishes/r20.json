@@ -1,0 +1,117 @@
+{
+  "id": "r20",
+  "name": "肉末土豆",
+  "art": 20,
+  "kind": "荤菜",
+  "minutes": 30,
+  "timeLabel": null,
+  "level": 2,
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "香辣",
+  "intro": "肉末先炒散，土豆丁在调味汁里煮软。",
+  "portion": "原配方",
+  "source": {
+    "site": "美食天下",
+    "title": "米饭杀手肉末土豆",
+    "author": "卤蛋厨房",
+    "url": "https://home.meishichina.com/recipe-603595.html"
+  },
+  "revision": 2,
+  "ingredients": [
+    {
+      "name": "土豆",
+      "quantity": "2个"
+    },
+    {
+      "name": "猪肉末",
+      "quantity": "150克"
+    },
+    {
+      "name": "辣椒",
+      "quantity": "3个"
+    },
+    {
+      "name": "蒜",
+      "quantity": "5瓣"
+    },
+    {
+      "name": "生抽",
+      "quantity": "3勺"
+    },
+    {
+      "name": "老抽",
+      "quantity": "1勺"
+    },
+    {
+      "name": "蚝油",
+      "quantity": "1勺"
+    },
+    {
+      "name": "料酒",
+      "quantity": "1勺"
+    },
+    {
+      "name": "盐",
+      "quantity": "适量"
+    },
+    {
+      "name": "白糖",
+      "quantity": "适量"
+    },
+    {
+      "name": "淀粉",
+      "quantity": "少许"
+    },
+    {
+      "name": "食用油",
+      "quantity": "未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备菜",
+      "text": "土豆切约1厘米的丁，泡洗后沥干。辣椒切圈，蒜剁碎。",
+      "uses": [
+        "土豆",
+        "辣椒",
+        "蒜"
+      ]
+    },
+    {
+      "title": "炒香",
+      "text": "油热下肉末炒散，变色后加入蒜和辣椒，再放土豆炒约2分钟。",
+      "uses": [
+        "土豆",
+        "猪肉末",
+        "辣椒",
+        "蒜",
+        "食用油"
+      ],
+      "seconds": 120
+    },
+    {
+      "title": "调味",
+      "text": "拌入料酒、两种酱油、蚝油、盐和白糖。",
+      "uses": [
+        "生抽",
+        "老抽",
+        "蚝油",
+        "料酒",
+        "盐",
+        "白糖",
+        "食用油"
+      ]
+    },
+    {
+      "title": "焖煮",
+      "text": "倒入一小碗水煮约5分钟，确认肉和土豆熟透，以水淀粉收汁。",
+      "uses": [
+        "土豆",
+        "淀粉"
+      ],
+      "seconds": 300
+    }
+  ]
+}
