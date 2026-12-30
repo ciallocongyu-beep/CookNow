@@ -1,5 +1,6 @@
 // No package install needed. Execute from the repository root with Node 22+.
 import fs from 'node:fs';
+import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 import { pathToFileURL } from 'node:url';
 
@@ -171,6 +172,29 @@ export function check({ dict, dishes, videos }) {
       ' video references',
   );
 }
+// Generated 24 kHz mono WAVs are standard little-endian PCM. Store just the
+// sample data, so touches need no asynchronous fetch or audio decoding.
+function soundBank() {
+  return Object.fromEntries(
+    ['plop', 'shuffle', 'bowl', 'bell'].map((name) => {
+      const wave = fs.readFileSync('web/sfx/' + name + '.wav');
+      assert(
+        wave.toString('ascii', 0, 4) === 'RIFF' &&
+          wave.toString('ascii', 8, 16) === 'WAVEfmt ' &&
+          wave.readUInt32LE(16) === 16 &&
+          wave.readUInt16LE(20) === 1 &&
+          wave.readUInt16LE(22) === 1 &&
+          wave.readUInt32LE(24) === 24000 &&
+          wave.readUInt16LE(34) === 16 &&
+          wave.toString('ascii', 36, 40) === 'data' &&
+          wave.readUInt32LE(40) === wave.length - 44 &&
+          wave.length > 100,
+        name + ' 需要 24 kHz、16 位、单声道 PCM WAV',
+      );
+      return [name, { rate: 24000, pcm: wave.subarray(44).toString('base64') }];
+    }),
+  );
+}
 export function build() {
   const data = catalog();
   check(data);
@@ -181,30 +205,55 @@ export function build() {
     'const DATA=' + inline(data) + ';',
     'const ICONS=' + inline(json('web/icons.json')) + ';',
     'const NOTICES=' + inline({ code: read('LICENSE'), icons: read('docs/LUCIDE-LICENSE') }) + ';',
+    'const SAMPLES=' + inline(soundBank()) + ';',
     read('web/rules.js'),
+    read('web/feedback.js'),
     read('web/app.js'),
   ].join('\n');
   new Function(script);
   const dir = 'dist/site';
-  fs.mkdirSync(dir + '/art', { recursive: true });
-  const art = fs.readdirSync('web/art').filter((x) => x.endsWith('.png'));
-  for (const a of art) fs.copyFileSync('web/art/' + a, dir + '/art/' + a);
-  for (const one of [false, true]) {
-    const url = (a) =>
-      one
-        ? 'data:image/png;base64,' + fs.readFileSync('web/art/' + a).toString('base64')
-        : 'art/' + a;
-    const css =
-      art
-        .map((a) => '.atlas-' + a.slice(0, -4) + '{background-image:url("' + url(a) + '")}')
-        .join('\n') +
-      '\n' +
-      read('web/style.css');
-    fs.writeFileSync(
-      one ? 'dist/CookNow.html' : dir + '/index.html',
-      input.replace('/* STYLE */', () => css).replace('/* SCRIPT */', () => script),
-    );
-  }
+  fs.mkdirSync(dir, { recursive: true });
+  // A WebView configured to block network loads can suppress https image
+  // requests before shouldInterceptRequest sees them. Make the HTML the
+  // only resource: the same byte stream ships on Android and on desktop.
+  const manifest = json('web/sprites/manifest.json');
+  const art = fs
+    .readdirSync('web/art')
+    .filter((a) => a.endsWith('.png'))
+    .sort();
+  assert.deepEqual(
+    Object.keys(manifest).sort(),
+    art.map((a) => a.slice(0, -4)).sort(),
+    '图集清单不完整',
+  );
+  const hash = (data) => createHash('sha256').update(data).digest('hex');
+  const css =
+    art
+      .map((a) => {
+        const name = a.slice(0, -4);
+        assert(/^[a-z-]+$/.test(name));
+        const texture = fs.readFileSync('web/sprites/' + name + '.webp');
+        const info = manifest[name];
+        assert(
+          info.source === hash(fs.readFileSync('web/art/' + a)) && info.texture === hash(texture),
+          name + ' 图集过期，请运行 node tools/pack-sprites.cjs',
+        );
+        return (
+          '.atlas-' +
+          name +
+          '{background-image:url("data:image/webp;base64,' +
+          texture.toString('base64') +
+          '")}'
+        );
+      })
+      .join('\n') +
+    '\n' +
+    read('web/style.css') +
+    '\n' +
+    read('web/motion.css');
+  const page = input.replace('/* STYLE */', () => css).replace('/* SCRIPT */', () => script);
+  fs.writeFileSync('dist/CookNow.html', page);
+  fs.writeFileSync(dir + '/index.html', page);
 }
 if (process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url) {
   if (process.argv.includes('--check')) check(catalog());

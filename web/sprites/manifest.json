@@ -1,0 +1,46 @@
+{
+  "food-a": {
+    "source": "53e595d1d33cbeecbe019a2351ff8ff0896bd7d951ebe491675f7c4a2441eed7",
+    "texture": "e30508838c3765cc680a42c216434d6b41fe3aba115fdaf0fcc5b1f0eef7cdec"
+  },
+  "food-b": {
+    "source": "fc1771540e18bea0588137ef26efd7c3eceecf3f050d92f19ff967313c51a115",
+    "texture": "c9b08c9c41aa902317d7bef94eb1e373c6b4d6d2ff55d2d2edca52366c8bf608"
+  },
+  "food-c": {
+    "source": "c8c0c32c597a6ef3c1fb61e4d98a3fb01404e5e25323ca41fabe233df837ae15",
+    "texture": "86d6c5798e852c228b3957268894dd0c8e6bdb65fb131f032500174491969435"
+  },
+  "food": {
+    "source": "fb5523b39b712d63d1f9bb2cda8741337ecacdaeae962e3d2d4ecb8c07f715f1",
+    "texture": "a4b2be77c371a97caec91530a8216997d761e095c4226de3cd55701772796d0e"
+  },
+  "kitchen": {
+    "source": "21f5b1ece5f4d5d8676bfed3088641fb2ea9b3243b1a2be738756073020f53df",
+    "texture": "f52f6a7bb8da24d96246ea915a59971ff31e1e73ae2de0d440e326944b5806bb"
+  },
+  "plates-a": {
+    "source": "75c0c5db8933289312fd12ae537a61f0b40e8ee026b12f7ea73314a36438cc26",
+    "texture": "9bf1787d7679c6df1d7ca9a9a08b12eb43cf029106258377c65cec9965815b7d"
+  },
+  "plates-b": {
+    "source": "f911181fd4d577563131719ad6bc88d7bc101c604f62a42d4d81e02310ea59c7",
+    "texture": "54948f19c1cedb22c79bcf3d164c4e2a0ecb3dca1b3bebe09d9c52edf662dff6"
+  },
+  "plates-c": {
+    "source": "d7c0f7ed17a065db1c422e2c82c0be172808aa11b96d2e3454b5a288a5687c2d",
+    "texture": "cda55145ff7f5d36454cfb523a72600b96fa9bd2d6ac17d52d3d9c7981f12fe7"
+  },
+  "plates-d": {
+    "source": "7d3fd0da219199ba6467446dbdd5afb5d578ca75fb20f1d0d5e9d7faf15fe497",
+    "texture": "c79805513b21e0db0c2562d75eeaf259c9388c474c0bb82a26720dcb0107e0d6"
+  },
+  "plates-e": {
+    "source": "e9a8d04b3df05f2cfd37f5965a7a8f9595a0aef1118af7dd3247182f6ae8396f",
+    "texture": "edb0510b3c2a4d2bc48d2ffbc7e18911848950fa4645f1a453a862c86752e75d"
+  },
+  "plates-f": {
+    "source": "33b7b7b0b064db1f4f02daf4b80d7fe064725a5c2bfe124e239acc3b90faed71",
+    "texture": "eec7586d076c791d7cd782fd42379c816e48e00e664f24fd19cdeb3c19fb38b9"
+  }
+}

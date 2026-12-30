@@ -149,17 +149,8 @@ em {
   background-position: var(--x) var(--y);
   background-size: calc(var(--col) * 100%) auto;
   background-repeat: no-repeat;
-  mix-blend-mode: multiply;
+  background-color: transparent;
   vertical-align: middle;
-}
-:root[data-theme='dark'] .art {
-  mix-blend-mode: normal;
-  background-color: #fffcf5;
-  border-radius: 22%;
-}
-:root[data-theme='dark'] .hero .art,
-:root[data-theme='dark'] .stepimage .art {
-  border-radius: 46%;
 }
 #app,
 .phone {
@@ -631,7 +622,9 @@ em {
   max-height: 94vh;
   max-height: 94dvh;
   padding-top: 9px;
-  animation: showSheet 0.18s ease-out;
+}
+.sheet.entering {
+  animation: showSheet 0.2s ease-out;
 }
 .handle {
   width: 44px;
@@ -864,19 +857,6 @@ em {
 }
 .rays:after {
   transform: translate(14px, 5px) rotate(34deg);
-}
-.pop {
-  animation: pop 0.38s cubic-bezier(0.17, 0.77, 0.49, 1.2);
-}
-@keyframes pop {
-  0% {
-    opacity: 0.1;
-    transform: translateY(17px) scale(0.86) rotate(-5deg);
-  }
-  100% {
-    opacity: 1;
-    transform: none;
-  }
 }
 @keyframes showSheet {
   from {

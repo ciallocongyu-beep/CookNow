@@ -21,7 +21,9 @@ try {
     Invoke-KitchenTool jar cf "$temp/app.jar" -C "$temp/classes" .
     Invoke-KitchenTool java -cp "$BuildTools/lib/d8.jar" com.android.tools.r8.D8 --min-api 26 --lib "$AndroidJar" --output "$temp/dex" "$temp/app.jar"
     Invoke-KitchenTool "$BuildTools/aapt2.exe" compile --dir android/res -o "$temp/res.zip"
-    Invoke-KitchenTool "$BuildTools/aapt2.exe" link -o "$temp/base.apk" -I "$AndroidJar" --manifest android/AndroidManifest.xml -A dist/site "$temp/res.zip"
+    New-Item -ItemType Directory -Path "$temp/offline" -Force | Out-Null
+    Copy-Item -LiteralPath 'dist/CookNow.html' -Destination "$temp/offline/index.html"
+    Invoke-KitchenTool "$BuildTools/aapt2.exe" link -o "$temp/base.apk" -I "$AndroidJar" --manifest android/AndroidManifest.xml -A "$temp/offline" "$temp/res.zip"
     Invoke-KitchenTool jar uf "$temp/base.apk" -C "$temp/dex" classes.dex
     Invoke-KitchenTool "$BuildTools/zipalign.exe" -f -p 4 "$temp/base.apk" "$temp/aligned.apk"
     if(!$KeyStore){

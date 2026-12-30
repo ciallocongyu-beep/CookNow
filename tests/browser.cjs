@@ -38,7 +38,7 @@ async function exercise(browser, width, height, site) {
   const id = (s) => page.getByLabel(s, { exact: true }).first().click();
   const count = (s) => page.locator(s).count();
   async function capture(name, fullPage = false) {
-    await page.waitForTimeout(name === 'dish' ? 550 : 260);
+    await page.waitForTimeout(name === 'dish' ? 880 : 420);
     assert(
       await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1),
       name + ' exceeds viewport',

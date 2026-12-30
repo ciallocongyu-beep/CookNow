@@ -2,7 +2,7 @@
 
 一款不用登录的离线家常菜工具。从手边的原料里选一道菜，按用料表备菜，边看步骤边做饭。
 
-**0.3.0 体验版** · 简体中文 · Android 和单文件网页 · 无大模型、无后端、无广告
+**0.3.1 体验版** · 简体中文 · Android 和单文件网页 · 无大模型、无后端、无广告
 
 <p>
   <img src="docs/screens/home.png" width="24%" alt="打开首页">
@@ -11,7 +11,19 @@
   <img src="docs/screens/source.png" width="24%" alt="核对文字做法来源">
 </p>
 
-[下载 Android 体验包](https://github.com/ciallocongyu-beep/CookNow/releases/download/v0.3.0/CookNow-0.3.0.apk) · [下载电脑离线网页](https://github.com/ciallocongyu-beep/CookNow/releases/download/v0.3.0/CookNow-0.3.0.html) · [版本说明和校验值](https://github.com/ciallocongyu-beep/CookNow/releases/tag/v0.3.0)
+[GitHub 已发布版本](https://github.com/ciallocongyu-beep/CookNow/releases) · [本地构建](#本地构建)
+
+## 0.3.1 的显示与反馈调整
+
+<p>
+  <img src="docs/screens/fix-home.png" width="30%" alt="夜间食材选择">
+  <img src="docs/screens/fix-plate.png" width="30%" alt="深色模式的菜品插画">
+  <img src="docs/screens/fix-settings.png" width="30%" alt="界面动效、操作音效和计时提醒音">
+</p>
+
+- 将插画和短音效内嵌到单个页面，Android 端继续禁止网络加载，图片显示不需要联网权限。深色模式下移除浅色矩形底，系统栏跟随应用主题。
+- 食材飞入清单，抽菜时有小锅翻动和上菜效果，收藏和翻步骤也有反馈。可以在设置里分别关闭「界面动效」「操作音效」「计时提醒音」。系统要求减少动态效果时自动停用动效。
+- 保留已有的菜谱、偏好、收藏与跟做格式。这次没有调整菜谱内容或难度分类。
 
 ## 看文字，也能跟着视频做
 
@@ -77,11 +89,16 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File tools/android.ps1
 
 支持的最低平台声明为 Android 8.0，界面需要近期的 Android System WebView。应用通过本地 HTTPS 地址拦截读取 APK 内资源，未申请联网权限。参考原文和外部视频使用系统应用打开。
 
+### 插画与音效打包
+
+普通构建会校验原图和 WebP 纹理摘要。只有更换图集时，才需要在本地安装可选依赖 `sharp`，执行 `node tools/pack-sprites.cjs` 并一起提交原图、纹理和清单。运行时使用透明纹理，原始插画无需改动。短音效存储为 24 kHz 单声道 PCM WAV，构建阶段检查格式并内嵌样本。运行时无需请求音频服务。
+
 ## 目录与验证
 
 | 路径 | 内容 |
 | --- | --- |
 | web/app.js 和 web/style.css | 页面、输入、弹窗、计时器与本地状态 |
+| web/feedback.js 和 web/motion.css | 交互动效、四种短音效与静音控制 |
 | web/rules.js | 无副作用的匹配逻辑和抽取权重 |
 | content/dishes | 一道菜一个 JSON 文件，编号不随名称改变 |
 | content/ingredients.json | 食材词典、别名、歧义和插画索引 |
@@ -91,7 +108,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File tools/android.ps1
 | android | 本地 WebView 外壳、返回键、常亮和外部链接 |
 | tests | 数据规则、浏览器流程、Robolectric 模拟测试 |
 
-可选浏览器测试需要已安装的 Edge 和可由 Node 解析的 Playwright。先运行构建，再运行 `node tests/browser.cjs` 和 `node tests/catalog-browser.cjs`。详情见[验证记录](docs/验证记录.md)。
+可选浏览器测试需要已安装的 Edge 和可由 Node 解析的 Playwright。先运行构建，再运行 `node tests/browser.cjs` 、`node tests/catalog-browser.cjs` 和 `node tests/feedback.cjs`。最后一个脚本可以接收从 APK 解压得到的 `assets/index.html` 路径。详情见[验证记录](docs/验证记录.md)。
 
 ## 贡献与许可
 

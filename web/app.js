@@ -90,6 +90,8 @@ const empty = {
   prefs: prefsBase,
   keep: false,
   motion: true,
+  sounds: true,
+  timerSound: true,
   large: false,
   dark: false,
   active: null,
@@ -142,8 +144,7 @@ let events = [],
   ambigs = [],
   unknown = [];
 let wake = null,
-  forceLight = true,
-  chime = null;
+  forceLight = true;
 const esc = (s) =>
   String(s)
     .replaceAll('&', '&amp;')
@@ -709,20 +710,18 @@ function getSheet() {
         ),
     ];
   if (id === 'settings') {
-    const opt = (key, label) =>
-      btn(
-        '<b>' + label + '</b><span class="switch ' + (db[key] ? 'on' : '') + '"></span>',
-        () => {
-          db[key] = !db[key];
-          save();
-          render();
-        },
-        'optionrow',
-      );
+    const opt = (key, label) => {
+      const flip = () => {
+        db[key] = !db[key];
+        save();
+        render();
+      };
+      return `<button type="button" role="switch" aria-checked="${Boolean(db[key])}" class="optionrow" ${action(flip)}><b>${esc(label)}</b><span class="switch ${db[key] ? 'on' : ''}" aria-hidden="true"></span></button>`;
+    };
     return [
       '设置',
-      `<p class="tip">有啥吃啥　0.3.0<br>${dishes.length} 道家常菜，${Object.values(videos).flat().length} 条视频索引。图片和文字离线可读。点「文字做法参考」可看作者与原文。打开原文和视频需联网。</p>
-    ${opt('large', '大号文字')}${opt('dark', '深色模式')}${opt('motion', '抽菜动画')}
+      `<p class="tip">有啥吃啥　0.3.1<br>${dishes.length} 道家常菜，${Object.values(videos).flat().length} 条视频索引。图片和文字离线可读。点「文字做法参考」可看作者与原文。打开原文和视频需联网。</p>
+    ${opt('large', '大号文字')}${opt('dark', '深色模式')}${opt('motion', '界面动效')}${opt('sounds', '操作音效')}${opt('timerSound', '计时提醒音')}
     ${actionRow(
       '隐藏的菜',
       () => {
@@ -804,6 +803,7 @@ function getSheet() {
     <h4>食材和过敏</h4><p>只比较种类，不核对实际份量。饮用水默认可用。油、盐可取消。做饭时先核对标签和实际材料，生熟用具分开。时间仅供参考，请以食物熟透为准。</p>
     <h4>数据与隐私</h4><p>本机存储收藏、常用食材与历史。「仅这顿」的忌口和过敏设置会在确认做完或重新打开应用时清除。选择「以后都避开」即可保留。</p>
     <p>每道菜都列出具体参考篇目。用量按原料表、计算和操作段整理，未逐道实做。插图为生成式插画示意，线性图标来自 Lucide。视频使用示意插画，部分标题已精简。每条教程均抽看了制作片段，无法确认所有配料和步骤。外部页面适用各自的隐私规则。</p>
+    <h4>动效与声音</h4><p>操作音效和计时提醒音可分别关闭。音量跟随设备的媒体音量，界面动效尊重系统的减少动态效果设置。</p>
     <h4>许可与署名</h4>
     <p>程序代码采用 MIT 许可。菜谱、插画与第三方内容另行说明。视频归各自权利人所有。</p>
     <details><summary>代码许可 · MIT</summary><p class="legalText">${esc(NOTICES.code)}</p></details>
@@ -953,7 +953,8 @@ function drawNext() {
   chosen = row.recipe;
   seen.push(chosen.id);
   locked = false;
-  animation = db.motion;
+  animation = KitchenFX.motion();
+  KitchenFX.draw();
   go('detail');
 }
 function direct(r) {
@@ -1180,6 +1181,10 @@ function videoRows(r) {
     `<p class="tip">插画仅作示意。点「···」查看抽查片段，打开 B 站需联网。视频配料可能与文字版不同。${prefs.avoid.length ? '已按视频简介初筛，请再次核对配料。' : ''}</p>`
   );
 }
+function drawIntro(r) {
+  const items = r.ingredients.filter((i) => !groups.调味.includes(i.name)).slice(0, 3);
+  return `<div class="pot-toss" aria-hidden="true">${pot()}${items.map((i, n) => food(i.name, 'tossed piece-' + n)).join('')}</div>`;
+}
 function detail() {
   const r = chosen,
     x = Rules.compare(r, db.selected, prefs),
@@ -1216,7 +1221,7 @@ function detail() {
   const animate = animation;
   animation = false;
   return `${head}<div class="main detail">
-    <div class="hero ${animate ? 'pop' : ''}">${plate(r)}<span class="rays"></span></div>
+    <div class="hero ${animate ? 'pop' : ''}">${plate(r)}<span class="rays"></span>${animate ? drawIntro(r) : ''}</div>
     <h1 class="swash dishname">${r.name}</h1>
     <div class="meta"><span>${ico('Clock')}${esc(timeText(r))}</span><span>${ico('Utensils')}${esc(r.portion)}</span><span>${ico('ChefHat')}${levels[r.level]}</span></div>
     <p class="intro">${r.intro}</p>
@@ -1328,24 +1333,6 @@ function formatTime(t) {
 function remaining(t) {
   return t.end ? Math.max(0, (t.end - Date.now()) / 1000) : t.left;
 }
-function primeTone() {
-  try {
-    if (!chime) chime = new AudioContext();
-    chime.resume().catch(() => {});
-  } catch {}
-}
-function notifyTimer() {
-  try {
-    const osc = chime.createOscillator(),
-      gain = chime.createGain();
-    osc.frequency.value = 780;
-    gain.gain.value = 0.09;
-    osc.connect(gain).connect(chime.destination);
-    osc.start();
-    gain.gain.exponentialRampToValueAtTime(0.0001, chime.currentTime + 0.7);
-    osc.stop(chime.currentTime + 0.72);
-  } catch {}
-}
 function tick() {
   const t = db.active?.timer;
   if (!t || !t.end) return;
@@ -1355,13 +1342,14 @@ function tick() {
     t.end = null;
     t.left = 0;
     save();
-    notifyTimer();
+    KitchenFX.alarm();
     if (page === 'cook') render();
     say('计时结束，请检查熟度', 4500);
   }
 }
 function toggleTimer() {
-  primeTone();
+  if (db.timerSound) KitchenFX.unlock();
+  KitchenFX.play('bowl', 1.16, 0.52);
   const state = db.active,
     secs = chosen.steps[step].seconds;
   if (!state.timer || state.timer.index !== step) {
@@ -1489,6 +1477,7 @@ function render(reset = false, resetSheet = false) {
   const previousY = window.scrollY,
     prevTop = $('.sheetBody')?.scrollTop || 0;
   document.documentElement.dataset.theme = db.dark ? 'dark' : 'light';
+  document.documentElement.dataset.motion = db.motion ? 'on' : 'off';
   document.documentElement.classList.toggle('big', db.large);
   document.body.classList.toggle('fixed', !!modal);
   document.querySelector('meta[name="theme-color"]').content = db.dark ? '#13221d' : '#fffcf5';
@@ -1516,8 +1505,10 @@ function render(reset = false, resetSheet = false) {
       );
   }
   wakeScreen();
+  KitchenFX.afterRender();
 }
 app.addEventListener('click', (e) => {
+  KitchenFX.pressed(e.target);
   const pick = e.target.closest('[data-add]');
   if (pick) {
     chooseSuggestion(pick.dataset.add);

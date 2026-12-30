@@ -1,0 +1,322 @@
+/* Short, cancellable interactions. The dish and its controls are available
+   from the first frame, even with motion off or unsupported CSS animation. */
+.pot-toss {
+  display: none;
+}
+.flying-food,
+.love-spark {
+  position: fixed;
+  z-index: 32;
+  pointer-events: none;
+  contain: layout paint;
+}
+.love-spark {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+.progress .doing {
+  transform-origin: left center;
+}
+:root[data-theme='dark'] .welcome .mascot {
+  filter: drop-shadow(0 6px 9px #04110b44);
+}
+:root[data-theme='dark'] .thumb {
+  background: var(--soft);
+}
+:root[data-theme='dark'] .hero::before {
+  content: '';
+  position: absolute;
+  inset: 3% 0;
+  background: radial-gradient(ellipse closest-side, #bbdf7833, transparent);
+}
+:root[data-motion='off'] *,
+:root[data-motion='off'] *::before,
+:root[data-motion='off'] *::after {
+  animation: none !important;
+  transition: none !important;
+}
+:root[data-motion='off'] button:active {
+  transform: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-motion='on'] .welcome .mascot {
+    position: relative;
+    transform-origin: 50% 85%;
+    animation: simmer 3.4s ease-in-out infinite;
+  }
+  .welcome .mascot::before,
+  .welcome .mascot::after {
+    content: '';
+    position: absolute;
+    pointer-events: none;
+    background: #f4af19;
+    width: 10%;
+    height: 14%;
+    clip-path: polygon(50% 0, 61% 37%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 39% 37%);
+    opacity: 0;
+    animation: kitchen-glint 3.4s ease-in-out infinite;
+    left: 5%;
+    top: 24%;
+  }
+  .welcome .mascot::after {
+    left: auto;
+    right: 2%;
+    top: 45%;
+    width: 7%;
+    height: 9%;
+    animation-delay: 1.26s;
+  }
+  .maincta svg {
+    animation: dice-wink 5.7s ease-in-out 1.1s infinite;
+  }
+  .tile:active .art {
+    transform: translateY(-4px) scale(0.93);
+  }
+  .tile .art {
+    transition: transform 0.14s ease-out;
+  }
+  .tile.checked .tick {
+    animation: tick-in 0.25s ease-out both;
+  }
+  .hero.pop > .art {
+    animation: serve 0.43s 0.345s cubic-bezier(0.2, 0.72, 0.24, 1) backwards;
+    transform-origin: 50% 72%;
+  }
+  .hero.pop .pot-toss {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: pot-swap 0.44s ease-in both;
+  }
+  .hero .pot-toss .mascot {
+    width: min(43%, 18vh, 166px);
+    transform-origin: center 84%;
+    animation: wobble 0.42s ease-out both;
+  }
+  .hero .pot-toss .tossed {
+    position: absolute;
+    width: min(21%, 8vh, 80px);
+    animation: toss 0.39s cubic-bezier(0.32, 0.58, 0.57, 0.95) both;
+  }
+  .piece-0 {
+    --dx: -145%;
+    --dy: -114%;
+    --tilt: -26deg;
+  }
+  .piece-1 {
+    --dx: 140%;
+    --dy: -98%;
+    --tilt: 28deg;
+    animation-delay: 0.025s !important;
+  }
+  .piece-2 {
+    --dx: 58%;
+    --dy: -147%;
+    --tilt: 17deg;
+    animation-delay: 0.06s !important;
+  }
+  .hero.pop .rays {
+    animation: accent-pop 0.36s 0.51s ease-out backwards;
+  }
+  .hero.pop::after {
+    content: '';
+    position: absolute;
+    pointer-events: none;
+    width: 59%;
+    height: 58%;
+    border: 2px solid #eeb245;
+    border-radius: 50%;
+    animation: plate-ring 0.4s 0.375s ease-out both;
+  }
+  .hero.pop ~ .dishname {
+    animation: serve-text 0.32s 0.37s ease-out backwards;
+  }
+  .hero.pop ~ .meta,
+  .hero.pop ~ .intro,
+  .hero.pop ~ .notice,
+  .hero.pop ~ .need,
+  .hero.pop ~ .item-list,
+  .hero.pop ~ .moreSteps,
+  .hero.pop ~ .citation {
+    animation: serve-text 0.32s 0.42s ease-out backwards;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pot-toss,
+  .flying-food,
+  .love-spark {
+    display: none !important;
+  }
+  *::after,
+  *::before {
+    animation: none !important;
+    transition: none !important;
+  }
+  button:active {
+    transform: none;
+  }
+}
+@keyframes simmer {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-1.4deg);
+  }
+  48% {
+    transform: translateY(-5px) rotate(1.6deg);
+  }
+  68% {
+    transform: translateY(-3px) rotate(0.5deg);
+  }
+}
+@keyframes kitchen-glint {
+  0%,
+  56%,
+  100% {
+    opacity: 0;
+    transform: translateY(2px) scale(0.4) rotate(-45deg);
+  }
+  70%,
+  78% {
+    opacity: 1;
+    transform: translateY(-3px) scale(1) rotate(0);
+  }
+  92% {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.25) rotate(40deg);
+  }
+}
+@keyframes dice-wink {
+  0%,
+  14%,
+  100% {
+    transform: none;
+  }
+  4% {
+    transform: translateY(-3px) rotate(-14deg);
+  }
+  8% {
+    transform: translateY(1px) rotate(11deg);
+  }
+  11% {
+    transform: translateY(-1px) rotate(-5deg);
+  }
+}
+@keyframes tick-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  55% {
+    transform: scale(1.14);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes pot-swap {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  16%,
+  76% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.7) translateY(3%);
+  }
+}
+@keyframes wobble {
+  0% {
+    transform: scale(0.78) rotate(-9deg);
+  }
+  26% {
+    transform: rotate(8deg);
+  }
+  49% {
+    transform: rotate(-7deg);
+  }
+  72% {
+    transform: rotate(6deg);
+  }
+  100% {
+    transform: rotate(-2deg);
+  }
+}
+@keyframes toss {
+  0% {
+    opacity: 0;
+    transform: scale(0.24);
+  }
+  46% {
+    opacity: 1;
+    transform: translate(var(--dx), var(--dy)) rotate(var(--tilt)) scale(1);
+  }
+  76% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(30%) scale(0.32);
+  }
+}
+@keyframes serve {
+  0% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.46) rotate(-7deg);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(-4px) scale(1.075) rotate(1.5deg);
+  }
+  83% {
+    transform: scale(0.98) rotate(-0.5deg);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes plate-ring {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  34% {
+    opacity: 0.52;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+@keyframes accent-pop {
+  0% {
+    transform: rotate(38deg) scale(0.1);
+    opacity: 0;
+  }
+  55% {
+    transform: rotate(38deg) scale(1.42);
+    opacity: 1;
+  }
+  100% {
+    transform: rotate(38deg) scale(1);
+  }
+}
+@keyframes serve-text {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

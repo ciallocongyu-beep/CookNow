@@ -54,8 +54,18 @@ public class AndroidPreviewTest {
             assertTrue(web.getSettings().getDomStorageEnabled());
             assertFalse(web.getSettings().getAllowFileAccess());
             assertTrue(web.getSettings().getBlockNetworkLoads());
+            assertTrue(web.getSettings().getLoadsImagesAutomatically());
             var client=web.getWebViewClient();
             assertEquals(404,client.shouldInterceptRequest(web,request("https://example.org/test",false)).getStatusCode());
+            assertTrue(client.shouldOverrideUrlLoading(web,request("cooknow://theme/dark",false)));
+            assertEquals(MainActivity.DARK_PAPER, ((android.graphics.drawable.ColorDrawable)
+                ((android.view.View)web.getParent()).getBackground()).getColor());
+            assertTrue(a.getPreferences(0).getBoolean("dark",false));
+            assertTrue(client.shouldOverrideUrlLoading(web,request("cooknow://theme/light",false)));
+            assertEquals(MainActivity.LIGHT_PAPER, ((android.graphics.drawable.ColorDrawable)
+                ((android.view.View)web.getParent()).getBackground()).getColor());
+            assertFalse(a.getPreferences(0).getBoolean("dark",true));
+            assertEquals(404,client.shouldInterceptRequest(web,request(MainActivity.ROOT+"art/food.png",false)).getStatusCode());
             assertTrue(client.shouldOverrideUrlLoading(web,request("cooknow://screen/on",false)));
             assertTrue(web.getKeepScreenOn());
             client.shouldOverrideUrlLoading(web,request("cooknow://screen/off",false));

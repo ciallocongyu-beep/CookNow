@@ -8,6 +8,8 @@ import android.os.Build;
 import android.os.Bundle;
 import android.view.View;
 import android.view.WindowInsets;
+import android.view.WindowInsetsController;
+import android.view.Window;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
@@ -26,11 +28,43 @@ import java.util.Collections;
 public final class MainActivity extends Activity {
     static final String ROOT="https://appassets.androidplatform.net/";
     private WebView view;
+    private FrameLayout content;
+    static final int LIGHT_PAPER=0xfffffcf5;
+    static final int DARK_PAPER=0xff13221d;
+
+    // The native inset area and the web surface must always use the same paper.
+    private void applyTheme(boolean dark) {
+        int paper=dark?DARK_PAPER:LIGHT_PAPER;
+        content.setBackgroundColor(paper);
+        view.setBackgroundColor(paper);
+        Window window=getWindow();
+        if(Build.VERSION.SDK_INT<35) {
+            window.setStatusBarColor(paper);
+            window.setNavigationBarColor(paper);
+        }
+        if(Build.VERSION.SDK_INT>=29) {
+            window.setNavigationBarContrastEnforced(false);
+            window.setStatusBarContrastEnforced(false);
+        }
+        if(Build.VERSION.SDK_INT>=30) {
+            WindowInsetsController c=window.getInsetsController();
+            int mask=WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS |
+                     WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS;
+            if(c!=null)c.setSystemBarsAppearance(dark?0:mask,mask);
+        } else {
+            View decor=window.getDecorView();
+            int mask=View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR |
+                     View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
+            int flags=decor.getSystemUiVisibility();
+            decor.setSystemUiVisibility(dark ? flags & ~mask : flags | mask);
+        }
+        if(getPreferences(MODE_PRIVATE).getBoolean("dark",false)!=dark)
+            getPreferences(MODE_PRIVATE).edit().putBoolean("dark",dark).apply();
+    }
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
-        FrameLayout content=new FrameLayout(this);
-        content.setBackgroundColor(0xfffffcf5);
+        content=new FrameLayout(this);
         if(Build.VERSION.SDK_INT>=35) {
             content.setOnApplyWindowInsetsListener((v,i)->{
                 android.graphics.Insets bars=i.getInsets(WindowInsets.Type.systemBars()
@@ -38,16 +72,15 @@ public final class MainActivity extends Activity {
                 v.setPadding(bars.left,bars.top,bars.right,bars.bottom);
                 return WindowInsets.CONSUMED;
             });
-            getWindow().getDecorView().setSystemUiVisibility(
-                View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR|View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
         }
         view = new WebView(this);
         content.addView(view,new FrameLayout.LayoutParams(-1,-1));
         setContentView(content);
-        view.setBackgroundColor(0xfffffcf5);
+        applyTheme(getPreferences(MODE_PRIVATE).getBoolean("dark",false));
         WebSettings config=view.getSettings();
         config.setDomStorageEnabled(true);
-        config.setUserAgentString(config.getUserAgentString()+" CookNowAndroid/1");
+        config.setLoadsImagesAutomatically(true);
+        config.setUserAgentString(config.getUserAgentString()+" CookNowAndroid/2");
         config.setAllowContentAccess(false);
         config.setAllowFileAccess(false);
         config.setAllowFileAccessFromFileURLs(false);
@@ -71,18 +104,22 @@ public final class MainActivity extends Activity {
             || url.equals("https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures");
     }
     private final class KitchenClient extends WebViewClient {
+        @Override public void onPageFinished(WebView web, String url) {
+            if((ROOT+"index.html").equals(url)) {
+                web.evaluateJavascript("document.documentElement.dataset.theme === 'dark'", value->{
+                    if(view==web && ("true".equals(value)||"false".equals(value)))
+                        applyTheme("true".equals(value));
+                });
+            }
+        }
         @Override public WebResourceResponse shouldInterceptRequest(WebView web, WebResourceRequest request) {
             String url=request.getUrl().toString();
-            if(url.startsWith(ROOT) && request.getMethod().equals("GET")){
-                String path=url.substring(ROOT.length());
-                boolean html=path.equals("index.html");
-                if(html||path.matches("art/[a-z-]+\\.png")){
-                    try {
-                        InputStream stream=getAssets().open(path);
-                        return new WebResourceResponse(html?"text/html":"image/png",html?"utf-8":null,stream);
-                    } catch (IOException missing) {
-                        // Do not fall back to a network URL.
-                    }
+            if((ROOT+"index.html").equals(url) && "GET".equals(request.getMethod())){
+                try {
+                    InputStream stream=getAssets().open("index.html");
+                    return new WebResourceResponse("text/html","utf-8",stream);
+                } catch (IOException missing) {
+                    // No network fallback for a damaged offline package.
                 }
             }
             return new WebResourceResponse("text/plain","utf-8",404,"Not Found",
@@ -91,6 +128,10 @@ public final class MainActivity extends Activity {
         @Override public boolean shouldOverrideUrlLoading(WebView web, WebResourceRequest request) {
             if(!request.isForMainFrame())return true;
             String url=request.getUrl().toString();
+            if(url.equals("cooknow://theme/dark")||url.equals("cooknow://theme/light")){
+                applyTheme(url.endsWith("/dark"));
+                return true;
+            }
             if(url.equals("cooknow://screen/on")||url.equals("cooknow://screen/off")){
                 web.setKeepScreenOn(url.endsWith("/on"));
                 return true;
