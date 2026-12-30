@@ -89,7 +89,7 @@ fs.mkdirSync(shots, { recursive: true });
       }
       return loaded;
     });
-    assert.equal(textures.length, 11);
+    assert.equal(textures.length, 13);
     assert(textures.every(([, width, inline]) => width > 1000 && inline));
     // Use a real screenshot, including the composition of translucent masks,
     // not a DOM count or the existence of corresponding files in the zip.
@@ -218,7 +218,7 @@ fs.mkdirSync(shots, { recursive: true });
     assert.deepEqual(errors, []);
     assert.deepEqual(network, []);
     console.log(
-      'OK: 11 inline textures, no image requests, sound / motion / timer preferences, reduced motion',
+      'OK: 13 inline textures, no image requests, sound / motion / timer preferences, reduced motion',
     );
   } finally {
     await browser.close();

@@ -5,7 +5,8 @@
   "kind": "水产",
   "minutes": 20,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "先煎虾再煮蒜香酱，最后合炒",
   "tools": [
     "平底锅"
   ],

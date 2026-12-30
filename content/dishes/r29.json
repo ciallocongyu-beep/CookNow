@@ -5,7 +5,8 @@
   "kind": "豆腐",
   "minutes": 10,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "番茄要去皮熬汁，嫩豆腐入锅后还要勾芡",
   "tools": [
     "炒锅"
   ],

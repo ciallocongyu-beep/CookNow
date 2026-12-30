@@ -5,7 +5,8 @@
   "kind": "蛋蔬",
   "minutes": 10,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "胡萝卜和鸡蛋熟得快慢不同，要分开炒",
   "tools": [
     "炒锅"
   ],

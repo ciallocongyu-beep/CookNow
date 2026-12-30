@@ -5,7 +5,8 @@
   "kind": "汤羹",
   "minutes": null,
   "timeLabel": "至少1小时",
-  "level": 1,
+  "level": 2,
+  "levelReason": "排骨要先焯水再煸炒，最后才煲汤",
   "tools": [
     "汤锅"
   ],

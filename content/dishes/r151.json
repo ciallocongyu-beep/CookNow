@@ -1,0 +1,104 @@
+{
+  "id": "r151",
+  "name": "蛋包饭",
+  "art": 151,
+  "kind": "主食",
+  "minutes": 25,
+  "timeLabel": null,
+  "level": 3,
+  "levelReason": "炒饭和蛋皮分别做，蛋皮要薄而不断，还要折起来包饭",
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "酸甜",
+  "intro": "把茄汁鸡肉炒饭藏在一层金黄的牛奶蛋皮里。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "蛋包饭",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E8%9B%8B%E5%8C%85%E9%A5%AD.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "f753e89e4d49e71b03ccd0ca45a6bae143203083",
+    "path": "dishes/staple/蛋包饭.md",
+    "note": "选鸡胸肉和牛奶。青豆为可选项，30克混合菜粒全部用玉米粒。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "鸡蛋",
+      "quantity": "2个"
+    },
+    {
+      "name": "洋葱",
+      "quantity": "30克"
+    },
+    {
+      "name": "胡萝卜",
+      "quantity": "30克"
+    },
+    {
+      "name": "鸡胸肉",
+      "quantity": "50克"
+    },
+    {
+      "name": "玉米",
+      "quantity": "30克（粒）"
+    },
+    {
+      "name": "米饭",
+      "quantity": "200克"
+    },
+    {
+      "name": "番茄酱",
+      "quantity": "20毫升"
+    },
+    {
+      "name": "食用油",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "牛奶",
+      "quantity": "10毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "备料炒蔬菜",
+      "text": "洋葱、胡萝卜和鸡胸肉分别切小丁。热锅加10毫升油，先炒洋葱约1分钟，再加胡萝卜和玉米粒炒约2分钟。",
+      "uses": [
+        "洋葱",
+        "胡萝卜",
+        "鸡胸肉",
+        "食用油",
+        "玉米"
+      ]
+    },
+    {
+      "title": "炒饭",
+      "text": "鸡丁下锅炒到变色，放米饭炒散，用番茄酱拌匀。确认鸡肉熟透、饭热透，盛出备用。",
+      "uses": [
+        "鸡胸肉",
+        "米饭",
+        "番茄酱"
+      ]
+    },
+    {
+      "title": "摊蛋皮",
+      "text": "蛋液和牛奶搅匀。平底锅里加余下5毫升油，倒蛋液，轻晃锅让蛋铺满锅底，转小火。",
+      "uses": [
+        "鸡蛋",
+        "牛奶",
+        "食用油"
+      ]
+    },
+    {
+      "title": "包饭",
+      "text": "趁蛋皮底部已定形、上面尚软，把炒饭放在中央。用铲子折起两边包成椭圆，等蛋完全凝固熟透后推到盘里。",
+      "uses": [
+        "米饭",
+        "鸡蛋"
+      ]
+    }
+  ]
+}

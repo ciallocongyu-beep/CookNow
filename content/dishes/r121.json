@@ -5,7 +5,8 @@
   "kind": "主食",
   "minutes": 30,
   "timeLabel": null,
-  "level": 3,
+  "level": 2,
+  "levelReason": "先腌再煎鸡肉，照烧汁要慢慢焖入味",
   "tools": [
     "平底锅"
   ],

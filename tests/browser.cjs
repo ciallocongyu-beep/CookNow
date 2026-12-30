@@ -50,13 +50,13 @@ async function exercise(browser, width, height, site) {
   page.on('dialog', (d) => d.accept());
   await page.goto(url);
   await capture('home');
-  await hit('全部 129 道菜');
+  await hit('全部 154 道菜');
   await hit('本次上新');
-  assert.equal(await count('.recipeRow'), 75);
-  assert.match(await el('.countResults').innerText(), /共 75 道/);
+  assert.equal(await count('.recipeRow'), 25);
+  assert.match(await el('.countResults').innerText(), /共 25 道/);
   await capture('new');
   await hit('有视频');
-  assert.equal(await count('.recipeRow'), 129);
+  assert.equal(await count('.recipeRow'), 154);
   await click('.kinds .choice:first-child');
   await el('#libSearch').fill('美食天下');
   assert.equal(await count('.recipeRow'), 48);
@@ -70,7 +70,7 @@ async function exercise(browser, width, height, site) {
   await id('关闭');
   await id('返回');
   await el('#libSearch').fill('howtocook');
-  assert.equal(await count('.recipeRow'), 81);
+  assert.equal(await count('.recipeRow'), 106);
   await el('#libSearch').fill('鸡蛋炒土豆');
   assert.equal(await count('.recipeRow'), 1);
   await id('返回');

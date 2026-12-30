@@ -5,7 +5,8 @@
   "kind": "蛋蔬",
   "minutes": 15,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "要分开处理菜心和料汁，烫好及时沥水",
   "tools": [
     "汤锅"
   ],

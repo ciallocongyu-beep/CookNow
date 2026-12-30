@@ -5,7 +5,8 @@
   "kind": "蛋蔬",
   "minutes": 10,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "要调好面糊的稠度，摊薄后还要翻面",
   "tools": [
     "平底锅"
   ],

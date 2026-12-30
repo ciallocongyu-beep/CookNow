@@ -5,7 +5,8 @@
   "kind": "主食",
   "minutes": null,
   "timeLabel": "分段计时",
-  "level": 1,
+  "level": 2,
+  "levelReason": "葱要慢慢煸出香味，还要单独煮面",
   "tools": [
     "汤锅"
   ],

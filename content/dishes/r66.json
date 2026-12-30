@@ -5,7 +5,8 @@
   "kind": "豆腐",
   "minutes": 30,
   "timeLabel": null,
-  "level": 2,
+  "level": 3,
+  "levelReason": "豆腐要挂糊、煎出脆皮，最后裹汁还不能破",
   "tools": [
     "平底锅"
   ],

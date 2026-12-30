@@ -1,0 +1,70 @@
+{
+  "id": "r135",
+  "name": "皮蛋豆腐",
+  "art": 135,
+  "kind": "豆腐",
+  "minutes": 5,
+  "timeLabel": null,
+  "level": 1,
+  "levelReason": "切好摆盘，调匀三样调料直接淋上去",
+  "tools": [
+    "免开火"
+  ],
+  "taste": "酸香",
+  "intro": "皮蛋切瓣配嫩豆腐，酱汁只用生抽、糖和醋。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "皮蛋豆腐",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E7%9A%AE%E8%9B%8B%E8%B1%86%E8%85%90.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "062eec9181019751744d103978b7343f6069f4e8",
+    "path": "dishes/vegetable_dish/皮蛋豆腐.md",
+    "note": "取原文基础用料。香油、辣椒油、花生碎、葱和香菜均为可选，本版省去。需加热的豆腐不适用此免开火做法。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "皮蛋",
+      "quantity": "2个"
+    },
+    {
+      "name": "内酯豆腐",
+      "quantity": "1盒（即食型）"
+    },
+    {
+      "name": "生抽",
+      "quantity": "15毫升"
+    },
+    {
+      "name": "白糖",
+      "quantity": "2.5克"
+    },
+    {
+      "name": "醋",
+      "quantity": "15毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切块摆盘",
+      "text": "选包装明确可即食的内酯豆腐。切块或片放在盘中央，皮蛋去壳，每个切成四瓣摆好。",
+      "uses": [
+        "内酯豆腐",
+        "皮蛋"
+      ]
+    },
+    {
+      "title": "淋汁",
+      "text": "生抽、白糖和醋搅到糖融化，均匀浇在豆腐和皮蛋上。",
+      "uses": [
+        "生抽",
+        "白糖",
+        "醋",
+        "内酯豆腐",
+        "皮蛋"
+      ]
+    }
+  ]
+}

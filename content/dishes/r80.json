@@ -5,7 +5,8 @@
   "kind": "荤菜",
   "minutes": 40,
   "timeLabel": null,
-  "level": 2,
+  "level": 3,
+  "levelReason": "焯水、上色、焖烧分段完成，收汁容易过火",
   "tools": [
     "炒锅"
   ],

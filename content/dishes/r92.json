@@ -5,7 +5,8 @@
   "kind": "荤菜",
   "minutes": 40,
   "timeLabel": null,
-  "level": 3,
+  "level": 2,
+  "levelReason": "肥牛先焯，配菜焖软后再一起煮",
   "tools": [
     "汤锅"
   ],

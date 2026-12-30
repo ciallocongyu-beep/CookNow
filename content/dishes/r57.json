@@ -5,7 +5,8 @@
   "kind": "蛋蔬",
   "minutes": 15,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "菠菜要先处理，再与煎好的鸡蛋合炒",
   "tools": [
     "炒锅"
   ],

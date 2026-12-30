@@ -3998,5 +3998,998 @@
    ],
    "variant": true
   }
+ ],
+ "r130": [
+  {
+   "bv": "BV1LWxFemEMX",
+   "title": "蓝莓酱三文治",
+   "author": "小喵粑粑",
+   "note": "蓝莓酱分层夹馅",
+   "scope": "topic",
+   "duration": 132,
+   "checked": "2026-12-30",
+   "samples": [
+    29,
+    69,
+    113
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1Rp4y1779y",
+   "title": "果酱鸡蛋三明治",
+   "author": "study梅晶",
+   "note": "多加一层鸡蛋",
+   "scope": "topic",
+   "duration": 123,
+   "checked": "2026-12-30",
+   "samples": [
+    27,
+    65,
+    105
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV16K4y1h76n",
+   "title": "花生果酱三明治",
+   "author": "巧儿灶咖",
+   "note": "从花生酱和果酱开始做，含花生",
+   "scope": "topic",
+   "duration": 573,
+   "checked": "2026-12-30",
+   "samples": [
+    126,
+    303,
+    491
+   ],
+   "variant": true
+  }
+ ],
+ "r131": [
+  {
+   "bv": "BV196sdzfEiB",
+   "title": "速冻水饺怎么煮",
+   "author": "岳阳三姐馄饨饺子",
+   "note": "看下锅和煮制过程",
+   "scope": "topic",
+   "duration": 126,
+   "checked": "2026-12-30",
+   "samples": [
+    27,
+    66,
+    108
+   ]
+  },
+  {
+   "bv": "BV1XBmTB4Evp",
+   "title": "煮速冻水饺简洁教程",
+   "author": "甜栗vv",
+   "note": "半分钟演示水煮",
+   "scope": "topic",
+   "duration": 33,
+   "checked": "2026-12-30",
+   "samples": [
+    7,
+    17,
+    28
+   ]
+  }
+ ],
+ "r132": [
+  {
+   "bv": "BV14Vx6e2E9i",
+   "title": "软嫩蓬松花卷",
+   "author": "村驴",
+   "note": "从和面到蒸制，文字用冷冻成品",
+   "scope": "topic",
+   "duration": 234,
+   "checked": "2026-12-30",
+   "samples": [
+    51,
+    124,
+    200
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1wu4y1Z7BJ",
+   "title": "家常花卷在家做",
+   "author": "海娟美食",
+   "note": "揉面、整形和上锅蒸，不是复热",
+   "scope": "topic",
+   "duration": 221,
+   "checked": "2026-12-30",
+   "samples": [
+    48,
+    117,
+    189
+   ],
+   "variant": true
+  }
+ ],
+ "r133": [
+  {
+   "bv": "BV1mw41197Z4",
+   "title": "奶粉＋红茶＝丝滑奶茶",
+   "author": "想吃冰淇淋的糯米糍",
+   "note": "看冲泡和调奶",
+   "scope": "topic",
+   "duration": 58,
+   "checked": "2026-12-30",
+   "samples": [
+    12,
+    30,
+    49
+   ]
+  },
+  {
+   "bv": "BV1gs411H7v5",
+   "title": "自制奶茶 · 炼奶与红茶包",
+   "variant": true,
+   "author": "请多多米西米西",
+   "note": "用炼奶代替奶粉",
+   "scope": "topic",
+   "duration": 224,
+   "checked": "2026-12-30",
+   "samples": [
+    49,
+    118,
+    192
+   ]
+  }
+ ],
+ "r134": [
+  {
+   "bv": "BV16K4czHE4x",
+   "title": "煮泡面如何正确加蛋",
+   "author": "苏西妈妈日记",
+   "note": "着重演示荷包蛋",
+   "scope": "topic",
+   "duration": 20,
+   "checked": "2026-12-30",
+   "samples": [
+    4,
+    10,
+    17
+   ]
+  },
+  {
+   "bv": "BV1m94y1m7UZ",
+   "title": "泡面加蛋的简单做法",
+   "author": "反魂蝶五分",
+   "note": "面饼与鸡蛋同锅煮",
+   "scope": "topic",
+   "duration": 113,
+   "checked": "2026-12-30",
+   "samples": [
+    24,
+    59,
+    96
+   ]
+  },
+  {
+   "bv": "BV13xmoYuEu1",
+   "title": "三分钟极简煮泡面",
+   "author": "瞎做饭吃饱饱",
+   "note": "看鸡蛋下锅顺序",
+   "scope": "topic",
+   "duration": 174,
+   "checked": "2026-12-30",
+   "samples": [
+    38,
+    92,
+    149
+   ]
+  }
+ ],
+ "r135": [
+  {
+   "bv": "BV1YR4y1i76P",
+   "title": "皮蛋豆腐的家常配方",
+   "author": "老东北美食",
+   "note": "看酱汁和摆盘",
+   "scope": "topic",
+   "duration": 403,
+   "checked": "2026-12-30",
+   "samples": [
+    88,
+    213,
+    345
+   ]
+  },
+  {
+   "bv": "BV1ev4y1M7kS",
+   "title": "皮蛋拌豆腐",
+   "author": "美食强",
+   "note": "蒜末和料汁的调法",
+   "scope": "topic",
+   "duration": 102,
+   "checked": "2026-12-30",
+   "samples": [
+    22,
+    54,
+    87
+   ]
+  },
+  {
+   "bv": "BV1PZ421T7Pw",
+   "title": "皮蛋豆腐不腥不涩的小窍门",
+   "author": "范大厨来了",
+   "note": "处理皮蛋、淋汁",
+   "scope": "topic",
+   "duration": 159,
+   "checked": "2026-12-30",
+   "samples": [
+    34,
+    84,
+    136
+   ]
+  }
+ ],
+ "r136": [
+  {
+   "bv": "BV1inLM6RE5b",
+   "title": "肉饼蒸蛋的做法",
+   "author": "我的样子平平无奇",
+   "note": "肉馅里打入整蛋",
+   "scope": "topic",
+   "duration": 195,
+   "checked": "2026-12-30",
+   "samples": [
+    42,
+    103,
+    167
+   ]
+  },
+  {
+   "bv": "BV1LZVA6MEQ5",
+   "title": "肉饼蒸蛋做法",
+   "author": "天天相见厨房",
+   "note": "调肉馅和蒸制",
+   "scope": "topic",
+   "duration": 270,
+   "checked": "2026-12-30",
+   "samples": [
+    59,
+    143,
+    231
+   ]
+  }
+ ],
+ "r137": [
+  {
+   "bv": "BV1uh411L7tk",
+   "title": "速冻饺子做煎饺",
+   "author": "河水洋洋实验室",
+   "note": "看煎制时的水量",
+   "scope": "topic",
+   "duration": 108,
+   "checked": "2026-12-30",
+   "samples": [
+    23,
+    57,
+    92
+   ]
+  },
+  {
+   "bv": "BV1Fbp3zkEdt",
+   "title": "冻饺子做懒人煎饺",
+   "author": "黄木了",
+   "note": "平底锅焖煎",
+   "scope": "topic",
+   "duration": 45,
+   "checked": "2026-12-30",
+   "samples": [
+    9,
+    23,
+    38
+   ]
+  },
+  {
+   "bv": "BV1z5411n74h",
+   "title": "生煎速冻饺子",
+   "author": "爱吃烤鱼的柚子",
+   "note": "观察底部上色",
+   "scope": "topic",
+   "duration": 155,
+   "checked": "2026-12-30",
+   "samples": [
+    34,
+    82,
+    132
+   ]
+  }
+ ],
+ "r138": [
+  {
+   "bv": "BV1ut4y1D7oJ",
+   "title": "传统名菜蚂蚁上树",
+   "author": "老饭骨",
+   "note": "看炒料和粉丝下锅",
+   "scope": "topic",
+   "duration": 176,
+   "checked": "2026-12-30",
+   "samples": [
+    38,
+    93,
+    151
+   ]
+  },
+  {
+   "bv": "BV1J14y117ba",
+   "title": "厨师长分享蚂蚁上树",
+   "author": "美食作家王刚R",
+   "note": "有过油步骤，文字采用泡软的粉丝",
+   "scope": "topic",
+   "duration": 208,
+   "checked": "2026-12-30",
+   "samples": [
+    45,
+    110,
+    178
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1Mh411A738",
+   "title": "肉末和红薯粉条做蚂蚁上树",
+   "author": "JT食记",
+   "note": "红薯粉配肉末",
+   "scope": "topic",
+   "duration": 143,
+   "checked": "2026-12-30",
+   "samples": [
+    31,
+    75,
+    122
+   ]
+  }
+ ],
+ "r139": [
+  {
+   "bv": "BV1Ff4y1P7ng",
+   "title": "蒜蓉烤茄子",
+   "author": "爱美食的团子呀",
+   "note": "看茄子划口和铺料",
+   "scope": "topic",
+   "duration": 68,
+   "checked": "2026-12-30",
+   "samples": [
+    14,
+    36,
+    58
+   ]
+  },
+  {
+   "bv": "BV1xT4y1L7hb",
+   "title": "家庭版蒜蓉烤茄子",
+   "author": "阿李厨房",
+   "note": "蒜蓉酱调制和烤制",
+   "scope": "topic",
+   "duration": 218,
+   "checked": "2026-12-30",
+   "samples": [
+    47,
+    115,
+    187
+   ]
+  },
+  {
+   "bv": "BV1aeT46JEPv",
+   "title": "烤箱版蒜蓉烤茄子",
+   "author": "宅星别慌",
+   "note": "烤箱操作与蒜香调料",
+   "scope": "topic",
+   "duration": 42,
+   "checked": "2026-12-30",
+   "samples": [
+    9,
+    22,
+    36
+   ]
+  }
+ ],
+ "r140": [
+  {
+   "bv": "BV1hipUzaEHH",
+   "title": "干锅花菜家庭小火灶版",
+   "author": "Fish吃了没",
+   "note": "家用灶炒出干香",
+   "scope": "topic",
+   "duration": 356,
+   "checked": "2026-12-30",
+   "samples": [
+    78,
+    188,
+    305
+   ]
+  },
+  {
+   "bv": "BV1Rb4y147bZ",
+   "title": "干锅花菜的家常做法",
+   "author": "美食强",
+   "note": "搭配洋葱",
+   "scope": "topic",
+   "duration": 176,
+   "checked": "2026-12-30",
+   "samples": [
+    38,
+    93,
+    151
+   ],
+   "variant": true
+  }
+ ],
+ "r141": [
+  {
+   "bv": "BV1Ga5QzWEW5",
+   "title": "自制凉拌鸡丝",
+   "author": "小鹿多吃点",
+   "note": "煮鸡、调汁和拌匀",
+   "scope": "topic",
+   "duration": 65,
+   "checked": "2026-12-30",
+   "samples": [
+    14,
+    34,
+    55
+   ]
+  },
+  {
+   "bv": "BV1me411p7em",
+   "title": "凉拌鸡丝的料汁",
+   "author": "周妈妈美食",
+   "note": "鸡胸肉撕丝和调味",
+   "scope": "topic",
+   "duration": 127,
+   "checked": "2026-12-30",
+   "samples": [
+    27,
+    67,
+    108
+   ]
+  }
+ ],
+ "r142": [
+  {
+   "bv": "BV14Qt8eZEdh",
+   "title": "回锅肉手把手教程",
+   "author": "村驴",
+   "note": "切肉和煸炒",
+   "scope": "topic",
+   "duration": 151,
+   "checked": "2026-12-30",
+   "samples": [
+    33,
+    80,
+    129
+   ]
+  },
+  {
+   "bv": "BV1CHsM64E4e",
+   "title": "厨师长分享家常回锅肉",
+   "author": "美食作家王刚R",
+   "note": "整块煮肉后切片回锅",
+   "scope": "topic",
+   "duration": 590,
+   "checked": "2026-12-30",
+   "samples": [
+    129,
+    312,
+    506
+   ]
+  }
+ ],
+ "r143": [
+  {
+   "bv": "BV1454y1i7N8",
+   "title": "冬瓜卷肉末",
+   "author": "客家人铁头",
+   "note": "切薄片、卷馅、蒸制",
+   "scope": "topic",
+   "duration": 156,
+   "checked": "2026-12-30",
+   "samples": [
+    34,
+    82,
+    133
+   ]
+  },
+  {
+   "bv": "BV1oF411F7wD",
+   "title": "清淡鲜嫩的冬瓜酿肉",
+   "author": "随手做美食",
+   "note": "冬瓜挖窝填馅，造型不同",
+   "scope": "topic",
+   "duration": 56,
+   "checked": "2026-12-30",
+   "samples": [
+    12,
+    29,
+    47
+   ],
+   "variant": true
+  }
+ ],
+ "r144": [
+  {
+   "bv": "BV1wygCzBEJV",
+   "title": "客家青椒酿肉",
+   "author": "天天相见厨房阿鹏",
+   "note": "整椒填肉后煎制",
+   "scope": "topic",
+   "duration": 489,
+   "checked": "2026-12-30",
+   "samples": [
+    107,
+    259,
+    419
+   ]
+  },
+  {
+   "bv": "BV1NG4y177d2",
+   "title": "青椒酿五花肉",
+   "author": "美食作家王刚R",
+   "note": "用五花肉调馅",
+   "scope": "topic",
+   "duration": 238,
+   "checked": "2026-12-30",
+   "samples": [
+    52,
+    126,
+    204
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1Fx4y1F73r",
+   "title": "青椒酿肉下饭做法",
+   "author": "娜娜美食记",
+   "note": "塞肉、淋汁和焖烧",
+   "scope": "topic",
+   "duration": 38,
+   "checked": "2026-12-30",
+   "samples": [
+    8,
+    20,
+    32
+   ]
+  }
+ ],
+ "r145": [
+  {
+   "bv": "BV1Pm42147RE",
+   "title": "四个鸡腿做黄焖鸡",
+   "author": "小弟萝卜呀",
+   "note": "鸡腿用量不同",
+   "scope": "topic",
+   "duration": 364,
+   "checked": "2026-12-30",
+   "samples": [
+    80,
+    192,
+    312
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1BJ411e7bA",
+   "title": "全鸡腿肉的黄焖鸡",
+   "author": "卷卷名字被吃掉了",
+   "note": "香菇鸡腿砂锅焖制",
+   "scope": "topic",
+   "duration": 92,
+   "checked": "2026-12-30",
+   "samples": [
+    20,
+    48,
+    78
+   ]
+  },
+  {
+   "bv": "BV11V4y1Y7jo",
+   "title": "用小电锅做黄焖鸡",
+   "author": "菠菠菠子",
+   "note": "小电锅版本",
+   "scope": "topic",
+   "duration": 75,
+   "checked": "2026-12-30",
+   "samples": [
+    16,
+    39,
+    64
+   ],
+   "variant": true
+  }
+ ],
+ "r146": [
+  {
+   "bv": "BV1NMXTYKE6M",
+   "title": "宫保鸡丁的详细做法",
+   "author": "天天相见厨房阿鹏",
+   "note": "加蔬菜丁的搭配",
+   "scope": "topic",
+   "duration": 495,
+   "checked": "2026-12-30",
+   "samples": [
+    108,
+    262,
+    424
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1R1421476d",
+   "title": "宫保鸡丁定量教程",
+   "author": "村驴",
+   "note": "鸡丁处理和下锅顺序",
+   "scope": "topic",
+   "duration": 134,
+   "checked": "2026-12-30",
+   "samples": [
+    29,
+    71,
+    114
+   ]
+  },
+  {
+   "bv": "BV1ivhe6KEER",
+   "title": "宫保鸡丁的三大要素",
+   "author": "美食作家王刚R",
+   "note": "看鸡丁腌制和合炒",
+   "scope": "topic",
+   "duration": 459,
+   "checked": "2026-12-30",
+   "samples": [
+    100,
+    243,
+    393
+   ]
+  }
+ ],
+ "r147": [
+  {
+   "bv": "BV1cs421M7AM",
+   "title": "北方版鱼香肉丝",
+   "author": "村驴",
+   "note": "北方家常配菜",
+   "scope": "topic",
+   "duration": 137,
+   "checked": "2026-12-30",
+   "samples": [
+    30,
+    72,
+    117
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1zZAAerEJ3",
+   "title": "鱼香肉丝家常做法",
+   "author": "董小厨家常菜",
+   "note": "里脊上浆和碗汁",
+   "scope": "topic",
+   "duration": 216,
+   "checked": "2026-12-30",
+   "samples": [
+    47,
+    114,
+    185
+   ]
+  },
+  {
+   "bv": "BV1QV4y1y7tx",
+   "title": "老味鱼香肉丝",
+   "author": "老饭骨",
+   "note": "切丝和鱼香汁示范",
+   "scope": "topic",
+   "duration": 798,
+   "checked": "2026-12-30",
+   "samples": [
+    175,
+    422,
+    684
+   ]
+  }
+ ],
+ "r148": [
+  {
+   "bv": "BV1RT4QzXEyD",
+   "title": "糖醋里脊定量教程",
+   "author": "村驴",
+   "note": "上粉炸肉和裹汁",
+   "scope": "topic",
+   "duration": 351,
+   "checked": "2026-12-30",
+   "samples": [
+    77,
+    186,
+    301
+   ]
+  },
+  {
+   "bv": "BV1VCZvYCEQH",
+   "title": "糖醋里脊详细做法",
+   "author": "菜鸟美食",
+   "note": "从切条到熬酱",
+   "scope": "topic",
+   "duration": 186,
+   "checked": "2026-12-30",
+   "samples": [
+    40,
+    98,
+    159
+   ]
+  },
+  {
+   "bv": "BV1Wg411L7Jx",
+   "title": "糖醋里脊的经典做法",
+   "author": "美食作家王刚R",
+   "note": "看炸肉和酱汁稠度",
+   "scope": "topic",
+   "duration": 203,
+   "checked": "2026-12-30",
+   "samples": [
+    44,
+    107,
+    174
+   ]
+  }
+ ],
+ "r149": [
+  {
+   "bv": "BV1pr421K7Fq",
+   "title": "地三鲜定量教程",
+   "author": "村驴",
+   "note": "三样蔬菜分开过油",
+   "scope": "topic",
+   "duration": 137,
+   "checked": "2026-12-30",
+   "samples": [
+    30,
+    72,
+    117
+   ]
+  },
+  {
+   "bv": "BV1st4y1Y73H",
+   "title": "地三鲜怎么做才好吃",
+   "author": "马壮实Hera",
+   "note": "炸制和收汁对照",
+   "scope": "topic",
+   "duration": 283,
+   "checked": "2026-12-30",
+   "samples": [
+    62,
+    149,
+    242
+   ]
+  },
+  {
+   "bv": "BV1CV1fzqEKf",
+   "title": "非油炸版地三鲜",
+   "author": "盐嗝",
+   "note": "少油做法，火候不同",
+   "scope": "topic",
+   "duration": 48,
+   "checked": "2026-12-30",
+   "samples": [
+    10,
+    25,
+    41
+   ],
+   "variant": true
+  }
+ ],
+ "r150": [
+  {
+   "bv": "BV1W541187Un",
+   "title": "一个土豆一把白糖做拔丝",
+   "author": "大厨来了哟",
+   "note": "看糖浆颜色",
+   "scope": "topic",
+   "duration": 316,
+   "checked": "2026-12-30",
+   "samples": [
+    69,
+    167,
+    271
+   ]
+  },
+  {
+   "bv": "BV1nh411R7ZB",
+   "title": "拔丝土豆的做法",
+   "author": "杰锅美食分享",
+   "note": "炒糖和拉丝效果",
+   "scope": "topic",
+   "duration": 131,
+   "checked": "2026-12-30",
+   "samples": [
+    28,
+    69,
+    112
+   ]
+  },
+  {
+   "bv": "BV1t4411P7As",
+   "title": "拔丝土豆的油拔做法",
+   "author": "美食作家王刚R",
+   "note": "油拔法，文字用水熬糖",
+   "scope": "topic",
+   "duration": 133,
+   "checked": "2026-12-30",
+   "samples": [
+    29,
+    70,
+    114
+   ],
+   "variant": true
+  }
+ ],
+ "r151": [
+  {
+   "bv": "BV1eo4y1Q7Br",
+   "title": "手残党版蛋包饭",
+   "author": "阿林吃土",
+   "note": "蛋皮包住炒饭",
+   "scope": "topic",
+   "duration": 73,
+   "checked": "2026-12-30",
+   "samples": [
+    16,
+    38,
+    62
+   ]
+  },
+  {
+   "bv": "BV1iP4y1m7u4",
+   "title": "茄汁浓郁的蛋包饭",
+   "author": "郭师傅与单大厨",
+   "note": "茄汁炒饭和蛋皮",
+   "scope": "topic",
+   "duration": 55,
+   "checked": "2026-12-30",
+   "samples": [
+    12,
+    29,
+    47
+   ]
+  },
+  {
+   "bv": "BV1mz4y1t7Ay",
+   "title": "蛋包饭家常做法",
+   "author": "南木Cooking",
+   "note": "盖蛋配酱的版本",
+   "scope": "topic",
+   "duration": 52,
+   "checked": "2026-12-30",
+   "samples": [
+    11,
+    26,
+    43
+   ],
+   "variant": true
+  }
+ ],
+ "r152": [
+  {
+   "bv": "BV1icu46fEY4",
+   "title": "虾仁韭菜盒子",
+   "author": "艾米妈的居家食记",
+   "note": "虾仁与韭菜的搭配",
+   "scope": "topic",
+   "duration": 410,
+   "checked": "2026-12-30",
+   "samples": [
+    90,
+    217,
+    351
+   ]
+  },
+  {
+   "bv": "BV1ygeyeCEp9",
+   "title": "韭菜、虾仁、鸡蛋馅韭菜盒子",
+   "author": "威海吕姐",
+   "note": "三鲜馅和平底锅烙制",
+   "scope": "topic",
+   "duration": 119,
+   "checked": "2026-12-30",
+   "samples": [
+    26,
+    63,
+    102
+   ]
+  }
+ ],
+ "r153": [
+  {
+   "bv": "BV13P4y197Aq",
+   "title": "脆皮炸鲜奶",
+   "author": "趣味余年",
+   "note": "奶糊定形和炸制",
+   "scope": "topic",
+   "duration": 256,
+   "checked": "2026-12-30",
+   "samples": [
+    56,
+    135,
+    219
+   ]
+  },
+  {
+   "bv": "BV1U7411E7LH",
+   "title": "厨师长分享炸鲜奶",
+   "author": "美食作家王刚R",
+   "note": "看熬奶糊和油温",
+   "scope": "topic",
+   "duration": 250,
+   "checked": "2026-12-30",
+   "samples": [
+    54,
+    131,
+    213
+   ]
+  },
+  {
+   "bv": "BV1BK4y1V7pg",
+   "title": "饭店里的炸鲜奶",
+   "author": "美食达人计划",
+   "note": "裹粉和奶心切面",
+   "scope": "topic",
+   "duration": 154,
+   "checked": "2026-12-30",
+   "samples": [
+    33,
+    81,
+    132
+   ]
+  }
+ ],
+ "r154": [
+  {
+   "bv": "BV1ez421h7SA",
+   "title": "家庭版鱼香茄子",
+   "author": "范大厨来了",
+   "note": "免油炸版本",
+   "scope": "topic",
+   "duration": 165,
+   "checked": "2026-12-30",
+   "samples": [
+    36,
+    87,
+    141
+   ],
+   "variant": true
+  },
+  {
+   "bv": "BV1qwR6B1EYV",
+   "title": "鱼香茄子的做法",
+   "author": "快乐分享69",
+   "note": "看茄条过油和挂汁",
+   "scope": "topic",
+   "duration": 348,
+   "checked": "2026-12-30",
+   "samples": [
+    76,
+    184,
+    298
+   ]
+  },
+  {
+   "bv": "BV1Hs411j7Tn",
+   "title": "少油型鱼香茄子",
+   "author": "美食作家王刚R",
+   "note": "少油处理茄条",
+   "scope": "topic",
+   "duration": 182,
+   "checked": "2026-12-30",
+   "samples": [
+    40,
+    96,
+    156
+   ],
+   "variant": true
+  }
  ]
 }

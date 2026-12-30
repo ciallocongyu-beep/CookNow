@@ -5,7 +5,8 @@
   "kind": "蛋蔬",
   "minutes": 20,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "等茄子烧软，再让番茄汁裹上茄块",
   "tools": [
     "炒锅"
   ],

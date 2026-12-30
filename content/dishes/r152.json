@@ -1,0 +1,93 @@
+{
+  "id": "r152",
+  "name": "韭菜盒子",
+  "art": 152,
+  "kind": "主食",
+  "minutes": 150,
+  "timeLabel": null,
+  "level": 3,
+  "levelReason": "和面醒面后要擀薄包馅，封口不能漏，中心也得煎熟",
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "咸香",
+  "intro": "薄面皮里包着韭菜、鸡蛋和虾仁，煎到两面金黄。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "韭菜盒子",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E9%9F%AD%E8%8F%9C%E7%9B%92%E5%AD%90.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "67e65ec69c58dffc8da4675aebbc7f5b840db414",
+    "path": "dishes/staple/韭菜盒子.md",
+    "note": "原文总时长约2.5小时。清单有10毫升香油，操作未写用途，只列实际用于煎制的食用油。加水量和煎油量均未注明。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "韭菜",
+      "quantity": "500克"
+    },
+    {
+      "name": "虾仁",
+      "quantity": "100克"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "3个"
+    },
+    {
+      "name": "盐",
+      "quantity": "5克"
+    },
+    {
+      "name": "面粉",
+      "quantity": "250克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "煎制用，量未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "和面醒面",
+      "text": "面粉放大碗，分次加水搅拌揉至光滑，静置30分钟。",
+      "uses": [
+        "面粉"
+      ],
+      "seconds": 1800
+    },
+    {
+      "title": "调馅",
+      "text": "韭菜洗净沥干切碎，和打散的鸡蛋、盐拌匀，备好虾仁。",
+      "uses": [
+        "韭菜",
+        "鸡蛋",
+        "盐",
+        "虾仁"
+      ]
+    },
+    {
+      "title": "擀皮包馅",
+      "text": "面团分成小份，逐个擀成薄圆片。放入韭菜蛋馅和虾仁，对折捏紧边缘。",
+      "uses": [
+        "面粉",
+        "韭菜",
+        "鸡蛋",
+        "虾仁"
+      ]
+    },
+    {
+      "title": "煎透",
+      "text": "锅热加油，两面煎至金黄，原文参考3～4分钟。检查中心蛋液凝固、虾仁完全不透明且紧实，没熟就继续加热。",
+      "uses": [
+        "食用油",
+        "虾仁",
+        "鸡蛋",
+        "韭菜"
+      ]
+    }
+  ]
+}

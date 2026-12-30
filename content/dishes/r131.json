@@ -1,0 +1,56 @@
+{
+  "id": "r131",
+  "name": "水煮速冻饺子",
+  "art": 131,
+  "kind": "主食",
+  "minutes": null,
+  "timeLabel": "下锅约8分钟",
+  "level": 1,
+  "levelReason": "无需和面包馅，按包装说明煮透即可",
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "咸香",
+  "intro": "用整包买来的速冻饺子，轻轻拨水就不容易粘底。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "速冻水饺",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/semi-finished/%E9%80%9F%E5%86%BB%E6%B0%B4%E9%A5%BA.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "cfc879d69e8e4d44f6592bc3e62583130a1d3942",
+    "path": "dishes/semi-finished/速冻水饺.md",
+    "note": "水量和下锅后的时间取自原文，未计烧水。馅料和过敏原请核对包装，浮起仅是检查的时机。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "速冻水饺",
+      "quantity": "7～10个"
+    }
+  ],
+  "steps": [
+    {
+      "title": "烧水下饺",
+      "text": "汤锅加约饺子总体积两倍的水，烧开。按包装说明下饺子，别一次放得太挤。",
+      "uses": [
+        "速冻水饺"
+      ]
+    },
+    {
+      "title": "轻轻拨水",
+      "text": "隔一会儿用勺沿锅底轻轻拨动水，避免铲破面皮。饺子浮起来后停止搅动。",
+      "uses": [
+        "速冻水饺"
+      ]
+    },
+    {
+      "title": "检查熟度",
+      "text": "再次沸腾后取一个检查。皮还夹生可加80毫升凉水再煮开。原文下锅后约8分钟，实际以包装指引和内馅完全熟透为准。",
+      "uses": [
+        "速冻水饺"
+      ]
+    }
+  ]
+}

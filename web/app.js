@@ -4,7 +4,8 @@ const { dict, dishes, videos } = DATA;
 const database = new Map(dishes.map((r) => [r.id, r]));
 const groups = Object.fromEntries(Object.entries(dict.groups).map(([k, v]) => [k, v.split(' ')]));
 const ingredients = Object.values(groups).flat();
-const moreArt = dict.moreArt.split(' '),
+const newArt = dict.newArt.split(' '),
+  moreArt = dict.moreArt.split(' '),
   baseArt = dict.art.split(' '),
   extraArt = dict.extra.split(' ');
 const safetyURL =
@@ -72,7 +73,7 @@ function refPanel(r) {
   ];
 }
 
-const levels = ['不限', '新手', '家常', '进阶'];
+const { levels } = Rules;
 const prefsBase = Rules.defaults();
 const android =
   location.hostname === 'appassets.androidplatform.net' &&
@@ -118,6 +119,7 @@ if (db.active && db.active.revision !== database.get(db.active.id).revision) {
   };
 }
 let prefs = { ...Rules.defaults(), ...db.prefs };
+prefs.level = Rules.normalizeLevel(prefs.level);
 if (!db.keep) {
   prefs.avoid = [];
   prefs.allergy = [];
@@ -176,13 +178,24 @@ function save() {
     say('本次修改仅在当前页面有效，请允许本地存储。');
   }
 }
-function spr(sheet, n, col, cls = '', cx, cy) {
+function spr(sheet, n, col, cls = '', cx, cy, scale = col) {
   const x = cx ?? (((n % col) + 0.5) * 100) / col,
     y = cy ?? ((Math.floor(n / col) + 0.5) * 100) / col;
-  return `<span class="art atlas-${sheet} ${cls}" aria-hidden="true" style="--col:${col};--x:${(x * col - 50) / (col - 1)}%;--y:${(y * col - 50) / (col - 1)}%"></span>`;
+  return `<span class="art atlas-${sheet} ${cls}" aria-hidden="true" style="--col:${scale};--x:${(x * scale - 50) / (scale - 1)}%;--y:${(y * scale - 50) / (scale - 1)}%"></span>`;
 }
 const pot = (cls = '') => spr('kitchen', 0, 4, 'mascot ' + cls);
 function food(name, cls = '') {
+  const fresh = newArt.indexOf(name);
+  if (fresh >= 0)
+    return spr(
+      'food-d',
+      fresh,
+      3,
+      cls,
+      [18.1, 50.1, 82.1, 17.1, 49.1, 81.9, 16.5, 48.15, 82][fresh],
+      [18.9, 50.5, 82.4][Math.floor(fresh / 3)],
+      3.11,
+    );
   const extra = moreArt.indexOf(name);
   if (extra >= 0) {
     const idx = extra % 36;
@@ -207,6 +220,17 @@ function plate(r, cls = '') {
   if (r.art > 54) {
     const index = r.art - 55,
       cell = index % 25;
+    // The newest sheet has narrower gutters and a lower top row.
+    if (r.art >= 130)
+      return spr(
+        'plates-g',
+        cell,
+        5,
+        cls,
+        [10.34, 30.04, 49.65, 69.45, 89.38][cell % 5],
+        [13.06, 32.17, 51.5, 70.78, 90.25][Math.floor(cell / 5)],
+        5.08,
+      );
     return spr(
       ['plates-d', 'plates-e', 'plates-f'][Math.floor(index / 25)],
       cell,
@@ -394,6 +418,30 @@ function openList(kind, quick = false) {
   view = kind;
   go('list');
 }
+const levelHints = [
+  '所有难度都能抽到',
+  '步骤少，切配和火候都容易掌握',
+  '需要分步处理食材，留意下锅顺序',
+  '讲究刀工、火候或整形，需要多道工序',
+];
+function setLevel(value) {
+  if (prefs.level === value) return;
+  prefs.level = value;
+  change();
+  $('.difficulty [aria-pressed="true"]')?.focus({ preventScroll: true });
+}
+function difficulty() {
+  return `<div class="difficulty" role="group" aria-label="做菜难度">
+    <strong>难度</strong><div class="level-options">${levels
+      .map((level, index) => {
+        const bars = index
+          ? '<span class="level-bars" aria-hidden="true">' + '<i></i>'.repeat(index) + '</span>'
+          : '';
+        return `<button type="button" aria-pressed="${prefs.level === level}" title="${levelHints[index]}" ${action(() => setLevel(level))}>${bars}${level}</button>`;
+      })
+      .join('')}</div>
+  </div>`;
+}
 function home() {
   const m = stats(),
     has = db.selected.length > 0;
@@ -418,9 +466,9 @@ function home() {
   const shown = [...new Set([...first, ...ingredients])]
     .filter((n) => !db.selected.includes(n))
     .slice(0, 8);
+  const browseCount = has ? 0 : Rules.match(dishes, { ...db, prefs }, true).rows.length;
   const other = [
     prefs.minutes ? prefs.minutes + '分钟内' : '',
-    prefs.level === '不限' ? '' : prefs.level,
     prefs.taste === '不限' ? '' : prefs.taste,
   ].filter(Boolean);
   const summary = [
@@ -438,8 +486,14 @@ function home() {
         ? `现在能做 <b>${m.ready.length}</b> 道菜 ${ico('ChevronRight', 16)}`
         : m.near.length
           ? `有 <b>${m.near.length}</b> 道只差一两样 ${ico('ChevronRight', 16)}`
-          : '暂无匹配，看看原因'
-      : '不选食材也能随缘抽一道';
+          : m.more.length
+            ? `有 <b>${m.more.length}</b> 道用得上，查看缺料 ${ico('ChevronRight', 16)}`
+            : '暂无匹配，看看原因'
+      : prefs.level !== '不限'
+        ? browseCount
+          ? levelHints[levels.indexOf(prefs.level)]
+          : '当前筛选无结果，点这里调整'
+        : '不选食材也能随缘抽一道';
   return `<div class="main home">
     <header class="brand">${logosvg}<strong>有啥吃啥</strong>${btn(ico('Settings', 25), () => openSheet('settings'), 'round', '设置')}</header>
     <div class="welcome"><h1>家里有<span class="swash">什么？</span></h1>${pot()}</div>
@@ -467,6 +521,7 @@ function home() {
           )}</div>`,
       )
       .join('')}
+    ${difficulty()}
     ${selectedTags()}
     <div class="line common"><h3>常用食材</h3>${btn(
       '全部' + ico('ChevronRight', 18),
@@ -484,7 +539,7 @@ function home() {
         }),
       )
       .join('')}</div>
-    ${has ? '' : `<div class="browse">${btn(ico('BookOpen', 20) + '全部 ' + dishes.length + ' 道菜' + ico('ChevronRight', 16), () => openList('all'), 'text')}${btn(ico('Clock', 19) + '15 分钟快手菜', () => openList('all', true), 'text')}</div>`}
+    ${has ? '' : `<div class="browse">${btn(ico('BookOpen', 20) + (prefs.level === '不限' ? '全部' : prefs.level) + ' ' + browseCount + ' 道菜' + ico('ChevronRight', 16), () => openList('all'), 'text')}${btn(ico('Clock', 19) + '15 分钟快手菜', () => openList('all', true), 'text')}</div>`}
     <section class="options">
     ${btn(ico('SlidersHorizontal') + '<b>忌口与偏好</b><small>' + esc(summary || '不限') + '</small>' + ico('ChevronRight', 19), openPrefs, 'optionrow')}
     <div class="line basics">${btn(ico(quick ? 'SquareCheck' : 'Square', 22) + '常备油、盐', () => {
@@ -511,6 +566,10 @@ function home() {
           return;
         }
         if (!has) {
+          if (!browseCount) {
+            openList('all');
+            return;
+          }
           openSheet('random');
           return;
         }
@@ -576,8 +635,9 @@ function prefSheet() {
     draft.allergy.join('、') || '未设置',
     'ShieldCheck',
   )}
+  <p class="tip">速冻饺子、速冻花卷和方便面的配料因品牌而异。设置忌口后会跳过这些食材。</p>
   <h3>做饭时间</h3>${choices('minutes', [0, 15, 30, 60], (n) => (n ? (n === 60 ? '1 小时内' : n + ' 分钟内') : '不限'))}
-  <h3>难度</h3>${choices('level', levels)}
+  <h3>难度</h3>${choices('level', levels)}<p class="tip">${levelHints[levels.indexOf(draft.level)]}。难度与耗时分开筛选。</p>
   ${actionRow(
     '口味与常备调料',
     () => {
@@ -681,13 +741,13 @@ function getSheet() {
   if (id === 'tools')
     return [
       '用什么做',
-      `<p class="tip">只看能用这件厨具完成的菜。凉拌菜也会保留。</p>${choices('tool', ['不限', '炒锅', '平底锅', '蒸锅', '汤锅', '电饭煲', '烤箱', '免开火', '空气炸锅', '电压力锅', '料理机'])}`,
+      `<p class="tip">只看能用这件厨具完成的菜。凉拌菜也会保留。</p>${choices('tool', ['不限', '炒锅', '平底锅', '蒸锅', '汤锅', '电饭煲', '烤箱', '免开火', '空气炸锅', '电压力锅', '料理机', '面包机'])}`,
       btn('确定', applyDraft, 'primary'),
     ];
   if (id === 'random')
     return [
       '随缘抽一道',
-      `<div class="empty">${pot()}<p>还没选食材，会从符合忌口和偏好的菜里随机挑选。需要自己核对食材。</p></div>`,
+      `<div class="empty">${pot()}<p>${prefs.level === '不限' ? '还没选食材' : '已选「' + prefs.level + '」难度'}，会从符合忌口和偏好的菜里随机挑选。需要自己核对食材。</p></div>`,
       btn(
         '先选食材',
         () => {
@@ -720,7 +780,7 @@ function getSheet() {
     };
     return [
       '设置',
-      `<p class="tip">有啥吃啥　0.3.1<br>${dishes.length} 道家常菜，${Object.values(videos).flat().length} 条视频索引。图片和文字离线可读。点「文字做法参考」可看作者与原文。打开原文和视频需联网。</p>
+      `<p class="tip">有啥吃啥　0.4.0<br>${dishes.length} 道家常菜，${Object.values(videos).flat().length} 条视频索引。图片和文字离线可读。点「文字做法参考」可看作者与原文。打开原文和视频需联网。</p>
     ${opt('large', '大号文字')}${opt('dark', '深色模式')}${opt('motion', '界面动效')}${opt('sounds', '操作音效')}${opt('timerSound', '计时提醒音')}
     ${actionRow(
       '隐藏的菜',
@@ -958,7 +1018,7 @@ function drawNext() {
   go('detail');
 }
 function direct(r) {
-  const block = Rules.rejection(r, prefs, db.hidden);
+  const block = Rules.access(r, prefs, db.hidden);
   if (block) {
     say(block + '，请先检查当前筛选');
     return;
@@ -972,7 +1032,7 @@ function direct(r) {
 }
 function rowCard(x, extra = '') {
   const r = x.recipe,
-    ban = Rules.rejection(r, prefs, db.hidden);
+    ban = Rules.access(r, prefs, db.hidden);
   const showSource = !db.selected.length && !ban && !extra;
   const reason =
     ban ||
@@ -993,28 +1053,83 @@ function noItems(heading, text, cta, fn) {
 function listPage() {
   const m = stats(),
     all = Rules.match(dishes, { ...db, prefs }, true).rows;
+  const expand = !m.near.length && !!m.more.length;
   const labels = [
     ['ready', '能做 ' + m.ready.length],
-    ['near', '差一两样 ' + m.near.length],
+    ['near', expand ? '缺多样 ' + m.more.length : '差一两样 ' + m.near.length],
     ['all', '全部菜谱'],
   ];
-  let a = view === 'all' ? all : m[view];
-  if (listQuick) a = a.filter((x) => x.recipe.minutes && x.recipe.minutes <= 15);
-  if (listKind === '本次上新') a = a.filter((x) => x.recipe.art > 54);
-  else if (listKind === '有视频')
-    a = a.filter((x) => Rules.visibleVideos(videos[x.recipe.id] || [], prefs, db.badVideos).length);
-  else if (listKind !== '全部') a = a.filter((x) => x.recipe.kind === listKind);
-  if (libraryQuery) {
-    const term = Object.prototype.hasOwnProperty.call(dict.aliases, libraryQuery)
-      ? dict.aliases[libraryQuery]
-      : libraryQuery;
-    a = a.filter(
-      ({ recipe: r }) =>
-        r.name.includes(term) ||
-        r.source.title.includes(term) ||
-        r.source.site.toLowerCase().includes(term.toLowerCase()) ||
-        r.source.author.toLowerCase().includes(term.toLowerCase()) ||
-        r.ingredients.some((i) => i.name.includes(term)),
+  const showMore = view === 'near' && expand;
+  const a = filterList(view === 'all' ? all : showMore ? m.more : m[view]);
+  function filterList(a) {
+    if (listQuick) a = a.filter((x) => x.recipe.minutes && x.recipe.minutes <= 15);
+    if (listKind === '本次上新') a = a.filter((x) => x.recipe.art >= 130);
+    else if (listKind === '有视频')
+      a = a.filter(
+        (x) => Rules.visibleVideos(videos[x.recipe.id] || [], prefs, db.badVideos).length,
+      );
+    else if (listKind !== '全部') a = a.filter((x) => x.recipe.kind === listKind);
+    if (libraryQuery) {
+      const term = Object.prototype.hasOwnProperty.call(dict.aliases, libraryQuery)
+        ? dict.aliases[libraryQuery]
+        : libraryQuery;
+      a = a.filter(
+        ({ recipe: r }) =>
+          r.name.includes(term) ||
+          r.source.title.includes(term) ||
+          r.source.site.toLowerCase().includes(term.toLowerCase()) ||
+          r.source.author.toLowerCase().includes(term.toLowerCase()) ||
+          r.ingredients.some((i) => i.name.includes(term)),
+      );
+    }
+    return a;
+  }
+  function emptyResults() {
+    if (prefs.level !== '不限' && (view === 'all' || !m.conflict)) {
+      const other = Rules.match(
+        dishes,
+        { ...db, prefs: { ...prefs, level: '不限' } },
+        view === 'all',
+      );
+      const ready = view === 'near' && filterList(other.ready).length > 0;
+      const alternatives = filterList(
+        view === 'all'
+          ? other.rows
+          : ready
+            ? other.ready
+            : view === 'near' && !other.near.length
+              ? other.more
+              : other[view],
+      );
+      if (alternatives.length) {
+        const available = levels
+          .slice(1)
+          .map((l, index) => {
+            const count = alternatives.filter(({ recipe }) => recipe.level === index + 1).length;
+            return count ? l + ' ' + count + ' 道' : '';
+          })
+          .filter(Boolean)
+          .join(' · ');
+        return noItems(
+          '「' + prefs.level + '」下没有匹配的菜',
+          (ready ? '现在能做的有 ' : '其他难度有 ') + available + '。忌口和其他条件会保留。',
+          ready ? '查看现在能做的菜' : '查看其他难度',
+          () => {
+            if (ready) view = 'ready';
+            setLevel('不限');
+          },
+        );
+      }
+    }
+    return noItems(
+      '这里暂时没有合适的菜',
+      libraryQuery || listKind !== '全部'
+        ? '试试清空搜索或切换分类。'
+        : db.selected.length
+          ? '可以增加食材或查看其他厨具。已设置的忌口会保留。'
+          : '试试调整难度、厨具或时间，已有忌口会保留。',
+      '回首页选食材',
+      () => go('home'),
     );
   }
   const heading = view === 'near' ? '顺路买点' : view === 'ready' ? '现在能做' : '家常菜谱';
@@ -1042,6 +1157,7 @@ function listPage() {
       }),
     )
     .join('')}</div>
+  ${difficulty()}
   <div class="searchbox">${ico('Search')}<input id="libSearch" value="${esc(libraryQuery)}" placeholder="搜菜名、食材或来源" aria-label="搜菜名、食材或来源" maxlength="30"></div>
   <div class="hscroll kinds">${categories
     .map((k) =>
@@ -1072,9 +1188,10 @@ function listPage() {
           .join('')}</div><small>点已备好的食材，加入这顿的清单</small></div>`
       : ''
   }
+  ${showMore && a.length ? '<p class="tip more-needs">以下菜能用上已选食材，还缺至少三样。点开可看完整清单。</p>' : ''}
   ${view === 'all' ? '<p class="tip countResults"><b>共 ' + a.length + ' 道</b> 按偏好筛选，不限已有食材。</p>' : ''}
   ${m.conflict && view !== 'all' ? `<p class="warning">${esc(m.conflict)} 同时设为必用和避开，请回首页调整。</p>` : ''}
-  ${a.length ? a.map((x) => rowCard(x)).join('') : noItems('这里暂时没有合适的菜', libraryQuery || listKind !== '全部' ? '试试清空搜索或切换分类。' : db.selected.length ? '可以增加食材或查看其他厨具。已设置的忌口会保留。' : '先选食材，或点「全部菜谱」浏览。', '回首页选食材', () => go('home'))}
+  ${a.length ? a.map((x) => rowCard(x)).join('') : emptyResults()}
   </div>${a.length ? `<div class="bar">${btn(ico('Dices', 22) + (view === 'near' ? '从缺料菜中抽一道' : view === 'all' ? '随缘抽一道' : '随机抽一道'), () => startDraw(a, view), 'primary')}</div>` : ''}`;
 }
 function library() {
@@ -1224,7 +1341,7 @@ function detail() {
     <div class="hero ${animate ? 'pop' : ''}">${plate(r)}<span class="rays"></span>${animate ? drawIntro(r) : ''}</div>
     <h1 class="swash dishname">${r.name}</h1>
     <div class="meta"><span>${ico('Clock')}${esc(timeText(r))}</span><span>${ico('Utensils')}${esc(r.portion)}</span><span>${ico('ChefHat')}${levels[r.level]}</span></div>
-    <p class="intro">${r.intro}</p>
+    <p class="intro">${r.intro}</p><p class="level-reason">${ico('ChefHat', 18)}<span><b>${levels[r.level]} · </b>${esc(r.levelReason)}。</span></p>
     <div class="notice ${x.missing.length || noCheck ? 'warn' : ''}">${ico(x.missing.length || noCheck ? 'Info' : 'CircleCheck', 21)}<b>${esc(tag)}</b><span>${esc(avoid)}</span></div>
     <div class="line need"><h3>需要的食材</h3><small>${r.tools.join(' / ')}${r.alsoNeeds ? ' + ' + r.alsoNeeds : ''}</small></div>
     ${itemList(r, x)}${citation(r, true)}
@@ -1248,7 +1365,7 @@ function safeNote(r) {
 function continueButton() {
   const active = database.get(db.active.id);
   if (!active) return '';
-  const blocked = Rules.rejection(active, prefs, db.hidden);
+  const blocked = Rules.access(active, prefs, db.hidden);
   return `<div class="resume">${btn(
     ico('ChefHat') +
       (blocked
@@ -1286,7 +1403,7 @@ function beginCook(index) {
     openSheet('resume');
     return;
   }
-  const block = Rules.rejection(chosen, prefs, db.hidden);
+  const block = Rules.access(chosen, prefs, db.hidden);
   if (block) {
     say(block);
     return;

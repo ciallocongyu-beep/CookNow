@@ -5,7 +5,8 @@
   "kind": "水产",
   "minutes": 20,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "西兰花先焯水，虾仁另炒再合锅",
   "tools": [
     "炒锅"
   ],

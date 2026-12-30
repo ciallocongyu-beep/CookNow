@@ -5,7 +5,8 @@
   "kind": "主食",
   "minutes": null,
   "timeLabel": "分段计时",
-  "level": 1,
+  "level": 2,
+  "levelReason": "南瓜蒸软压泥，大米单独煮成粥再混合",
   "tools": [
     "汤锅"
   ],

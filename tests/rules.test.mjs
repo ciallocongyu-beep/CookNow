@@ -21,6 +21,9 @@ test('完整性与错误样本', () => {
     (d) => d.dishes[0].steps[0].uses.push('牛奶'),
     (d) => (d.dishes[0].steps[1].seconds = 9999),
     (d) => delete d.dishes[0].source,
+    (d) => delete d.dishes[0].levelReason,
+    (d) => (d.dishes[0].level = 4),
+    (d) => (d.dishes[1].art = d.dishes[0].art),
     (d) => (d.dishes[0].ingredients[0].quantity = '20个'),
     (d) => (d.dishes[0].portion = '1人份'),
     (d) => (d.dishes[0].source.url = d.dishes[1].source.url),
@@ -38,6 +41,71 @@ test('完整性与错误样本', () => {
     edit(bad);
     assert.throws(() => check(bad));
   }
+});
+test('三档按操作难度精确筛选，准备好、缺料和随缘均遵守同一选择', () => {
+  const ids = new Set();
+  for (const [number, level] of rules.levels.entries()) {
+    if (!number) continue;
+    const inventory = state(Object.values(dict.groups).join(' ').split(' '), [], { level });
+    const all = rules.match(dishes, state([], [], { level }), true).rows;
+    assert(all.length > 0);
+    assert.equal(rules.match(dishes, inventory).ready.length, all.length);
+    for (const { recipe: r } of all) {
+      assert(!ids.has(r.id));
+      ids.add(r.id);
+      assert.equal(r.level, number);
+      assert(r.levelReason.length);
+    }
+    const m = match(['鸡蛋'], ['鸡蛋'], { level, avoid: ['花生'] });
+    assert.equal(m.ready.length + m.near.length + m.more.length, m.rows.length);
+    for (const { recipe, used } of m.rows) {
+      assert.equal(recipe.level, number);
+      assert(used.includes('鸡蛋'));
+      assert(!recipe.ingredients.some((x) => x.name === '熟花生米'));
+    }
+  }
+  assert.equal(ids.size, dishes.length);
+  assert.equal(byId('r132').level, 1);
+  assert.equal(byId('r138').level, 2);
+  assert.equal(byId('r150').level, 3);
+  assert.equal(
+    rules.match(dishes, state([], [], { level: '困难', minutes: 1 }), true).rows.length,
+    0,
+  );
+});
+test('旧版难度迁移，收藏和跟做保留忌口拦截', () => {
+  assert.deepEqual(['新手', '家常', '进阶', '旧名', null].map(rules.normalizeLevel), [
+    '简单',
+    '中等',
+    '困难',
+    '不限',
+    '不限',
+  ]);
+  const p = { ...rules.defaults(), level: '困难' };
+  assert.equal(rules.rejection(byId('r01'), p), '难度不符');
+  assert.equal(rules.access(byId('r01'), p), '');
+  assert(rules.access(byId('r01'), p, ['r01']));
+  assert(rules.access(byId('r01'), { ...p, avoid: ['鸡蛋'] }));
+  assert(rules.access(byId('r01'), { ...p, allergy: ['鸡蛋'] }));
+  assert(has(match(['番茄', '鸡蛋'], [], { level: '新手' }), 'r01'));
+});
+test('新增食材的别名、复合食材和缺料边界', () => {
+  assert.deepEqual(rules.parse('冻饺子 冷冻花卷 红茶包 干黑木耳', dict).choices, [
+    '速冻水饺',
+    '速冻花卷',
+    '袋泡红茶',
+    '干木耳',
+  ]);
+  assert(has(match(['速冻水饺'], [], { level: '简单' }), 'r131'));
+  assert(!has(match(['速冻水饺'], [], { avoid: ['猪肉'] }), 'r131'));
+  assert(!has(match(['速冻花卷'], [], { allergy: ['小麦'] }), 'r132'));
+  assert(rules.rejection(byId('r137'), { ...rules.defaults(), allergy: ['芝麻'] }));
+  assert(rules.rejection(byId('r141'), { ...rules.defaults(), avoid: ['花椒'] }));
+  assert(rules.rejection(byId('r146'), { ...rules.defaults(), allergy: ['花生'] }));
+  const { ready, near, more } = match(['猪里脊'], ['猪里脊'], { level: '困难' });
+  assert(!ready.length && !near.length);
+  assert(more.some((x) => x.recipe.name === '糖醋里脊'));
+  assert(more.every((x) => x.missing.length > 2 && x.used.includes('猪里脊')));
 });
 test('T01 别名、去重、歧义与否定', () => {
   const p = rules.parse('西红柿 番茄、洋芋，鸡肉 2个鸡蛋', dict);

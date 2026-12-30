@@ -5,7 +5,8 @@
   "kind": "汤羹",
   "minutes": 60,
   "timeLabel": null,
-  "level": 1,
+  "level": 3,
+  "levelReason": "食材多，排骨先焯再炒，还要分步炖汤",
   "tools": [
     "汤锅"
   ],

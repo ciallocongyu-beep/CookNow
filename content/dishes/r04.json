@@ -5,7 +5,8 @@
   "kind": "蛋蔬",
   "minutes": 10,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "要切出粗细相近的丝，焯水后快炒",
   "tools": [
     "炒锅"
   ],

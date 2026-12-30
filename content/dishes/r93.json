@@ -5,7 +5,8 @@
   "kind": "荤菜",
   "minutes": null,
   "timeLabel": "至少1小时",
-  "level": 2,
+  "level": 3,
+  "levelReason": "要炒冰糖上色、配多种香料，再转锅慢炖",
   "tools": [
     "汤锅"
   ],

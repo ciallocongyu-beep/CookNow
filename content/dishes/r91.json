@@ -5,7 +5,8 @@
   "kind": "主食",
   "minutes": 90,
   "timeLabel": null,
-  "level": 2,
+  "level": 3,
+  "levelReason": "细切肉和配料，煸香上色后慢卤到浓稠",
   "tools": [
     "炒锅"
   ],

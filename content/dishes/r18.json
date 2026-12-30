@@ -5,7 +5,8 @@
   "kind": "荤菜",
   "minutes": null,
   "timeLabel": "腌20分钟起",
-  "level": 1,
+  "level": 2,
+  "levelReason": "肉片厚度要接近，煎时要兼顾熟度和口感",
   "tools": [
     "平底锅"
   ],

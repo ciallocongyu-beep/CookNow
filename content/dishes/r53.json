@@ -5,7 +5,8 @@
   "kind": "蛋蔬",
   "minutes": 20,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "刀工和焯水时间都会影响土豆丝的脆度",
   "tools": [
     "炒锅"
   ],

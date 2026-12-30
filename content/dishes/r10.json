@@ -5,7 +5,8 @@
   "kind": "蛋蔬",
   "minutes": null,
   "timeLabel": "蒸焖15分钟",
-  "level": 1,
+  "level": 2,
+  "levelReason": "蛋液兑水的比例、蒸和焖的时间都影响口感",
   "tools": [
     "蒸锅"
   ],

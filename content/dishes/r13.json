@@ -5,7 +5,8 @@
   "kind": "蛋蔬",
   "minutes": 10,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "要把握放醋和勾芡的时机",
   "tools": [
     "炒锅"
   ],

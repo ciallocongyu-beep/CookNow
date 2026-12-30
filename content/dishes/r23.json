@@ -5,7 +5,8 @@
   "kind": "水产",
   "minutes": 10,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "要看虾肉判断熟度，还需另煮蘸汁",
   "tools": [
     "汤锅"
   ],

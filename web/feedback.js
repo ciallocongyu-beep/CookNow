@@ -173,6 +173,7 @@ const KitchenFX = (() => {
   }
   function afterRender() {
     const now = {
+      level: levels.indexOf(prefs.level),
       page,
       step,
       sheet: drawer || modal,
@@ -207,6 +208,13 @@ const KitchenFX = (() => {
     if (now.sheet && now.sheet !== last.sheet) {
       if (motion()) $('.sheet')?.classList.add('entering');
       if (now.sheet !== 'exhaust') play('plop', 0.86, 0.27);
+    }
+    if (last.level !== now.level) {
+      const active = $('.difficulty [aria-pressed="true"]');
+      if (active) {
+        play('plop', 0.9 + now.level * 0.12, 0.46);
+        bounce(active);
+      }
     }
     const added = now.foods.filter((n) => !last.foods.includes(n));
     if (added.length) {

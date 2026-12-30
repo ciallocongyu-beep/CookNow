@@ -5,7 +5,8 @@
   "kind": "早餐",
   "minutes": 10,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "拌好蛋馅再煎培根，最后分层组合",
   "tools": [
     "平底锅"
   ],

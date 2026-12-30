@@ -5,7 +5,8 @@
   "kind": "主食",
   "minutes": 60,
   "timeLabel": null,
-  "level": 3,
+  "level": 2,
+  "levelReason": "先炒配料，再炖到软熟，拌饭前要看浓度",
   "tools": [
     "汤锅"
   ],

@@ -5,7 +5,8 @@
   "kind": "甜品饮品",
   "minutes": 20,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "要泡籽、切果和打泥，最后再组合",
   "tools": [
     "料理机"
   ],

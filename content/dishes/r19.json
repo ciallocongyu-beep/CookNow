@@ -5,7 +5,8 @@
   "kind": "荤菜",
   "minutes": 10,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "先炝锅再合炒，注意肉片和洋葱的熟度",
   "tools": [
     "炒锅"
   ],

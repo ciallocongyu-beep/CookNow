@@ -5,7 +5,8 @@
   "kind": "荤菜",
   "minutes": 15,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "荷兰豆要摘筋炒熟，腊肠先煸出香味",
   "tools": [
     "炒锅"
   ],

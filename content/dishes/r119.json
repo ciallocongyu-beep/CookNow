@@ -5,7 +5,8 @@
   "kind": "主食",
   "minutes": 30,
   "timeLabel": null,
-  "level": 3,
+  "level": 2,
+  "levelReason": "先调汁炒洋葱，最后烧熟肥牛",
   "tools": [
     "炒锅"
   ],

@@ -1,0 +1,126 @@
+{
+  "id": "r145",
+  "name": "黄焖鸡",
+  "art": 145,
+  "kind": "荤菜",
+  "minutes": 40,
+  "timeLabel": null,
+  "level": 3,
+  "levelReason": "要看准糖色下鸡块，换火焖煮后再控制余汁",
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "香辣",
+  "intro": "焦糖色的鸡块和香菇一起焖，锅底留些浓汁拌饭。",
+  "portion": "2只鸡腿",
+  "source": {
+    "site": "HowToCook",
+    "title": "黄焖鸡",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E9%BB%84%E7%84%96%E9%B8%A1.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "a401fa295500c4668901258ffeac33d6717a446b",
+    "path": "dishes/meat_dish/黄焖鸡.md",
+    "note": "选用鲜香菇和清水，省去可选土豆。食用油和味精出现在操作中，原文未写具体用量。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "鸡腿",
+      "quantity": "2只"
+    },
+    {
+      "name": "香菇",
+      "quantity": "5朵"
+    },
+    {
+      "name": "青椒",
+      "quantity": "2个"
+    },
+    {
+      "name": "姜",
+      "quantity": "2片"
+    },
+    {
+      "name": "干辣椒",
+      "quantity": "5～6个"
+    },
+    {
+      "name": "盐",
+      "quantity": "10克"
+    },
+    {
+      "name": "料酒",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "白胡椒",
+      "quantity": "5克（粉）"
+    },
+    {
+      "name": "白糖",
+      "quantity": "5克"
+    },
+    {
+      "name": "酱油",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "食用油",
+      "quantity": "底油，量未注明"
+    },
+    {
+      "name": "味精",
+      "quantity": "用量未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "切配",
+      "text": "鸡腿用约4厘米的块，表面沥干。干辣椒切圈，鲜香菇切片，青椒切成斜块。",
+      "uses": [
+        "鸡腿",
+        "干辣椒",
+        "香菇",
+        "青椒"
+      ]
+    },
+    {
+      "title": "炒糖色",
+      "text": "锅内放底油，油凉时放糖，小火不断搅动，等糖融化并变成较深的棕色。",
+      "uses": [
+        "食用油",
+        "白糖"
+      ]
+    },
+    {
+      "title": "炒鸡块",
+      "text": "小心放入鸡块，转大火迅速翻炒，烹入料酒，再加姜片、干辣椒和酱油炒匀。",
+      "uses": [
+        "鸡腿",
+        "料酒",
+        "姜",
+        "干辣椒",
+        "酱油"
+      ]
+    },
+    {
+      "title": "加盖焖",
+      "text": "加清水没过鸡块，放香菇、白胡椒粉和盐。拌匀盖盖，中小火焖15～20分钟，检查靠骨处已熟透。",
+      "uses": [
+        "鸡腿",
+        "香菇",
+        "白胡椒",
+        "盐"
+      ]
+    },
+    {
+      "title": "留汁出锅",
+      "text": "等肉软汤浓时放青椒和味精，炒到青椒断生就关火，留些汤汁。",
+      "uses": [
+        "青椒",
+        "味精"
+      ]
+    }
+  ]
+}

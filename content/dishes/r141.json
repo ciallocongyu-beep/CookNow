@@ -1,0 +1,98 @@
+{
+  "id": "r141",
+  "name": "凉拌鸡丝",
+  "art": 141,
+  "kind": "荤菜",
+  "minutes": 30,
+  "timeLabel": null,
+  "level": 2,
+  "levelReason": "要判断整块鸡胸的熟度，再顺纹撕丝拌汁",
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "酸香",
+  "intro": "鸡胸肉顺纹撕开，细丝更挂得住带点麻味的酸香汁。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "凉拌鸡丝",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E5%87%89%E6%8B%8C%E9%B8%A1%E4%B8%9D/%E5%87%89%E6%8B%8C%E9%B8%A1%E4%B8%9D.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "733d08d9fe538d185d87446ffddb57c650a1e913",
+    "path": "dishes/meat_dish/凉拌鸡丝/凉拌鸡丝.md",
+    "note": "原文的麻油明确指花椒油。料酒用量取自操作段，中心温度另参考食品安全资料。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "鸡胸肉",
+      "quantity": "200克"
+    },
+    {
+      "name": "花椒油",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "生抽",
+      "quantity": "4毫升"
+    },
+    {
+      "name": "香醋",
+      "quantity": "4毫升"
+    },
+    {
+      "name": "白糖",
+      "quantity": "3克"
+    },
+    {
+      "name": "盐",
+      "quantity": "2克"
+    },
+    {
+      "name": "姜",
+      "quantity": "20克"
+    },
+    {
+      "name": "料酒",
+      "quantity": "20毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "煮鸡胸",
+      "text": "姜切片，和鸡胸肉、料酒一起放进盛有4升水的汤锅。敞盖大火烧开，转中火撇沫。",
+      "uses": [
+        "姜",
+        "鸡胸肉",
+        "料酒"
+      ]
+    },
+    {
+      "title": "检查熟度",
+      "text": "继续煮，原文参考5～7分钟。实际随厚度与初温变化，以最厚处中心达到74℃为准，不足就继续煮。",
+      "uses": [
+        "鸡胸肉"
+      ]
+    },
+    {
+      "title": "顺纹撕丝",
+      "text": "用干净的凉开水给熟鸡胸降温，用干净的手或餐具顺着纤维撕细丝。",
+      "uses": [
+        "鸡胸肉"
+      ]
+    },
+    {
+      "title": "拌汁",
+      "text": "花椒油、生抽、香醋、糖、盐调匀，淋入鸡丝拌开，及时食用。",
+      "uses": [
+        "花椒油",
+        "生抽",
+        "香醋",
+        "白糖",
+        "盐",
+        "鸡胸肉"
+      ]
+    }
+  ]
+}

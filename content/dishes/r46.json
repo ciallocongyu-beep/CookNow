@@ -5,7 +5,8 @@
   "kind": "汤羹",
   "minutes": null,
   "timeLabel": "炖约90分钟",
-  "level": 1,
+  "level": 2,
+  "levelReason": "先炖排骨，蔬菜按耐煮程度后放",
   "tools": [
     "汤锅"
   ],

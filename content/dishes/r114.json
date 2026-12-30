@@ -5,7 +5,8 @@
   "kind": "汤羹",
   "minutes": 20,
   "timeLabel": null,
-  "level": 2,
+  "level": 1,
+  "levelReason": "金针菇煸香后加水煮透，一锅完成",
   "tools": [
     "汤锅"
   ],

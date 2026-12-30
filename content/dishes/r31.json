@@ -5,7 +5,8 @@
   "kind": "豆腐",
   "minutes": 10,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "菠菜先焯水，豆腐煎好再一起烧",
   "tools": [
     "平底锅"
   ],

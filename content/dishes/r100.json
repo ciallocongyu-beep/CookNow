@@ -5,7 +5,8 @@
   "kind": "水产",
   "minutes": 15,
   "timeLabel": null,
-  "level": 1,
+  "level": 3,
+  "levelReason": "整虾要开背留尾，铺蒜蒸熟再淋热油",
   "tools": [
     "蒸锅"
   ],

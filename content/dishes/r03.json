@@ -5,7 +5,8 @@
   "kind": "蛋蔬",
   "minutes": 30,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "先煮软再压裂，煎出焦面还要保持完整",
   "tools": [
     "平底锅"
   ],

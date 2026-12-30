@@ -1,0 +1,53 @@
+{
+  "id": "r130",
+  "name": "果酱吐司",
+  "art": 130,
+  "kind": "早餐",
+  "minutes": 2,
+  "timeLabel": null,
+  "level": 1,
+  "levelReason": "只需烤两片吐司，再把果酱抹匀",
+  "tools": [
+    "面包机"
+  ],
+  "taste": "清甜",
+  "intro": "两片热吐司夹一层果酱，趁面包边还脆时吃。",
+  "portion": "1份",
+  "source": {
+    "site": "HowToCook",
+    "title": "吐司果酱",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/breakfast/%E5%90%90%E5%8F%B8%E6%9E%9C%E9%85%B1.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "200c3800de02633b617135481c841fe5ea6f1e9a",
+    "path": "dishes/breakfast/吐司果酱.md"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "吐司",
+      "quantity": "2片"
+    },
+    {
+      "name": "果酱",
+      "quantity": "够涂满一面"
+    }
+  ],
+  "steps": [
+    {
+      "title": "烤吐司",
+      "text": "把两片吐司放进弹出式面包机，选合适的挡位，约2分钟后待它自动弹起。",
+      "uses": [
+        "吐司"
+      ]
+    },
+    {
+      "title": "抹果酱",
+      "text": "取出吐司，挑一片均匀抹果酱，再盖上另一片。",
+      "uses": [
+        "吐司",
+        "果酱"
+      ]
+    }
+  ]
+}

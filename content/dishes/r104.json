@@ -5,7 +5,8 @@
   "kind": "水产",
   "minutes": 40,
   "timeLabel": null,
-  "level": 2,
+  "level": 3,
+  "levelReason": "整鱼先腌再煎，还要和易碎的豆腐一起炖",
   "tools": [
     "炒锅"
   ],

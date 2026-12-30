@@ -5,7 +5,8 @@
   "kind": "早餐",
   "minutes": 20,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "要保持小火搅动，及时拌奶并把蛋炒熟",
   "tools": [
     "平底锅"
   ],

@@ -1,0 +1,104 @@
+{
+  "id": "r144",
+  "name": "青椒酿肉",
+  "art": 144,
+  "kind": "荤菜",
+  "minutes": 30,
+  "timeLabel": null,
+  "level": 3,
+  "levelReason": "去籽时要保留整椒，填肉后还要轮流煎好各面",
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "咸香",
+  "intro": "把猪肉馅酿进整只青椒，煎出虎皮后再焖入味。",
+  "portion": "8个",
+  "source": {
+    "site": "HowToCook",
+    "title": "青椒酿",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E9%9D%92%E6%A4%92%E9%85%BF/%E9%9D%92%E6%A4%92%E9%85%BF.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "ea40b07d5ce3aeb707aaa0089a39521f23d5cd5f",
+    "path": "dishes/meat_dish/青椒酿/青椒酿.md",
+    "note": "只收录猪肉馅版，省去可选调料。原文清单写老抽5毫升，操作中拌馅和调汁各5毫升，按两次用量合计。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "青椒",
+      "quantity": "8个（约400克）"
+    },
+    {
+      "name": "猪肉末",
+      "quantity": "250克"
+    },
+    {
+      "name": "葱",
+      "quantity": "2根（约30克）"
+    },
+    {
+      "name": "姜",
+      "quantity": "约10克"
+    },
+    {
+      "name": "生抽",
+      "quantity": "30毫升"
+    },
+    {
+      "name": "老抽",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "盐",
+      "quantity": "3克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "30毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "搅馅",
+      "text": "葱姜切末放进肉馅，加15毫升生抽、5毫升老抽和盐，朝同一方向搅到发黏，腌10分钟。",
+      "uses": [
+        "葱",
+        "姜",
+        "猪肉末",
+        "生抽",
+        "老抽",
+        "盐"
+      ],
+      "seconds": 600
+    },
+    {
+      "title": "酿入青椒",
+      "text": "直而肉厚的青椒去蒂，用筷子挑出籽和白筋。把肉馅填进椒里，别挤破外皮。",
+      "uses": [
+        "青椒",
+        "猪肉末"
+      ]
+    },
+    {
+      "title": "调汁煎椒",
+      "text": "剩下的生抽、老抽加100毫升水调匀。热锅加油，先煎封肉馅一端，中小火转动青椒，煎到各面起皱后盛出。",
+      "uses": [
+        "生抽",
+        "老抽",
+        "食用油",
+        "青椒",
+        "猪肉末"
+      ]
+    },
+    {
+      "title": "焖透收汁",
+      "text": "锅中留底油，倒酱汁煮开后放回青椒。盖盖中小火焖约5～8分钟，确认中心肉馅熟透，再开盖大火收浓。",
+      "uses": [
+        "青椒",
+        "猪肉末",
+        "生抽"
+      ]
+    }
+  ]
+}

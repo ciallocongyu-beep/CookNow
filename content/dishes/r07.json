@@ -5,7 +5,8 @@
   "kind": "蛋蔬",
   "minutes": 15,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "西兰花和蒜汁分开处理，注意菜梗的熟度",
   "tools": [
     "炒锅"
   ],

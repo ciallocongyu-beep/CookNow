@@ -5,7 +5,8 @@
   "kind": "豆腐",
   "minutes": 10,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "要先沥水，等一面定形后再翻动",
   "tools": [
     "平底锅"
   ],

@@ -5,7 +5,8 @@
   "kind": "蛋蔬",
   "minutes": 10,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "先煎蛋再收汁，注意蛋边的上色",
   "tools": [
     "炒锅"
   ],

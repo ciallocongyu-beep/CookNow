@@ -6,6 +6,7 @@
   "minutes": null,
   "timeLabel": "煮15～20分钟",
   "level": 1,
+  "levelReason": "加水煮透，不用切配或调汁",
   "tools": [
     "汤锅"
   ],

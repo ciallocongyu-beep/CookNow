@@ -5,7 +5,8 @@
   "kind": "汤羹",
   "minutes": 15,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "炒出番茄汤底，还要调好芡汁的浓度",
   "tools": [
     "汤锅"
   ],

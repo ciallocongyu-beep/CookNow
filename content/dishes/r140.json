@@ -1,0 +1,101 @@
+{
+  "id": "r140",
+  "name": "干锅花菜",
+  "art": 140,
+  "kind": "荤菜",
+  "minutes": 40,
+  "timeLabel": null,
+  "level": 2,
+  "levelReason": "要先焯菜再沥干，肉片煸出油才下花菜",
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "香辣",
+  "intro": "沥干的花菜裹上五花肉煸出的油，最后大火炒香。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "干锅花菜",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E5%B9%B2%E9%94%85%E8%8A%B1%E8%8F%9C/%E5%B9%B2%E9%94%85%E8%8A%B1%E8%8F%9C.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "37fcbd6b93c9a0f322a35bcceeebed1151b945ab",
+    "path": "dishes/vegetable_dish/干锅花菜/干锅花菜.md",
+    "note": "原文操作还提到葱白和蒜叶，配料表只列蒜瓣。这里按配料表用蒜瓣炝锅，省去蒜叶。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "花菜",
+      "quantity": "400克"
+    },
+    {
+      "name": "五花肉",
+      "quantity": "100克"
+    },
+    {
+      "name": "辣椒",
+      "quantity": "1～2根"
+    },
+    {
+      "name": "生抽",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "白糖",
+      "quantity": "5克"
+    },
+    {
+      "name": "蒜",
+      "quantity": "3～4瓣"
+    },
+    {
+      "name": "盐",
+      "quantity": "2克"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "泡花菜",
+      "text": "用盐调淡盐水，花球朝下浸泡20分钟。冲洗干净后拆成小朵。",
+      "uses": [
+        "花菜",
+        "盐"
+      ],
+      "seconds": 1200
+    },
+    {
+      "title": "焯水",
+      "text": "花菜入沸水焯1分钟，捞出冲凉，充分沥干。",
+      "uses": [
+        "花菜"
+      ],
+      "seconds": 60
+    },
+    {
+      "title": "煸肉",
+      "text": "五花肉切薄片，辣椒切段，蒜拍扁。锅内热油炒香蒜，放肉片中火煸出部分油脂。",
+      "uses": [
+        "五花肉",
+        "辣椒",
+        "蒜",
+        "食用油"
+      ]
+    },
+    {
+      "title": "炒香短焖",
+      "text": "下辣椒和花菜翻匀，淋生抽、撒糖，大火炒1分钟。确认肉熟透后关火，加盖再焖1分钟。",
+      "uses": [
+        "五花肉",
+        "辣椒",
+        "花菜",
+        "生抽",
+        "白糖"
+      ]
+    }
+  ]
+}

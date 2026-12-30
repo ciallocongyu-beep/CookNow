@@ -5,7 +5,8 @@
   "kind": "甜品饮品",
   "minutes": 60,
   "timeLabel": null,
-  "level": 3,
+  "level": 2,
+  "levelReason": "挞液要过筛，分装时要给膨胀留空间",
   "tools": [
     "烤箱"
   ],

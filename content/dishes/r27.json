@@ -5,7 +5,8 @@
   "kind": "荤菜",
   "minutes": 20,
   "timeLabel": null,
-  "level": 2,
+  "level": 3,
+  "levelReason": "牛肉要上浆，肉和蛋的火候要分开控制",
   "tools": [
     "炒锅"
   ],

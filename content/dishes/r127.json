@@ -5,7 +5,8 @@
   "kind": "甜品饮品",
   "minutes": 30,
   "timeLabel": null,
-  "level": 2,
+  "level": 3,
+  "levelReason": "融糖、拌料和整形要趁热衔接，冷却后再切",
   "tools": [
     "平底锅"
   ],

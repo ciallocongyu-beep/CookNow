@@ -5,7 +5,8 @@
   "kind": "水产",
   "minutes": 30,
   "timeLabel": null,
-  "level": 2,
+  "level": 3,
+  "levelReason": "整鱼要腌制摆盘，蒸透后还要淋热油",
   "tools": [
     "蒸锅"
   ],

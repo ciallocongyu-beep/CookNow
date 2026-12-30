@@ -1,6 +1,11 @@
 /* Selection logic is pure. Public instructions, personal history and the
    current draw are separate so all entry points can apply the same exclusions. */
 const Rules = (() => {
+  const levels = ['不限', '简单', '中等', '困难'];
+  function normalizeLevel(value) {
+    const legacy = ['不限', '新手', '家常', '进阶'];
+    return levels.includes(value) ? value : levels[legacy.indexOf(value)] || levels[0];
+  }
   const allergies = {
     鸡蛋: ['鸡蛋', '面条', '熟腊肠'],
     奶类: ['熟腊肠', '面条'],
@@ -28,6 +33,11 @@ const Rules = (() => {
   // Variant and compound ingredients are excluded broadly, never counted as
   // interchangeable when deciding whether the pantry covers a recipe.
   const mix = [
+    '速冻水饺',
+    '速冻花卷',
+    '果酱',
+    '面包糠',
+    '花椒油',
     '熟腊肠',
     '午餐肉',
     '培根',
@@ -63,8 +73,11 @@ const Rules = (() => {
     鸡蛋: ['蛋黄酱', '蛋挞皮', '皮蛋'],
     葱: ['红葱头', '熟腊肠', '葱'],
     蒜: ['蒜蓉酱', '蒜苗', '蒜苔', '熟腊肠'],
-    芝麻: ['白芝麻', '香油', '芝麻酱'],
-    食用油: ['玉米油', '橄榄油', '辣椒油', '香油', '豆油', '菜籽油', '黄油'],
+    芝麻: ['白芝麻', '黑芝麻', '香油', '芝麻酱'],
+    花椒: ['花椒油'],
+    粉丝: ['红薯粉丝'],
+    面粉: ['面包糠', '速冻水饺', '速冻花卷'],
+    食用油: ['花椒油', '玉米油', '橄榄油', '辣椒油', '香油', '豆油', '菜籽油', '黄油'],
     豆腐: ['内酯豆腐', '香干'],
     牛奶: ['淡奶油', '奶粉', '黄油'],
     酒类: ['啤酒', '米酒', '料酒', '黄酒'],
@@ -72,7 +85,7 @@ const Rules = (() => {
     醋: ['米醋', '白醋', '陈醋', '香醋'],
     淀粉: ['玉米淀粉', '土豆淀粉'],
     酱油: soySauces,
-    白糖: ['冰糖'],
+    白糖: ['冰糖', '果酱'],
     胡椒粉: ['黑胡椒', '白胡椒'],
     花生: ['熟花生米', '混合坚果'],
   });
@@ -103,11 +116,17 @@ const Rules = (() => {
   }
   function blocked(p) {
     const names = new Set(p.avoid);
+    // Fillings and seasoning sachets vary by brand. Never guess their contents.
+    if (p.avoid.length) {
+      names.add('速冻水饺');
+      names.add('方便面');
+      names.add('速冻花卷');
+    }
     for (const a of p.avoid) for (const s of groups[a] || []) names.add(s);
     for (const a of p.allergy) for (const s of allergies[a] || []) names.add(s);
     return names;
   }
-  function rejection(recipe, p, hidden = []) {
+  function rejection(recipe, p, hidden = [], checkLevel = true) {
     if (hidden.includes(recipe.id)) return '已隐藏';
     const ban = blocked(p);
     const bad = recipe.ingredients.find((x) => ban.has(x.name));
@@ -122,10 +141,14 @@ const Rules = (() => {
     if (p.tool !== '不限' && !recipe.tools.includes('免开火') && !recipe.tools.includes(p.tool))
       return '需要' + recipe.tools.join('或');
     if (p.minutes && (!recipe.minutes || recipe.minutes > p.minutes)) return '超出时间';
-    if (p.level !== '不限' && recipe.level !== ['', '新手', '家常', '进阶'].indexOf(p.level))
-      return '难度不符';
+    const level = normalizeLevel(p.level);
+    if (checkLevel && level !== levels[0] && levels[recipe.level] !== level) return '难度不符';
     if (p.taste !== '不限' && recipe.taste !== p.taste) return '口味不符';
     return '';
+  }
+  // Saved dishes and ongoing cooking remain reachable after switching difficulty.
+  function access(recipe, p, hidden) {
+    return rejection(recipe, p, hidden, false);
   }
   function compare(recipe, selected, p) {
     const have = new Set([...selected, ...p.pantry]);
@@ -152,6 +175,7 @@ const Rules = (() => {
     const unique = [...new Map(rows.map((x) => [x.recipe.id, x])).values()];
     const ready = unique.filter((x) => !x.missing.length);
     const near = unique.filter((x) => x.missing.length > 0 && x.missing.length <= 2);
+    const more = unique.filter((x) => x.missing.length > 2);
     const counts = {};
     for (const x of near)
       if (x.missing.length === 1) {
@@ -161,7 +185,7 @@ const Rules = (() => {
     const unlock = Object.entries(counts)
       .sort((a, b) => b[1] - a[1])
       .slice(0, 4);
-    return { conflict, ready, near, unlock, rows: unique };
+    return { conflict, ready, near, more, unlock, rows: unique };
   }
   function draw(candidates, seen, history, favorites, random = Math.random, now = Date.now()) {
     const left = candidates.filter((x) => !seen.includes(x.recipe.id));
@@ -211,6 +235,9 @@ const Rules = (() => {
     );
   }
   return {
+    levels,
+    normalizeLevel,
+    access,
     allergies,
     groups,
     defaults,

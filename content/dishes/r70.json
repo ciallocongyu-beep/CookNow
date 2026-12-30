@@ -5,7 +5,8 @@
   "kind": "蛋蔬",
   "minutes": 15,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "菜梗和花球厚薄不同，要先焯再炒焖",
   "tools": [
     "炒锅"
   ],

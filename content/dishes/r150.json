@@ -1,0 +1,84 @@
+{
+  "id": "r150",
+  "name": "拔丝土豆",
+  "art": 150,
+  "kind": "蛋蔬",
+  "minutes": 30,
+  "timeLabel": null,
+  "level": 3,
+  "levelReason": "先炸土豆再看糖浆变色，裹糖出锅的时机很短",
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "清甜",
+  "intro": "炸软的土豆裹上薄糖壳，夹起时能拉出细丝。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "拔丝土豆",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E6%8B%94%E4%B8%9D%E5%9C%9F%E8%B1%86/%E6%8B%94%E4%B8%9D%E5%9C%9F%E8%B1%86.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "259eb2a3851886beb9b66672ed6a2f6b8b532242",
+    "path": "dishes/vegetable_dish/拔丝土豆/拔丝土豆.md",
+    "note": "原文芝麻未分黑白，这里选白芝麻。水糖浆另起净锅熬，避免水接触炸制热油。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "土豆",
+      "quantity": "2个"
+    },
+    {
+      "name": "食用油",
+      "quantity": "300毫升"
+    },
+    {
+      "name": "淀粉",
+      "quantity": "30克"
+    },
+    {
+      "name": "白糖",
+      "quantity": "120克"
+    },
+    {
+      "name": "白芝麻",
+      "quantity": "5克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "裹干粉",
+      "text": "土豆去皮，切大小接近的小块，沥干表面水分。直接拌上干淀粉，让各面都沾匀。",
+      "uses": [
+        "土豆",
+        "淀粉"
+      ]
+    },
+    {
+      "title": "炸土豆",
+      "text": "热油后小心下土豆，轻轻翻动约5～7分钟，炸到筷子容易扎透，捞出备用。",
+      "uses": [
+        "食用油",
+        "土豆"
+      ]
+    },
+    {
+      "title": "熬糖",
+      "text": "换干净无热油的锅，放100毫升水和白糖。朝一个方向慢慢搅，观察糖浆转成褐色。切勿往热油里加水。",
+      "uses": [
+        "白糖"
+      ]
+    },
+    {
+      "title": "裹糖撒芝麻",
+      "text": "倒入土豆翻匀约30秒，使糖浆裹上表面。装盘撒白芝麻，小心热糖烫口。",
+      "uses": [
+        "土豆",
+        "白糖",
+        "白芝麻"
+      ],
+      "seconds": 30
+    }
+  ]
+}

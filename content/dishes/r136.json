@@ -1,0 +1,83 @@
+{
+  "id": "r136",
+  "name": "肉饼炖蛋",
+  "art": 136,
+  "kind": "荤菜",
+  "minutes": 20,
+  "timeLabel": null,
+  "level": 2,
+  "levelReason": "肉饼要铺得均匀，蒸好检查中心的肉馅和鸡蛋",
+  "tools": [
+    "蒸锅"
+  ],
+  "taste": "咸香",
+  "intro": "一颗蛋拌进肉馅，另一颗留在肉饼中央。",
+  "portion": "原配方",
+  "source": {
+    "site": "HowToCook",
+    "title": "肉饼炖蛋",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E8%82%89%E9%A5%BC%E7%82%96%E8%9B%8B.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "957998f3d733a8d957d96103c149c231c27309ec",
+    "path": "dishes/meat_dish/肉饼炖蛋.md"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "猪肉末",
+      "quantity": "300克"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "2个"
+    },
+    {
+      "name": "料酒",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "生抽",
+      "quantity": "20毫升"
+    },
+    {
+      "name": "白胡椒",
+      "quantity": "5克（粉）"
+    },
+    {
+      "name": "香油",
+      "quantity": "10～15毫升"
+    }
+  ],
+  "steps": [
+    {
+      "title": "拌肉末",
+      "text": "把猪肉末和一个鸡蛋放进碗里，加入料酒、生抽、白胡椒粉和芝麻香油，充分搅匀。",
+      "uses": [
+        "猪肉末",
+        "鸡蛋",
+        "料酒",
+        "生抽",
+        "白胡椒",
+        "香油"
+      ]
+    },
+    {
+      "title": "留窝打蛋",
+      "text": "把肉馅摊平在耐热盘里，用勺子在正中压一个凹窝，打入余下的鸡蛋。",
+      "uses": [
+        "猪肉末",
+        "鸡蛋"
+      ]
+    },
+    {
+      "title": "隔水蒸",
+      "text": "锅加水到约四分之一高度，烧开后架好盘，盖盖蒸15分钟。确认肉馅中心熟透、蛋黄凝固，否则继续蒸。",
+      "uses": [
+        "猪肉末",
+        "鸡蛋"
+      ],
+      "seconds": 900
+    }
+  ]
+}

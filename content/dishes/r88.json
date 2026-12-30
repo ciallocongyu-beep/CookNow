@@ -6,6 +6,7 @@
   "minutes": 60,
   "timeLabel": null,
   "level": 2,
+  "levelReason": "三样食材熟得快慢不同，得按顺序下锅",
   "tools": [
     "炒锅"
   ],

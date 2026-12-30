@@ -5,7 +5,8 @@
   "kind": "蛋蔬",
   "minutes": 15,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "生菜要快焯，蒜香蚝油汁另锅烧开",
   "tools": [
     "炒锅"
   ],

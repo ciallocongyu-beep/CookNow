@@ -23,7 +23,7 @@ export function catalog() {
 
 export function check({ dict, dishes, videos }) {
   const known = new Set(Object.values(dict.groups).join(' ').split(' '));
-  const art = (dict.art + ' ' + dict.extra + ' ' + dict.moreArt).split(' ');
+  const art = (dict.art + ' ' + dict.extra + ' ' + dict.moreArt + ' ' + dict.newArt).split(' ');
   const refs = json('content/references.json');
   const srcURLs = new Set();
   for (const s of known) assert(art.includes(s), '无食材图 ' + s);
@@ -36,6 +36,10 @@ export function check({ dict, dishes, videos }) {
   };
   plain({ dict, dishes, videos });
   const ids = new Set();
+  const artwork = new Set();
+  const atlas = json('web/sprites/manifest.json');
+  const plateCount =
+    54 + 25 * Object.keys(atlas).filter((key) => /^plates-[d-z]$/.test(key)).length;
   for (const r of dishes) {
     const error = (msg) => r.id + ' ' + r.name + ' / ' + msg;
     assert(/^r[0-9]{2,}$/.test(r.id) && !ids.has(r.id), error('编号重复或无效'));
@@ -46,6 +50,8 @@ export function check({ dict, dishes, videos }) {
         r.portion &&
         (r.minutes == null ? !!r.timeLabel : Number.isInteger(r.minutes) && r.minutes > 0) &&
         [1, 2, 3].includes(r.level) &&
+        typeof r.levelReason === 'string' &&
+        r.levelReason.trim() &&
         r.tools.length,
       error('基本信息'),
     );
@@ -95,7 +101,11 @@ export function check({ dict, dishes, videos }) {
       ref.timers,
       error('计时与来源记录不符'),
     );
-    assert(r.art >= 1 && r.art <= 129 && Number.isInteger(r.art), error('菜品图'));
+    assert(
+      r.art >= 1 && r.art <= plateCount && Number.isInteger(r.art) && !artwork.has(r.art),
+      error('菜品图'),
+    );
+    artwork.add(r.art);
     const used = new Set(),
       required = r.ingredients.map((i) => i.name);
     assert(

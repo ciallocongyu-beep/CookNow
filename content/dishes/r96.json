@@ -5,7 +5,8 @@
   "kind": "荤菜",
   "minutes": 10,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "肉切丝后分步煸炒，蒜苔炒熟再调味",
   "tools": [
     "炒锅"
   ],

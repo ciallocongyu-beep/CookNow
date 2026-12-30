@@ -5,7 +5,8 @@
   "kind": "蛋蔬",
   "minutes": 15,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "玉米先焯再炒，芡汁要薄而均匀",
   "tools": [
     "炒锅"
   ],

@@ -5,7 +5,8 @@
   "kind": "荤菜",
   "minutes": 90,
   "timeLabel": null,
-  "level": 2,
+  "level": 3,
+  "levelReason": "排骨先焯再上色，炖到合适程度才放土豆",
   "tools": [
     "炒锅"
   ],

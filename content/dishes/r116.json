@@ -5,7 +5,8 @@
   "kind": "汤羹",
   "minutes": 10,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "先煎皮蛋，再加入黄瓜煮汤",
   "tools": [
     "汤锅"
   ],

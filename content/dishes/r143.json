@@ -1,0 +1,116 @@
+{
+  "id": "r143",
+  "name": "冬瓜酿肉",
+  "art": 143,
+  "kind": "荤菜",
+  "minutes": 30,
+  "timeLabel": null,
+  "level": 3,
+  "levelReason": "瓜片要薄到能卷，填馅摆盘后还得另起锅勾芡",
+  "tools": [
+    "蒸锅"
+  ],
+  "taste": "咸香",
+  "intro": "用冬瓜薄片卷起肉馅围成一圈，把蒸出的鲜汁做成薄芡。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "冬瓜酿肉",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E5%86%AC%E7%93%9C%E9%85%BF%E8%82%89/%E5%86%AC%E7%93%9C%E9%85%BF%E8%82%89.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "c37712087ad6cd79b853e29b3d4602abf14af2ca",
+    "path": "dishes/meat_dish/冬瓜酿肉/冬瓜酿肉.md",
+    "note": "原文片厚数字与卷制要求不符，改用能卷起的状态说明。15克盐仅用于腌瓜，随后洗去。淀粉合计按馅料与芡汁分项计算。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "冬瓜",
+      "quantity": "200克"
+    },
+    {
+      "name": "猪肉末",
+      "quantity": "300克"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "1个"
+    },
+    {
+      "name": "葱",
+      "quantity": "1根（约20克）"
+    },
+    {
+      "name": "胡椒粉",
+      "quantity": "5克"
+    },
+    {
+      "name": "生抽",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "淀粉",
+      "quantity": "30克"
+    },
+    {
+      "name": "姜",
+      "quantity": "约30克"
+    },
+    {
+      "name": "盐",
+      "quantity": "20克（含腌瓜用）"
+    }
+  ],
+  "steps": [
+    {
+      "title": "腌瓜片",
+      "text": "冬瓜去皮切成长薄片，以腌软后能卷起为准。用15克盐抹匀，放10分钟。",
+      "uses": [
+        "冬瓜",
+        "盐"
+      ],
+      "seconds": 600
+    },
+    {
+      "title": "拌馅",
+      "text": "切碎葱白和姜，和肉末、余下5克盐、5克淀粉、胡椒粉、生抽同向搅拌约2分钟。",
+      "uses": [
+        "葱",
+        "姜",
+        "猪肉末",
+        "盐",
+        "淀粉",
+        "胡椒粉",
+        "生抽"
+      ]
+    },
+    {
+      "title": "卷肉摆盘",
+      "text": "瓜片用清水洗三遍。逐片卷起填入肉馅，沿耐热盘边摆一圈，中央打入鸡蛋。",
+      "uses": [
+        "冬瓜",
+        "猪肉末",
+        "鸡蛋"
+      ]
+    },
+    {
+      "title": "蒸透",
+      "text": "水烧开后盖盖蒸约15分钟，确认肉馅中心和鸡蛋完全熟透。",
+      "uses": [
+        "猪肉末",
+        "鸡蛋"
+      ],
+      "seconds": 900
+    },
+    {
+      "title": "浇芡",
+      "text": "余下25克淀粉加50毫升水调匀。把盘中蒸汁小心倒入小锅，再加50毫升清水和水淀粉，搅匀煮开后淋回盘中。",
+      "uses": [
+        "淀粉",
+        "冬瓜"
+      ]
+    }
+  ],
+  "alsoNeeds": "小锅"
+}

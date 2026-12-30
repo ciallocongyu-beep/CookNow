@@ -5,7 +5,8 @@
   "kind": "早餐",
   "minutes": null,
   "timeLabel": "十几分钟",
-  "level": 1,
+  "level": 2,
+  "levelReason": "得把燕麦蛋糊摊匀，定形后整张翻面",
   "tools": [
     "平底锅"
   ],

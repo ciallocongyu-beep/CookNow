@@ -1,0 +1,50 @@
+{
+  "id": "r132",
+  "name": "蒸冷冻花卷",
+  "art": 132,
+  "kind": "早餐",
+  "minutes": 30,
+  "timeLabel": null,
+  "level": 1,
+  "levelReason": "成品花卷摆好上锅，只要记得水开后转火",
+  "tools": [
+    "蒸锅"
+  ],
+  "taste": "清淡",
+  "intro": "冷冻花卷分开放，蒸汽能从缝隙间穿过去。",
+  "portion": "5个",
+  "source": {
+    "site": "HowToCook",
+    "title": "蒸花卷",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/breakfast/%E8%92%B8%E8%8A%B1%E5%8D%B7.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "c5f3502ab8d5e76b5e2b43dd0628541ca544d2da",
+    "path": "dishes/breakfast/蒸花卷.md",
+    "note": "选用冷冻成品。原文的水量对应其锅具，用自己的蒸锅时要确保水足够。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "速冻花卷",
+      "quantity": "5个"
+    }
+  ],
+  "steps": [
+    {
+      "title": "摆盘",
+      "text": "将花卷拆袋取出，平放在耐热盘上，尽量别叠。锅内加400毫升水，放蒸架和盘子，盖好盖。",
+      "uses": [
+        "速冻花卷"
+      ]
+    },
+    {
+      "title": "蒸透",
+      "text": "大火烧开后转中火，蒸15分钟。依包装指引检查中心是否热透。留意锅中水量，戴隔热手套取盘。",
+      "uses": [
+        "速冻花卷"
+      ],
+      "seconds": 900
+    }
+  ]
+}

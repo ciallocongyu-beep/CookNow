@@ -16,9 +16,10 @@ function paperMask(rgb, width, height, sheet) {
     'food-a': [7],
     'food-b': [27],
     'food-c': [3, 25],
+    'food-d': [1, 2, 5],
     kitchen: [5],
   };
-  const grid = sheet === 'kitchen' ? 4 : 6;
+  const grid = sheet === 'kitchen' ? 4 : sheet === 'food-d' ? 3 : 6;
   const pale = new Set(paleCells[sheet] || []);
   function onPaleCell(i) {
     return (

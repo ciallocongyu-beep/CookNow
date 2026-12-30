@@ -5,7 +5,8 @@
   "kind": "蛋蔬",
   "minutes": 10,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "焯水过凉再快炒，注意保留菜叶口感",
   "tools": [
     "炒锅"
   ],

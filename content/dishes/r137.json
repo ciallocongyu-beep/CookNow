@@ -1,0 +1,79 @@
+{
+  "id": "r137",
+  "name": "平底锅煎饺",
+  "art": 137,
+  "kind": "主食",
+  "minutes": 15,
+  "timeLabel": null,
+  "level": 2,
+  "levelReason": "要观察水位及时转火，兼顾脆底和内馅熟度",
+  "tools": [
+    "平底锅"
+  ],
+  "taste": "咸香",
+  "intro": "先加水焖透，再把饺子底煎到金黄。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "煎饺",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/breakfast/%E7%85%8E%E9%A5%BA.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "2ec80388a10cae4c9084aa958e6060efd007449a",
+    "path": "dishes/breakfast/煎饺.md",
+    "note": "选可煎的速冻饺子。原文在开火后立即加水，此处提前到开火前，避免向热油加水。葱和芝麻见原文操作。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "速冻水饺",
+      "quantity": "10～15个"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10～15毫升"
+    },
+    {
+      "name": "黑芝麻",
+      "quantity": "用量未注明"
+    },
+    {
+      "name": "葱",
+      "quantity": "用量未注明"
+    }
+  ],
+  "steps": [
+    {
+      "title": "摆饺子",
+      "text": "平底锅铺油，饺子排成单层。趁锅和油仍凉，沿锅边加清水到饺子一半高。",
+      "uses": [
+        "食用油",
+        "速冻水饺"
+      ]
+    },
+    {
+      "title": "盖盖焖熟",
+      "text": "加盖大火焖约8～10分钟，留意水位。水只剩约2毫米时就转中火。",
+      "uses": [
+        "速冻水饺"
+      ]
+    },
+    {
+      "title": "煎脆底",
+      "text": "水干后轻晃锅，撒黑芝麻和葱花，盖盖再焖10秒。",
+      "uses": [
+        "黑芝麻",
+        "葱",
+        "速冻水饺"
+      ],
+      "seconds": 10
+    },
+    {
+      "title": "看底色",
+      "text": "接下来1～2分钟内夹起一个检查，底部金黄、馅心完全熟透即可。不同规格按包装的煎制指引调整。",
+      "uses": [
+        "速冻水饺"
+      ]
+    }
+  ]
+}

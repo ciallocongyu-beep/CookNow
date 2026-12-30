@@ -1,0 +1,54 @@
+{
+  "id": "r134",
+  "name": "鸡蛋泡面",
+  "art": 134,
+  "kind": "主食",
+  "minutes": 10,
+  "timeLabel": null,
+  "level": 1,
+  "levelReason": "面饼和调料一起煮，只需中途加蛋",
+  "tools": [
+    "汤锅"
+  ],
+  "taste": "咸香",
+  "intro": "一包面加一颗鸡蛋，连汤一起煮。",
+  "portion": "1人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "煮泡面加蛋",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/staple/%E7%85%AE%E6%B3%A1%E9%9D%A2%E5%8A%A0%E8%9B%8B.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "c0d1979d8a8699cf82e551c9aa39941b56d9ac59",
+    "path": "dishes/staple/煮泡面加蛋.md"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "方便面",
+      "quantity": "1包（含调料）"
+    },
+    {
+      "name": "鸡蛋",
+      "quantity": "1个"
+    }
+  ],
+  "steps": [
+    {
+      "title": "煮面",
+      "text": "锅内加550～1000毫升水，以能浸没面饼为准。烧沸后放面饼和随包调料，用筷子拨散，盖盖约1分钟至再沸。",
+      "uses": [
+        "方便面"
+      ],
+      "seconds": 60
+    },
+    {
+      "title": "加蛋",
+      "text": "打入鸡蛋，继续煮约3～4分钟。等蛋白和蛋黄都凝固，面条熟透再盛。",
+      "uses": [
+        "鸡蛋",
+        "方便面"
+      ]
+    }
+  ]
+}

@@ -5,7 +5,8 @@
   "kind": "主食",
   "minutes": 15,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "面先煮散，另炒鸡蛋，再和料汁合炒",
   "tools": [
     "炒锅"
   ],

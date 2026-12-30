@@ -5,7 +5,8 @@
   "kind": "主食",
   "minutes": null,
   "timeLabel": "泡米30分钟",
-  "level": 1,
+  "level": 2,
+  "levelReason": "米要浸泡，配料先炒过再焖入饭里",
   "tools": [
     "电饭煲"
   ],

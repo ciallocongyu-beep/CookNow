@@ -5,7 +5,8 @@
   "kind": "荤菜",
   "minutes": null,
   "timeLabel": "按步骤",
-  "level": 1,
+  "level": 2,
+  "levelReason": "先腌鸡肉、调碗汁，再煎鸡丁葱烧",
   "tools": [
     "炒锅"
   ],

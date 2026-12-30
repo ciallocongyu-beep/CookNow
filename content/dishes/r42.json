@@ -5,7 +5,8 @@
   "kind": "主食",
   "minutes": 10,
   "timeLabel": null,
-  "level": 1,
+  "level": 2,
+  "levelReason": "先煸腊肠再炒散米饭，注意下料顺序",
   "tools": [
     "炒锅"
   ],

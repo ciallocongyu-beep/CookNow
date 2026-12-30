@@ -5,7 +5,8 @@
   "kind": "荤菜",
   "minutes": null,
   "timeLabel": "腌2～4小时",
-  "level": 3,
+  "level": 2,
+  "levelReason": "腌好后分段烤，最后检查靠骨处熟度",
   "tools": [
     "烤箱"
   ],

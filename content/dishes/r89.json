@@ -5,7 +5,8 @@
   "kind": "荤菜",
   "minutes": 30,
   "timeLabel": null,
-  "level": 2,
+  "level": 3,
+  "levelReason": "肉丝上浆后要滑散，和香干分炒再合锅",
   "tools": [
     "炒锅"
   ],

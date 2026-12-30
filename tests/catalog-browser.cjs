@@ -45,6 +45,14 @@ const { pathToFileURL } = require('node:url');
             problems.push(r.id + ' ingredients');
           if (document.querySelector('.dishname')?.textContent !== r.name)
             problems.push(r.id + ' title');
+          if (!document.querySelector('.level-reason')?.textContent.includes(r.levelReason))
+            problems.push(r.id + ' difficulty');
+          if (
+            !getComputedStyle(document.querySelector('.hero .art')).backgroundImage.startsWith(
+              'url("data:image/webp',
+            )
+          )
+            problems.push(r.id + ' illustration');
           fits(r.id);
           tally.recipes++;
           lockRecipe();

@@ -1,0 +1,58 @@
+{
+  "id": "r133",
+  "name": "红茶奶茶",
+  "art": 133,
+  "kind": "甜品饮品",
+  "minutes": 30,
+  "timeLabel": null,
+  "level": 1,
+  "levelReason": "用现成沸水泡茶，最后搅匀即可",
+  "tools": [
+    "免开火"
+  ],
+  "taste": "清甜",
+  "intro": "先泡出浓红茶，再用奶粉调出奶香。",
+  "portion": "1杯",
+  "source": {
+    "site": "HowToCook",
+    "title": "奶茶",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/drink/%E5%A5%B6%E8%8C%B6.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "87580f984c81e592264d00be74b3ef16fc95c26d",
+    "path": "dishes/drink/奶茶.md"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "袋泡红茶",
+      "quantity": "2包（约4克）"
+    },
+    {
+      "name": "奶粉",
+      "quantity": "11～12克"
+    },
+    {
+      "name": "白糖",
+      "quantity": "5～7克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "泡茶",
+      "text": "耐热杯里放两包红茶，加180～200毫升沸水，浸泡20～30分钟。",
+      "uses": [
+        "袋泡红茶"
+      ]
+    },
+    {
+      "title": "调奶茶",
+      "text": "把奶粉和糖分别加进茶汤，搅至没有粉块。",
+      "uses": [
+        "奶粉",
+        "白糖"
+      ]
+    }
+  ],
+  "alsoNeeds": "沸水"
+}

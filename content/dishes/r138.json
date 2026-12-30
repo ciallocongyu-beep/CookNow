@@ -1,0 +1,101 @@
+{
+  "id": "r138",
+  "name": "蚂蚁上树",
+  "art": 138,
+  "kind": "荤菜",
+  "minutes": null,
+  "timeLabel": "泡粉丝20分钟，另计炒制",
+  "level": 2,
+  "levelReason": "粉丝需提前泡软，收汁时要拨散防粘",
+  "tools": [
+    "炒锅"
+  ],
+  "taste": "香辣",
+  "intro": "肉末像小蚂蚁一样挂在红薯粉丝上，汤汁收得刚好最入味。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "蚂蚁上树",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/meat_dish/%E8%9A%82%E8%9A%81%E4%B8%8A%E6%A0%91.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "84735336b91371df608b18d6ca7fcc0f62ee976f",
+    "path": "dishes/meat_dish/蚂蚁上树.md",
+    "note": "原文概述约20分钟，粉丝单独泡发就需20分钟，因此不作为20分钟内可做完的菜。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "红薯粉丝",
+      "quantity": "80克（干重）"
+    },
+    {
+      "name": "猪肉末",
+      "quantity": "150克"
+    },
+    {
+      "name": "豆瓣酱",
+      "quantity": "15克（郫县）"
+    },
+    {
+      "name": "生抽",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "老抽",
+      "quantity": "5毫升"
+    },
+    {
+      "name": "食用油",
+      "quantity": "10毫升"
+    },
+    {
+      "name": "蒜",
+      "quantity": "10克"
+    },
+    {
+      "name": "姜",
+      "quantity": "5克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "泡粉丝",
+      "text": "红薯粉丝用水泡20分钟至软，捞出沥水。姜、蒜分别切成末。",
+      "uses": [
+        "红薯粉丝",
+        "姜",
+        "蒜"
+      ],
+      "seconds": 1200
+    },
+    {
+      "title": "炒肉末",
+      "text": "热锅加油，先炒香姜蒜末，下肉末炒散到变色、微微出油。",
+      "uses": [
+        "食用油",
+        "蒜",
+        "姜",
+        "猪肉末"
+      ]
+    },
+    {
+      "title": "炒酱加水",
+      "text": "加豆瓣酱炒出红油，拌入生抽和老抽，倒300毫升清水烧开。",
+      "uses": [
+        "豆瓣酱",
+        "生抽",
+        "老抽"
+      ]
+    },
+    {
+      "title": "煮粉丝",
+      "text": "放粉丝，用筷子拨开，中小火约5分钟。肉末熟透、粉丝吸足汤汁，锅底略干时盛出。",
+      "uses": [
+        "红薯粉丝",
+        "猪肉末"
+      ],
+      "seconds": 300
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "r139",
+  "name": "蒜蓉烤茄子",
+  "art": 139,
+  "kind": "蛋蔬",
+  "minutes": 30,
+  "timeLabel": null,
+  "level": 2,
+  "levelReason": "先扎孔刷油，烤软后还要划口填料再烤一次",
+  "tools": [
+    "烤箱"
+  ],
+  "taste": "香辣",
+  "intro": "整茄先烤软，划开藏进蒜蓉和孜然，再回炉烤香。",
+  "portion": "2人份",
+  "source": {
+    "site": "HowToCook",
+    "title": "烤茄子",
+    "author": "Anduin2017 / HowToCook 贡献者",
+    "url": "https://github.com/Anduin2017/HowToCook/blob/7263e6ed9a0defd0227151532afbd09a5cffa458/dishes/vegetable_dish/%E7%83%A4%E8%8C%84%E5%AD%90/%E7%83%A4%E8%8C%84%E5%AD%90.md",
+    "revision": "7263e6ed9a0defd0227151532afbd09a5cffa458",
+    "blob": "98eba33f33f69e39257ca3c5f34feb720284319b",
+    "path": "dishes/vegetable_dish/烤茄子/烤茄子.md",
+    "note": "用油总量按原文备料列出，实际刷油量取操作段，预热按自家烤箱说明调整。"
+  },
+  "revision": 1,
+  "ingredients": [
+    {
+      "name": "茄子",
+      "quantity": "1个（约200克）"
+    },
+    {
+      "name": "食用油",
+      "quantity": "20～30毫升"
+    },
+    {
+      "name": "酱油",
+      "quantity": "4～6克"
+    },
+    {
+      "name": "辣椒",
+      "quantity": "1个（小米椒）"
+    },
+    {
+      "name": "蒜",
+      "quantity": "3～4瓣"
+    },
+    {
+      "name": "孜然",
+      "quantity": "1～3克"
+    },
+    {
+      "name": "盐",
+      "quantity": "0.5～2克"
+    }
+  ],
+  "steps": [
+    {
+      "title": "调蒜蓉",
+      "text": "小米椒切碎，蒜压成蓉，和酱油、孜然、盐混匀。",
+      "uses": [
+        "辣椒",
+        "蒜",
+        "酱油",
+        "孜然",
+        "盐"
+      ]
+    },
+    {
+      "title": "擦干扎孔",
+      "text": "茄子洗净擦干，在一面用叉子扎4～8下。取15～25毫升油涂匀表皮，别漏掉扎孔这一步。",
+      "uses": [
+        "茄子",
+        "食用油"
+      ]
+    },
+    {
+      "title": "先烤软",
+      "text": "风扇烤箱200℃预热约2分钟，茄子放中上层烤12～15分钟，到皮起皱、果肉变软。",
+      "uses": [
+        "茄子"
+      ]
+    },
+    {
+      "title": "填料复烤",
+      "text": "隔热取出，沿长边居中划开，两端留1～1.5厘米。顺着里面划几下，撑开淋入蒜蓉汁，再以200℃烤4～7分钟。",
+      "uses": [
+        "茄子",
+        "蒜",
+        "孜然"
+      ]
+    }
+  ]
+}
